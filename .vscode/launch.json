@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/abdulrehaman/Desktop/MJ_Assistant/DSA_HMS",
+      "program": "/Users/abdulrehaman/Desktop/MJ_Assistant/DSA_HMS/build/Debug/outDebug"
+    }
+  ]
+}
