@@ -1,0 +1,2000 @@
+Patient ID: 1001
+Name: Saad Awan
+Age: 29
+Gender: Male
+Contact: 0304-2719583
+Blood group: A+
+Disease: Bronchitis
+-------------------------
+Patient ID: 1002
+Name: Shahid Rana
+Age: 65
+Gender: Male
+Contact: 0300-4335942
+Blood group: O+
+Disease: Kidney Stones
+-------------------------
+Patient ID: 1003
+Name: Ayesha Baig
+Age: 90
+Gender: Female
+Contact: 0333-6708456
+Blood group: B-
+Disease: Pneumonia
+-------------------------
+Patient ID: 1004
+Name: Amna Butt
+Age: 49
+Gender: Female
+Contact: 0303-7022674
+Blood group: O+
+Disease: Appendicitis
+-------------------------
+Patient ID: 1005
+Name: Nida Raza
+Age: 49
+Gender: Female
+Contact: 0302-5918715
+Blood group: O+
+Disease: Hepatitis C
+-------------------------
+Patient ID: 1006
+Name: Waqas Dar
+Age: 11
+Gender: Male
+Contact: 0307-2694522
+Blood group: O+
+Disease: Fractured Arm
+-------------------------
+Patient ID: 1007
+Name: Rabia Akhtar
+Age: 46
+Gender: Female
+Contact: 0306-5479144
+Blood group: A+
+Disease: Tuberculosis
+-------------------------
+Patient ID: 1008
+Name: Zubair Tiwana
+Age: 49
+Gender: Male
+Contact: 0321-4684531
+Blood group: AB+
+Disease: Malaria
+-------------------------
+Patient ID: 1009
+Name: Danish Gilani
+Age: 35
+Gender: Male
+Contact: 0302-4539704
+Blood group: AB+
+Disease: Anemia
+-------------------------
+Patient ID: 1010
+Name: Aleena Ansari
+Age: 34
+Gender: Female
+Contact: 0304-5137722
+Blood group: B+
+Disease: Bronchitis
+-------------------------
+Patient ID: 1011
+Name: Rukhsar Rana
+Age: 18
+Gender: Female
+Contact: 0346-9279821
+Blood group: A+
+Disease: Malaria
+-------------------------
+Patient ID: 1012
+Name: Zubair Khokhar
+Age: 77
+Gender: Male
+Contact: 0302-7455324
+Blood group: O+
+Disease: Tonsillitis
+-------------------------
+Patient ID: 1013
+Name: Kamran Farooq
+Age: 35
+Gender: Male
+Contact: 0323-2871534
+Blood group: AB+
+Disease: Bronchitis
+-------------------------
+Patient ID: 1014
+Name: Rizwan Rehman
+Age: 23
+Gender: Male
+Contact: 0346-2785277
+Blood group: AB+
+Disease: Cataract
+-------------------------
+Patient ID: 1015
+Name: Umar Baig
+Age: 70
+Gender: Male
+Contact: 0346-1009594
+Blood group: AB+
+Disease: COVID-19
+-------------------------
+Patient ID: 1016
+Name: Mahnoor Awan
+Age: 8
+Gender: Female
+Contact: 0307-2321324
+Blood group: A+
+Disease: COVID-19
+-------------------------
+Patient ID: 1017
+Name: Faisal Sial
+Age: 71
+Gender: Male
+Contact: 0305-5446912
+Blood group: O-
+Disease: Bronchitis
+-------------------------
+Patient ID: 1018
+Name: Hamza Gilani
+Age: 86
+Gender: Male
+Contact: 0331-8350099
+Blood group: O-
+Disease: Sinusitis
+-------------------------
+Patient ID: 1019
+Name: Usman Javed
+Age: 3
+Gender: Male
+Contact: 0307-4694634
+Blood group: A+
+Disease: Hypertension
+-------------------------
+Patient ID: 1020
+Name: Waqas Chaudhry
+Age: 5
+Gender: Male
+Contact: 0323-2188789
+Blood group: O-
+Disease: Urinary Tract Infection
+-------------------------
+Patient ID: 1021
+Name: Bushra Farooq
+Age: 17
+Gender: Female
+Contact: 0345-5076817
+Blood group: O+
+Disease: Food Poisoning
+-------------------------
+Patient ID: 1022
+Name: Arslan Iqbal
+Age: 55
+Gender: Male
+Contact: 0333-8835373
+Blood group: A+
+Disease: Asthma
+-------------------------
+Patient ID: 1023
+Name: Amna Awan
+Age: 25
+Gender: Female
+Contact: 0306-9997381
+Blood group: O+
+Disease: Gastritis
+-------------------------
+Patient ID: 1024
+Name: Aleena Awan
+Age: 10
+Gender: Female
+Contact: 0334-2642635
+Blood group: A+
+Disease: Gallstones
+-------------------------
+Patient ID: 1025
+Name: Adnan Baig
+Age: 53
+Gender: Male
+Contact: 0345-9075854
+Blood group: B+
+Disease: Anxiety Disorder
+-------------------------
+Patient ID: 1026
+Name: Talha Khan
+Age: 50
+Gender: Male
+Contact: 0321-8633773
+Blood group: AB+
+Disease: Bronchitis
+-------------------------
+Patient ID: 1027
+Name: Sadia Cheema
+Age: 38
+Gender: Female
+Contact: 0306-1981186
+Blood group: A+
+Disease: Skin Allergy
+-------------------------
+Patient ID: 1028
+Name: Khadija Nawaz
+Age: 21
+Gender: Female
+Contact: 0301-9519948
+Blood group: A+
+Disease: Hepatitis B
+-------------------------
+Patient ID: 1029
+Name: Adnan Gilani
+Age: 16
+Gender: Male
+Contact: 0307-1666754
+Blood group: A+
+Disease: Food Poisoning
+-------------------------
+Patient ID: 1030
+Name: Areeba Bhatti
+Age: 86
+Gender: Female
+Contact: 0323-5004485
+Blood group: B+
+Disease: Anxiety Disorder
+-------------------------
+Patient ID: 1031
+Name: Aleena Abbasi
+Age: 10
+Gender: Female
+Contact: 0300-8688755
+Blood group: A+
+Disease: Hypertension
+-------------------------
+Patient ID: 1032
+Name: Iqra Iqbal
+Age: 9
+Gender: Female
+Contact: 0307-7199635
+Blood group: AB+
+Disease: Tuberculosis
+-------------------------
+Patient ID: 1033
+Name: Aqsa Nawaz
+Age: 2
+Gender: Female
+Contact: 0322-2737893
+Blood group: B+
+Disease: Appendicitis
+-------------------------
+Patient ID: 1034
+Name: Zain Ansari
+Age: 35
+Gender: Male
+Contact: 0322-4533779
+Blood group: AB-
+Disease: Anemia
+-------------------------
+Patient ID: 1035
+Name: Khadija Mughal
+Age: 33
+Gender: Female
+Contact: 0301-2548511
+Blood group: O+
+Disease: Fractured Arm
+-------------------------
+Patient ID: 1036
+Name: Iqra Hashmi
+Age: 21
+Gender: Female
+Contact: 0334-8175395
+Blood group: A+
+Disease: Migraine
+-------------------------
+Patient ID: 1037
+Name: Rehan Sheikh
+Age: 48
+Gender: Male
+Contact: 0304-8210624
+Blood group: B+
+Disease: Dengue Fever
+-------------------------
+Patient ID: 1038
+Name: Salman Bhatti
+Age: 88
+Gender: Male
+Contact: 0307-2724590
+Blood group: O+
+Disease: Food Poisoning
+-------------------------
+Patient ID: 1039
+Name: Tariq Awan
+Age: 21
+Gender: Other
+Contact: 0305-7917152
+Blood group: A+
+Disease: Hepatitis B
+-------------------------
+Patient ID: 1040
+Name: Uzma Awan
+Age: 35
+Gender: Female
+Contact: 0305-2813543
+Blood group: O+
+Disease: Dengue Fever
+-------------------------
+Patient ID: 1041
+Name: Naveed Tiwana
+Age: 45
+Gender: Male
+Contact: 0322-4818418
+Blood group: B+
+Disease: Typhoid
+-------------------------
+Patient ID: 1042
+Name: Anum Niazi
+Age: 9
+Gender: Female
+Contact: 0321-6891254
+Blood group: O-
+Disease: Anxiety Disorder
+-------------------------
+Patient ID: 1043
+Name: Fatima Raza
+Age: 34
+Gender: Female
+Contact: 0305-5453786
+Blood group: A+
+Disease: Asthma
+-------------------------
+Patient ID: 1044
+Name: Sidra Khokhar
+Age: 78
+Gender: Female
+Contact: 0346-2940214
+Blood group: O+
+Disease: Hepatitis C
+-------------------------
+Patient ID: 1045
+Name: Ayesha Nawaz
+Age: 69
+Gender: Female
+Contact: 0306-7110622
+Blood group: O+
+Disease: Hypertension
+-------------------------
+Patient ID: 1046
+Name: Aqsa Abbasi
+Age: 85
+Gender: Female
+Contact: 0303-6038571
+Blood group: O-
+Disease: Arthritis
+-------------------------
+Patient ID: 1047
+Name: Tahira Dar
+Age: 71
+Gender: Female
+Contact: 0304-4218542
+Blood group: O+
+Disease: Depression
+-------------------------
+Patient ID: 1048
+Name: Sajid Zafar
+Age: 39
+Gender: Male
+Contact: 0332-1006810
+Blood group: AB+
+Disease: Back Pain
+-------------------------
+Patient ID: 1049
+Name: Aleena Warraich
+Age: 57
+Gender: Female
+Contact: 0306-9576076
+Blood group: O+
+Disease: Tuberculosis
+-------------------------
+Patient ID: 1050
+Name: Khadija Mehmood
+Age: 43
+Gender: Female
+Contact: 0302-4940441
+Blood group: AB+
+Disease: Kidney Stones
+-------------------------
+Patient ID: 1051
+Name: Ali Sheikh
+Age: 32
+Gender: Male
+Contact: 0345-2221854
+Blood group: O+
+Disease: Food Poisoning
+-------------------------
+Patient ID: 1052
+Name: Talha Mughal
+Age: 52
+Gender: Male
+Contact: 0307-3475836
+Blood group: A+
+Disease: Asthma
+-------------------------
+Patient ID: 1053
+Name: Asad Nawaz
+Age: 60
+Gender: Male
+Contact: 0301-5180853
+Blood group: A-
+Disease: Tonsillitis
+-------------------------
+Patient ID: 1054
+Name: Alina Aslam
+Age: 77
+Gender: Female
+Contact: 0323-8425149
+Blood group: O-
+Disease: Bronchitis
+-------------------------
+Patient ID: 1055
+Name: Rabia Sial
+Age: 58
+Gender: Female
+Contact: 0321-5147994
+Blood group: B-
+Disease: Ulcer
+-------------------------
+Patient ID: 1056
+Name: Saad Warraich
+Age: 10
+Gender: Male
+Contact: 0322-4934149
+Blood group: B-
+Disease: Eczema
+-------------------------
+Patient ID: 1057
+Name: Faisal Ansari
+Age: 30
+Gender: Male
+Contact: 0332-3563646
+Blood group: B+
+Disease: Hypertension
+-------------------------
+Patient ID: 1058
+Name: Nida Tiwana
+Age: 54
+Gender: Female
+Contact: 0301-4470105
+Blood group: O+
+Disease: Depression
+-------------------------
+Patient ID: 1059
+Name: Daniyal Shah
+Age: 62
+Gender: Male
+Contact: 0300-6901533
+Blood group: AB+
+Disease: Depression
+-------------------------
+Patient ID: 1060
+Name: Nida Farooq
+Age: 78
+Gender: Female
+Contact: 0307-9191131
+Blood group: B+
+Disease: Fractured Arm
+-------------------------
+Patient ID: 1061
+Name: Talha Javed
+Age: 86
+Gender: Male
+Contact: 0332-3768991
+Blood group: O+
+Disease: Gastritis
+-------------------------
+Patient ID: 1062
+Name: Rehan Malik
+Age: 51
+Gender: Other
+Contact: 0300-2408404
+Blood group: O+
+Disease: Gastritis
+-------------------------
+Patient ID: 1063
+Name: Hussain Hashmi
+Age: 49
+Gender: Male
+Contact: 0323-4551070
+Blood group: O+
+Disease: Skin Allergy
+-------------------------
+Patient ID: 1064
+Name: Hina Bukhari
+Age: 33
+Gender: Female
+Contact: 0302-8890439
+Blood group: A+
+Disease: Gallstones
+-------------------------
+Patient ID: 1065
+Name: Nimra Chaudhry
+Age: 84
+Gender: Female
+Contact: 0301-1520596
+Blood group: B+
+Disease: Hepatitis C
+-------------------------
+Patient ID: 1066
+Name: Adnan Siddiqui
+Age: 61
+Gender: Male
+Contact: 0303-4656838
+Blood group: O+
+Disease: Appendicitis
+-------------------------
+Patient ID: 1067
+Name: Ibrahim Hayat
+Age: 15
+Gender: Male
+Contact: 0305-6218367
+Blood group: A+
+Disease: Typhoid
+-------------------------
+Patient ID: 1068
+Name: Tahira Cheema
+Age: 10
+Gender: Female
+Contact: 0307-2709620
+Blood group: AB+
+Disease: Migraine
+-------------------------
+Patient ID: 1069
+Name: Salman Farooq
+Age: 55
+Gender: Male
+Contact: 0331-2156902
+Blood group: O-
+Disease: Eczema
+-------------------------
+Patient ID: 1070
+Name: Mariam Mirza
+Age: 56
+Gender: Female
+Contact: 0331-8713146
+Blood group: B+
+Disease: Bronchitis
+-------------------------
+Patient ID: 1071
+Name: Aqsa Farooq
+Age: 62
+Gender: Female
+Contact: 0334-8307727
+Blood group: B-
+Disease: Skin Allergy
+-------------------------
+Patient ID: 1072
+Name: Sumbal Mehmood
+Age: 86
+Gender: Female
+Contact: 0332-6643798
+Blood group: A+
+Disease: COVID-19
+-------------------------
+Patient ID: 1073
+Name: Irfan Bhatti
+Age: 46
+Gender: Male
+Contact: 0321-6709938
+Blood group: B-
+Disease: Fractured Arm
+-------------------------
+Patient ID: 1074
+Name: Bilal Awan
+Age: 53
+Gender: Male
+Contact: 0345-5031966
+Blood group: O+
+Disease: COVID-19
+-------------------------
+Patient ID: 1075
+Name: Bilal Dar
+Age: 29
+Gender: Male
+Contact: 0332-5081983
+Blood group: AB+
+Disease: Heart Disease
+-------------------------
+Patient ID: 1076
+Name: Shazia Aslam
+Age: 43
+Gender: Female
+Contact: 0331-8612582
+Blood group: B-
+Disease: Arthritis
+-------------------------
+Patient ID: 1077
+Name: Naveed Abbasi
+Age: 16
+Gender: Male
+Contact: 0305-4213524
+Blood group: B+
+Disease: Chickenpox
+-------------------------
+Patient ID: 1078
+Name: Amna Cheema
+Age: 38
+Gender: Female
+Contact: 0307-7054579
+Blood group: B+
+Disease: Arthritis
+-------------------------
+Patient ID: 1079
+Name: Saad Sheikh
+Age: 7
+Gender: Male
+Contact: 0322-3118618
+Blood group: O+
+Disease: Asthma
+-------------------------
+Patient ID: 1080
+Name: Zoya Sial
+Age: 57
+Gender: Female
+Contact: 0323-4093109
+Blood group: A+
+Disease: Appendicitis
+-------------------------
+Patient ID: 1081
+Name: Noor Chaudhry
+Age: 52
+Gender: Female
+Contact: 0345-2242892
+Blood group: A+
+Disease: Pneumonia
+-------------------------
+Patient ID: 1082
+Name: Sana Awan
+Age: 16
+Gender: Female
+Contact: 0333-4786401
+Blood group: O-
+Disease: Depression
+-------------------------
+Patient ID: 1083
+Name: Mahnoor Latif
+Age: 55
+Gender: Female
+Contact: 0322-2010496
+Blood group: A+
+Disease: Anemia
+-------------------------
+Patient ID: 1084
+Name: Sana Baig
+Age: 31
+Gender: Female
+Contact: 0305-2259379
+Blood group: B+
+Disease: Influenza
+-------------------------
+Patient ID: 1085
+Name: Kinza Sheikh
+Age: 30
+Gender: Female
+Contact: 0322-5743227
+Blood group: O+
+Disease: Hypertension
+-------------------------
+Patient ID: 1086
+Name: Warda Cheema
+Age: 55
+Gender: Female
+Contact: 0303-4771676
+Blood group: B+
+Disease: Fractured Arm
+-------------------------
+Patient ID: 1087
+Name: Hussain Baig
+Age: 40
+Gender: Male
+Contact: 0322-8367772
+Blood group: A-
+Disease: Tonsillitis
+-------------------------
+Patient ID: 1088
+Name: Hina Rehman
+Age: 70
+Gender: Female
+Contact: 0345-8344375
+Blood group: A+
+Disease: Dengue Fever
+-------------------------
+Patient ID: 1089
+Name: Javeria Hashmi
+Age: 4
+Gender: Female
+Contact: 0302-4840714
+Blood group: A+
+Disease: Fractured Arm
+-------------------------
+Patient ID: 1090
+Name: Nadeem Nawaz
+Age: 84
+Gender: Male
+Contact: 0334-5666692
+Blood group: B+
+Disease: Bronchitis
+-------------------------
+Patient ID: 1091
+Name: Sana Sial
+Age: 45
+Gender: Female
+Contact: 0333-6591986
+Blood group: AB+
+Disease: Asthma
+-------------------------
+Patient ID: 1092
+Name: Uzma Mughal
+Age: 37
+Gender: Female
+Contact: 0332-1615675
+Blood group: O+
+Disease: Type 2 Diabetes
+-------------------------
+Patient ID: 1093
+Name: Noor Gilani
+Age: 66
+Gender: Female
+Contact: 0300-8750676
+Blood group: O+
+Disease: Malaria
+-------------------------
+Patient ID: 1094
+Name: Aqsa Mughal
+Age: 81
+Gender: Female
+Contact: 0334-1865901
+Blood group: B+
+Disease: Fractured Arm
+-------------------------
+Patient ID: 1095
+Name: Komal Mughal
+Age: 16
+Gender: Female
+Contact: 0300-5014745
+Blood group: B+
+Disease: Arthritis
+-------------------------
+Patient ID: 1096
+Name: Sana Rana
+Age: 15
+Gender: Female
+Contact: 0334-2970754
+Blood group: B+
+Disease: COVID-19
+-------------------------
+Patient ID: 1097
+Name: Khadija Niazi
+Age: 54
+Gender: Female
+Contact: 0345-8922533
+Blood group: B+
+Disease: Tonsillitis
+-------------------------
+Patient ID: 1098
+Name: Saima Hayat
+Age: 66
+Gender: Female
+Contact: 0304-2171218
+Blood group: B-
+Disease: Food Poisoning
+-------------------------
+Patient ID: 1099
+Name: Ayesha Dar
+Age: 39
+Gender: Female
+Contact: 0345-3493017
+Blood group: O+
+Disease: Gallstones
+-------------------------
+Patient ID: 1100
+Name: Rida Farooq
+Age: 49
+Gender: Female
+Contact: 0334-6398528
+Blood group: B+
+Disease: Urinary Tract Infection
+-------------------------
+Patient ID: 1101
+Name: Haris Sheikh
+Age: 41
+Gender: Male
+Contact: 0345-7395997
+Blood group: O+
+Disease: Pneumonia
+-------------------------
+Patient ID: 1102
+Name: Faisal Rehman
+Age: 76
+Gender: Male
+Contact: 0323-2683838
+Blood group: O+
+Disease: Asthma
+-------------------------
+Patient ID: 1103
+Name: Ayesha Ansari
+Age: 53
+Gender: Female
+Contact: 0304-2255409
+Blood group: O+
+Disease: Appendicitis
+-------------------------
+Patient ID: 1104
+Name: Sana Javed
+Age: 87
+Gender: Female
+Contact: 0332-6312692
+Blood group: O+
+Disease: Gallstones
+-------------------------
+Patient ID: 1105
+Name: Adnan Dar
+Age: 30
+Gender: Male
+Contact: 0302-8280833
+Blood group: A+
+Disease: Asthma
+-------------------------
+Patient ID: 1106
+Name: Fatima Sheikh
+Age: 42
+Gender: Female
+Contact: 0301-5921894
+Blood group: O+
+Disease: Heart Disease
+-------------------------
+Patient ID: 1107
+Name: Moiz Bukhari
+Age: 73
+Gender: Male
+Contact: 0305-3851852
+Blood group: B+
+Disease: Type 2 Diabetes
+-------------------------
+Patient ID: 1108
+Name: Aqsa Awan
+Age: 64
+Gender: Female
+Contact: 0304-4895475
+Blood group: O+
+Disease: Appendicitis
+-------------------------
+Patient ID: 1109
+Name: Shoaib Dar
+Age: 87
+Gender: Male
+Contact: 0305-2239197
+Blood group: O+
+Disease: Thyroid Disorder
+-------------------------
+Patient ID: 1110
+Name: Hamza Khokhar
+Age: 89
+Gender: Other
+Contact: 0321-8664433
+Blood group: AB+
+Disease: Hepatitis C
+-------------------------
+Patient ID: 1111
+Name: Nadeem Mirza
+Age: 31
+Gender: Other
+Contact: 0332-7022335
+Blood group: AB+
+Disease: Back Pain
+-------------------------
+Patient ID: 1112
+Name: Hina Khan
+Age: 73
+Gender: Female
+Contact: 0301-9333700
+Blood group: AB+
+Disease: Kidney Stones
+-------------------------
+Patient ID: 1113
+Name: Nimra Cheema
+Age: 80
+Gender: Female
+Contact: 0321-3294774
+Blood group: A+
+Disease: Dengue Fever
+-------------------------
+Patient ID: 1114
+Name: Zainab Latif
+Age: 47
+Gender: Female
+Contact: 0304-2512187
+Blood group: AB+
+Disease: Skin Allergy
+-------------------------
+Patient ID: 1115
+Name: Naveed Siddiqui
+Age: 70
+Gender: Male
+Contact: 0331-9906224
+Blood group: O-
+Disease: Fractured Arm
+-------------------------
+Patient ID: 1116
+Name: Zoya Dar
+Age: 44
+Gender: Female
+Contact: 0303-8857296
+Blood group: A+
+Disease: Pneumonia
+-------------------------
+Patient ID: 1117
+Name: Yasir Aslam
+Age: 47
+Gender: Male
+Contact: 0302-7619862
+Blood group: A+
+Disease: Appendicitis
+-------------------------
+Patient ID: 1118
+Name: Rukhsar Hashmi
+Age: 75
+Gender: Female
+Contact: 0332-7232293
+Blood group: A+
+Disease: Kidney Stones
+-------------------------
+Patient ID: 1119
+Name: Aqsa Rana
+Age: 83
+Gender: Female
+Contact: 0302-8789116
+Blood group: AB+
+Disease: Food Poisoning
+-------------------------
+Patient ID: 1120
+Name: Hassan Lodhi
+Age: 64
+Gender: Male
+Contact: 0303-2630611
+Blood group: B+
+Disease: Gallstones
+-------------------------
+Patient ID: 1121
+Name: Rukhsar Farooq
+Age: 54
+Gender: Female
+Contact: 0304-7960607
+Blood group: A+
+Disease: COVID-19
+-------------------------
+Patient ID: 1122
+Name: Zainab Akhtar
+Age: 28
+Gender: Female
+Contact: 0334-8460758
+Blood group: B+
+Disease: Heart Disease
+-------------------------
+Patient ID: 1123
+Name: Nida Iqbal
+Age: 8
+Gender: Female
+Contact: 0332-5628522
+Blood group: B+
+Disease: Migraine
+-------------------------
+Patient ID: 1124
+Name: Sana Bhatti
+Age: 83
+Gender: Female
+Contact: 0300-1848566
+Blood group: AB-
+Disease: Urinary Tract Infection
+-------------------------
+Patient ID: 1125
+Name: Daniyal Bhatti
+Age: 9
+Gender: Other
+Contact: 0306-4623062
+Blood group: B+
+Disease: Eczema
+-------------------------
+Patient ID: 1126
+Name: Saad Ansari
+Age: 17
+Gender: Male
+Contact: 0321-3927575
+Blood group: A-
+Disease: Typhoid
+-------------------------
+Patient ID: 1127
+Name: Laiba Latif
+Age: 42
+Gender: Female
+Contact: 0300-3923366
+Blood group: B+
+Disease: Malaria
+-------------------------
+Patient ID: 1128
+Name: Alina Raza
+Age: 9
+Gender: Female
+Contact: 0345-8520810
+Blood group: O+
+Disease: Cataract
+-------------------------
+Patient ID: 1129
+Name: Khadija Rana
+Age: 79
+Gender: Female
+Contact: 0301-9748499
+Blood group: AB+
+Disease: Tonsillitis
+-------------------------
+Patient ID: 1130
+Name: Hussain Sial
+Age: 52
+Gender: Male
+Contact: 0333-2811298
+Blood group: O+
+Disease: Sinusitis
+-------------------------
+Patient ID: 1131
+Name: Danish Hayat
+Age: 19
+Gender: Male
+Contact: 0302-3117143
+Blood group: B-
+Disease: Skin Allergy
+-------------------------
+Patient ID: 1132
+Name: Aleena Rehman
+Age: 78
+Gender: Female
+Contact: 0333-2663938
+Blood group: A-
+Disease: Anemia
+-------------------------
+Patient ID: 1133
+Name: Haris Javed
+Age: 59
+Gender: Male
+Contact: 0332-7979148
+Blood group: A+
+Disease: Skin Allergy
+-------------------------
+Patient ID: 1134
+Name: Rukhsar Ansari
+Age: 88
+Gender: Female
+Contact: 0345-2126310
+Blood group: A+
+Disease: Type 2 Diabetes
+-------------------------
+Patient ID: 1135
+Name: Umar Siddiqui
+Age: 72
+Gender: Male
+Contact: 0301-6530541
+Blood group: A-
+Disease: Food Poisoning
+-------------------------
+Patient ID: 1136
+Name: Maryam Dar
+Age: 77
+Gender: Female
+Contact: 0322-6899644
+Blood group: A+
+Disease: Cataract
+-------------------------
+Patient ID: 1137
+Name: Nimra Mirza
+Age: 45
+Gender: Female
+Contact: 0331-2927455
+Blood group: B-
+Disease: Kidney Stones
+-------------------------
+Patient ID: 1138
+Name: Ibrahim Niazi
+Age: 4
+Gender: Male
+Contact: 0305-5584716
+Blood group: AB+
+Disease: Eczema
+-------------------------
+Patient ID: 1139
+Name: Tariq Zafar
+Age: 85
+Gender: Male
+Contact: 0332-2167449
+Blood group: B+
+Disease: Typhoid
+-------------------------
+Patient ID: 1140
+Name: Talha Bukhari
+Age: 59
+Gender: Male
+Contact: 0323-3640889
+Blood group: O+
+Disease: Arthritis
+-------------------------
+Patient ID: 1141
+Name: Hussain Ansari
+Age: 21
+Gender: Male
+Contact: 0301-2368710
+Blood group: B-
+Disease: Sinusitis
+-------------------------
+Patient ID: 1142
+Name: Javeria Warraich
+Age: 54
+Gender: Female
+Contact: 0321-4616647
+Blood group: O-
+Disease: Migraine
+-------------------------
+Patient ID: 1143
+Name: Junaid Latif
+Age: 63
+Gender: Male
+Contact: 0346-6174418
+Blood group: A+
+Disease: Kidney Stones
+-------------------------
+Patient ID: 1144
+Name: Ahmed Bhatti
+Age: 39
+Gender: Male
+Contact: 0306-3302417
+Blood group: B+
+Disease: Back Pain
+-------------------------
+Patient ID: 1145
+Name: Irfan Khokhar
+Age: 23
+Gender: Male
+Contact: 0304-7378822
+Blood group: B+
+Disease: Cataract
+-------------------------
+Patient ID: 1146
+Name: Hira Gilani
+Age: 6
+Gender: Female
+Contact: 0333-1314430
+Blood group: O+
+Disease: Hypertension
+-------------------------
+Patient ID: 1147
+Name: Sumbal Gilani
+Age: 82
+Gender: Female
+Contact: 0333-5857259
+Blood group: A-
+Disease: Anxiety Disorder
+-------------------------
+Patient ID: 1148
+Name: Rabia Mehmood
+Age: 59
+Gender: Female
+Contact: 0331-2478574
+Blood group: O+
+Disease: Asthma
+-------------------------
+Patient ID: 1149
+Name: Alina Butt
+Age: 51
+Gender: Female
+Contact: 0322-6696087
+Blood group: B+
+Disease: Eczema
+-------------------------
+Patient ID: 1150
+Name: Kashif Raza
+Age: 68
+Gender: Male
+Contact: 0346-4253164
+Blood group: O+
+Disease: Thyroid Disorder
+-------------------------
+Patient ID: 1151
+Name: Adnan Mirza
+Age: 19
+Gender: Male
+Contact: 0321-4309671
+Blood group: B+
+Disease: Pneumonia
+-------------------------
+Patient ID: 1152
+Name: Asad Mughal
+Age: 60
+Gender: Male
+Contact: 0334-6422534
+Blood group: AB+
+Disease: Pneumonia
+-------------------------
+Patient ID: 1153
+Name: Komal Lodhi
+Age: 36
+Gender: Female
+Contact: 0301-6904610
+Blood group: O-
+Disease: Hypertension
+-------------------------
+Patient ID: 1154
+Name: Zainab Qureshi
+Age: 48
+Gender: Female
+Contact: 0322-2287332
+Blood group: A+
+Disease: Cataract
+-------------------------
+Patient ID: 1155
+Name: Owais Zafar
+Age: 84
+Gender: Male
+Contact: 0306-6394323
+Blood group: O+
+Disease: Cataract
+-------------------------
+Patient ID: 1156
+Name: Owais Mirza
+Age: 44
+Gender: Male
+Contact: 0302-9464927
+Blood group: B+
+Disease: Dengue Fever
+-------------------------
+Patient ID: 1157
+Name: Komal Nawaz
+Age: 67
+Gender: Female
+Contact: 0305-7105194
+Blood group: O+
+Disease: Back Pain
+-------------------------
+Patient ID: 1158
+Name: Javeria Qureshi
+Age: 81
+Gender: Female
+Contact: 0323-2105817
+Blood group: AB-
+Disease: Asthma
+-------------------------
+Patient ID: 1159
+Name: Kinza Hashmi
+Age: 85
+Gender: Female
+Contact: 0304-6592886
+Blood group: A+
+Disease: Pneumonia
+-------------------------
+Patient ID: 1160
+Name: Tahira Siddiqui
+Age: 77
+Gender: Female
+Contact: 0302-6193922
+Blood group: O+
+Disease: Eczema
+-------------------------
+Patient ID: 1161
+Name: Arslan Rehman
+Age: 47
+Gender: Male
+Contact: 0300-7083379
+Blood group: AB+
+Disease: Hepatitis B
+-------------------------
+Patient ID: 1162
+Name: Mariam Cheema
+Age: 29
+Gender: Female
+Contact: 0304-3599548
+Blood group: A+
+Disease: Back Pain
+-------------------------
+Patient ID: 1163
+Name: Kashif Farooq
+Age: 68
+Gender: Male
+Contact: 0301-6649968
+Blood group: B+
+Disease: Depression
+-------------------------
+Patient ID: 1164
+Name: Sajid Baig
+Age: 57
+Gender: Male
+Contact: 0301-7893063
+Blood group: O+
+Disease: Urinary Tract Infection
+-------------------------
+Patient ID: 1165
+Name: Komal Rana
+Age: 69
+Gender: Female
+Contact: 0307-6192009
+Blood group: O+
+Disease: Hepatitis C
+-------------------------
+Patient ID: 1166
+Name: Aleena Dar
+Age: 49
+Gender: Female
+Contact: 0346-9849306
+Blood group: O+
+Disease: Tuberculosis
+-------------------------
+Patient ID: 1167
+Name: Rizwan Qureshi
+Age: 83
+Gender: Male
+Contact: 0345-7227905
+Blood group: A+
+Disease: Ulcer
+-------------------------
+Patient ID: 1168
+Name: Arslan Butt
+Age: 29
+Gender: Male
+Contact: 0334-6865064
+Blood group: A+
+Disease: Food Poisoning
+-------------------------
+Patient ID: 1169
+Name: Laiba Shah
+Age: 11
+Gender: Female
+Contact: 0331-4767135
+Blood group: A+
+Disease: Skin Allergy
+-------------------------
+Patient ID: 1170
+Name: Sadia Siddiqui
+Age: 5
+Gender: Female
+Contact: 0322-8926478
+Blood group: B+
+Disease: Chickenpox
+-------------------------
+Patient ID: 1171
+Name: Bilal Malik
+Age: 33
+Gender: Male
+Contact: 0306-3508522
+Blood group: O-
+Disease: Bronchitis
+-------------------------
+Patient ID: 1172
+Name: Laiba Lodhi
+Age: 16
+Gender: Female
+Contact: 0301-5000351
+Blood group: O+
+Disease: Tonsillitis
+-------------------------
+Patient ID: 1173
+Name: Javeria Farooq
+Age: 3
+Gender: Female
+Contact: 0346-5059048
+Blood group: B+
+Disease: Back Pain
+-------------------------
+Patient ID: 1174
+Name: Laiba Zafar
+Age: 54
+Gender: Female
+Contact: 0305-2436363
+Blood group: O-
+Disease: Heart Disease
+-------------------------
+Patient ID: 1175
+Name: Talha Sial
+Age: 6
+Gender: Male
+Contact: 0332-7262974
+Blood group: B+
+Disease: Typhoid
+-------------------------
+Patient ID: 1176
+Name: Salman Awan
+Age: 85
+Gender: Male
+Contact: 0303-6578736
+Blood group: B+
+Disease: Dengue Fever
+-------------------------
+Patient ID: 1177
+Name: Mehwish Tiwana
+Age: 90
+Gender: Female
+Contact: 0345-4058117
+Blood group: B+
+Disease: Hypertension
+-------------------------
+Patient ID: 1178
+Name: Zainab Dar
+Age: 26
+Gender: Female
+Contact: 0301-4346548
+Blood group: A+
+Disease: Skin Allergy
+-------------------------
+Patient ID: 1179
+Name: Nida Sial
+Age: 33
+Gender: Female
+Contact: 0301-4206183
+Blood group: AB+
+Disease: Thyroid Disorder
+-------------------------
+Patient ID: 1180
+Name: Fahad Niazi
+Age: 16
+Gender: Male
+Contact: 0331-8330827
+Blood group: O+
+Disease: Sinusitis
+-------------------------
+Patient ID: 1181
+Name: Anum Gill
+Age: 64
+Gender: Female
+Contact: 0345-7163058
+Blood group: O-
+Disease: Fractured Arm
+-------------------------
+Patient ID: 1182
+Name: Sana Khokhar
+Age: 78
+Gender: Female
+Contact: 0305-5928582
+Blood group: AB+
+Disease: Asthma
+-------------------------
+Patient ID: 1183
+Name: Mahnoor Warraich
+Age: 78
+Gender: Female
+Contact: 0333-3795835
+Blood group: O+
+Disease: Thyroid Disorder
+-------------------------
+Patient ID: 1184
+Name: Aqsa Khokhar
+Age: 36
+Gender: Female
+Contact: 0301-2258981
+Blood group: O+
+Disease: Heart Disease
+-------------------------
+Patient ID: 1185
+Name: Ali Ansari
+Age: 78
+Gender: Male
+Contact: 0334-1583829
+Blood group: B+
+Disease: Hypertension
+-------------------------
+Patient ID: 1186
+Name: Rukhsar Shah
+Age: 73
+Gender: Female
+Contact: 0301-3574265
+Blood group: O+
+Disease: Heart Disease
+-------------------------
+Patient ID: 1187
+Name: Daniyal Siddiqui
+Age: 68
+Gender: Male
+Contact: 0331-7677903
+Blood group: AB+
+Disease: Fractured Arm
+-------------------------
+Patient ID: 1188
+Name: Ali Gill
+Age: 64
+Gender: Male
+Contact: 0346-7492570
+Blood group: A-
+Disease: Appendicitis
+-------------------------
+Patient ID: 1189
+Name: Bushra Mehmood
+Age: 37
+Gender: Female
+Contact: 0345-4358435
+Blood group: A-
+Disease: Gastritis
+-------------------------
+Patient ID: 1190
+Name: Mehwish Warraich
+Age: 12
+Gender: Female
+Contact: 0323-6828829
+Blood group: A+
+Disease: Gallstones
+-------------------------
+Patient ID: 1191
+Name: Rabia Gill
+Age: 47
+Gender: Female
+Contact: 0346-4762150
+Blood group: A-
+Disease: Hepatitis C
+-------------------------
+Patient ID: 1192
+Name: Irfan Malik
+Age: 47
+Gender: Male
+Contact: 0331-8841768
+Blood group: B+
+Disease: Type 2 Diabetes
+-------------------------
+Patient ID: 1193
+Name: Zoya Nawaz
+Age: 53
+Gender: Female
+Contact: 0333-2237331
+Blood group: B+
+Disease: Skin Allergy
+-------------------------
+Patient ID: 1194
+Name: Aleena Nawaz
+Age: 45
+Gender: Female
+Contact: 0304-4052834
+Blood group: B+
+Disease: Bronchitis
+-------------------------
+Patient ID: 1195
+Name: Kamran Nawaz
+Age: 20
+Gender: Male
+Contact: 0322-3762487
+Blood group: B+
+Disease: Skin Allergy
+-------------------------
+Patient ID: 1196
+Name: Salman Nawaz
+Age: 37
+Gender: Male
+Contact: 0302-5204459
+Blood group: B+
+Disease: Fractured Arm
+-------------------------
+Patient ID: 1197
+Name: Abdullah Latif
+Age: 20
+Gender: Male
+Contact: 0305-6664316
+Blood group: A+
+Disease: Typhoid
+-------------------------
+Patient ID: 1198
+Name: Bushra Zafar
+Age: 54
+Gender: Female
+Contact: 0300-9355692
+Blood group: AB+
+Disease: Arthritis
+-------------------------
+Patient ID: 1199
+Name: Mahnoor Tiwana
+Age: 10
+Gender: Female
+Contact: 0301-3652149
+Blood group: O+
+Disease: Food Poisoning
+-------------------------
+Patient ID: 1200
+Name: Fahad Hayat
+Age: 19
+Gender: Male
+Contact: 0323-6357240
+Blood group: O+
+Disease: Anxiety Disorder
+-------------------------
+Patient ID: 1201
+Name: Khadija Aslam
+Age: 14
+Gender: Female
+Contact: 0323-5055688
+Blood group: O+
+Disease: Migraine
+-------------------------
+Patient ID: 1202
+Name: Tariq Mirza
+Age: 7
+Gender: Male
+Contact: 0322-7444964
+Blood group: O+
+Disease: Urinary Tract Infection
+-------------------------
+Patient ID: 1203
+Name: Danish Zafar
+Age: 41
+Gender: Male
+Contact: 0306-3673322
+Blood group: O+
+Disease: Cataract
+-------------------------
+Patient ID: 1204
+Name: Mariam Malik
+Age: 12
+Gender: Female
+Contact: 0332-9479950
+Blood group: O+
+Disease: Urinary Tract Infection
+-------------------------
+Patient ID: 1205
+Name: Maryam Qureshi
+Age: 37
+Gender: Female
+Contact: 0345-8895137
+Blood group: AB+
+Disease: Gallstones
+-------------------------
+Patient ID: 1206
+Name: Arslan Siddiqui
+Age: 34
+Gender: Male
+Contact: 0331-7765480
+Blood group: O+
+Disease: Dengue Fever
+-------------------------
+Patient ID: 1207
+Name: Umar Aslam
+Age: 37
+Gender: Male
+Contact: 0302-7481857
+Blood group: O-
+Disease: Sinusitis
+-------------------------
+Patient ID: 1208
+Name: Aqsa Mehmood
+Age: 16
+Gender: Female
+Contact: 0304-2622046
+Blood group: O+
+Disease: Heart Disease
+-------------------------
+Patient ID: 1209
+Name: Rida Akhtar
+Age: 19
+Gender: Female
+Contact: 0306-9541658
+Blood group: O+
+Disease: Cataract
+-------------------------
+Patient ID: 1210
+Name: Faisal Javed
+Age: 61
+Gender: Male
+Contact: 0346-8666995
+Blood group: B+
+Disease: Cataract
+-------------------------
+Patient ID: 1211
+Name: Rabia Gilani
+Age: 79
+Gender: Female
+Contact: 0322-6643410
+Blood group: O-
+Disease: Cataract
+-------------------------
+Patient ID: 1212
+Name: Zoya Malik
+Age: 48
+Gender: Female
+Contact: 0323-2838859
+Blood group: O+
+Disease: Arthritis
+-------------------------
+Patient ID: 1213
+Name: Ibrahim Sial
+Age: 34
+Gender: Male
+Contact: 0307-1861596
+Blood group: O+
+Disease: Tuberculosis
+-------------------------
+Patient ID: 1214
+Name: Sadia Awan
+Age: 5
+Gender: Female
+Contact: 0303-4200829
+Blood group: A+
+Disease: Sinusitis
+-------------------------
+Patient ID: 1215
+Name: Haris Bhatti
+Age: 53
+Gender: Male
+Contact: 0346-8912226
+Blood group: A+
+Disease: Gastritis
+-------------------------
+Patient ID: 1216
+Name: Shoaib Farooq
+Age: 44
+Gender: Male
+Contact: 0331-5435261
+Blood group: O+
+Disease: Hepatitis C
+-------------------------
+Patient ID: 1217
+Name: Rida Lodhi
+Age: 29
+Gender: Female
+Contact: 0322-5848684
+Blood group: B+
+Disease: COVID-19
+-------------------------
+Patient ID: 1218
+Name: Rida Niazi
+Age: 37
+Gender: Female
+Contact: 0303-7370211
+Blood group: O+
+Disease: Thyroid Disorder
+-------------------------
+Patient ID: 1219
+Name: Junaid Sheikh
+Age: 37
+Gender: Male
+Contact: 0302-6811015
+Blood group: O+
+Disease: Appendicitis
+-------------------------
+Patient ID: 1220
+Name: Naveed Farooq
+Age: 35
+Gender: Male
+Contact: 0321-3303058
+Blood group: A+
+Disease: Urinary Tract Infection
+-------------------------
+Patient ID: 1221
+Name: Waqas Qureshi
+Age: 13
+Gender: Male
+Contact: 0333-6541407
+Blood group: O+
+Disease: Asthma
+-------------------------
+Patient ID: 1222
+Name: Ahmed Aslam
+Age: 21
+Gender: Male
+Contact: 0333-8980915
+Blood group: O+
+Disease: Hepatitis C
+-------------------------
+Patient ID: 1223
+Name: Sidra Dar
+Age: 83
+Gender: Female
+Contact: 0301-2500901
+Blood group: B+
+Disease: Gallstones
+-------------------------
+Patient ID: 1224
+Name: Asad Bukhari
+Age: 23
+Gender: Male
+Contact: 0301-7660463
+Blood group: O+
+Disease: Hepatitis B
+-------------------------
+Patient ID: 1225
+Name: Zainab Khan
+Age: 39
+Gender: Female
+Contact: 0303-6621073
+Blood group: AB+
+Disease: Tonsillitis
+-------------------------
+Patient ID: 1226
+Name: Rehan Nawaz
+Age: 64
+Gender: Other
+Contact: 0304-9459284
+Blood group: O+
+Disease: Fractured Arm
+-------------------------
+Patient ID: 1227
+Name: Fahad Baig
+Age: 59
+Gender: Male
+Contact: 0321-4123902
+Blood group: A+
+Disease: Eczema
+-------------------------
+Patient ID: 1228
+Name: Asad Mehmood
+Age: 82
+Gender: Male
+Contact: 0332-8175669
+Blood group: O-
+Disease: Skin Allergy
+-------------------------
+Patient ID: 1229
+Name: Asad Siddiqui
+Age: 62
+Gender: Male
+Contact: 0323-5161539
+Blood group: A+
+Disease: Appendicitis
+-------------------------
+Patient ID: 1230
+Name: Hina Javed
+Age: 39
+Gender: Female
+Contact: 0300-5388133
+Blood group: O+
+Disease: Urinary Tract Infection
+-------------------------
+Patient ID: 1231
+Name: Shoaib Lodhi
+Age: 21
+Gender: Male
+Contact: 0332-9430894
+Blood group: AB+
+Disease: Migraine
+-------------------------
+Patient ID: 1232
+Name: Rukhsar Mehmood
+Age: 29
+Gender: Female
+Contact: 0307-3240912
+Blood group: O+
+Disease: Pneumonia
+-------------------------
+Patient ID: 1233
+Name: Uzma Aslam
+Age: 61
+Gender: Female
+Contact: 0306-5151780
+Blood group: A+
+Disease: Ulcer
+-------------------------
+Patient ID: 1234
+Name: Hira Zafar
+Age: 15
+Gender: Female
+Contact: 0301-9480665
+Blood group: B+
+Disease: Gallstones
+-------------------------
+Patient ID: 1235
+Name: Alina Warraich
+Age: 15
+Gender: Female
+Contact: 0306-9201172
+Blood group: A+
+Disease: Cataract
+-------------------------
+Patient ID: 1236
+Name: Shoaib Siddiqui
+Age: 66
+Gender: Male
+Contact: 0333-8663806
+Blood group: A+
+Disease: Tonsillitis
+-------------------------
+Patient ID: 1237
+Name: Fatima Gilani
+Age: 33
+Gender: Female
+Contact: 0300-4655777
+Blood group: A+
+Disease: Dengue Fever
+-------------------------
+Patient ID: 1238
+Name: Rehan Qureshi
+Age: 9
+Gender: Male
+Contact: 0345-1532422
+Blood group: AB+
+Disease: Food Poisoning
+-------------------------
+Patient ID: 1239
+Name: Haris Akhtar
+Age: 49
+Gender: Male
+Contact: 0334-7333337
+Blood group: O+
+Disease: Type 2 Diabetes
+-------------------------
+Patient ID: 1240
+Name: Salman Raza
+Age: 23
+Gender: Male
+Contact: 0332-9872505
+Blood group: B+
+Disease: Kidney Stones
+-------------------------
+Patient ID: 1241
+Name: Hamza Tiwana
+Age: 87
+Gender: Male
+Contact: 0333-9924365
+Blood group: O+
+Disease: Kidney Stones
+-------------------------
+Patient ID: 1242
+Name: Sadia Niazi
+Age: 25
+Gender: Female
+Contact: 0303-1540516
+Blood group: O+
+Disease: Typhoid
+-------------------------
+Patient ID: 1243
+Name: Imran Hayat
+Age: 5
+Gender: Male
+Contact: 0334-1816653
+Blood group: B+
+Disease: Dengue Fever
+-------------------------
+Patient ID: 1244
+Name: Rehan Bhatti
+Age: 8
+Gender: Male
+Contact: 0304-9453969
+Blood group: AB+
+Disease: Kidney Stones
+-------------------------
+Patient ID: 1245
+Name: Sumbal Hayat
+Age: 87
+Gender: Female
+Contact: 0323-4974590
+Blood group: AB+
+Disease: Pneumonia
+-------------------------
+Patient ID: 1246
+Name: Moiz Rana
+Age: 53
+Gender: Other
+Contact: 0322-5616316
+Blood group: A+
+Disease: Hepatitis B
+-------------------------
+Patient ID: 1247
+Name: Rida Mughal
+Age: 7
+Gender: Female
+Contact: 0331-7394713
+Blood group: O-
+Disease: Skin Allergy
+-------------------------
+Patient ID: 1248
+Name: Sadia Lodhi
+Age: 49
+Gender: Female
+Contact: 0305-8944327
+Blood group: B+
+Disease: Kidney Stones
+-------------------------
+Patient ID: 1249
+Name: Shoaib Qureshi
+Age: 72
+Gender: Male
+Contact: 0333-7987842
+Blood group: O-
+Disease: Gastritis
+-------------------------
+Patient ID: 1250
+Name: Bushra Javed
+Age: 83
+Gender: Female
+Contact: 0302-8546170
+Blood group: O+
+Disease: Type 2 Diabetes
+-------------------------
