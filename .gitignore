@@ -1,0 +1,13 @@
+# macOS system files
+.DS_Store
+
+# VS Code editor configuration
+.vscode/
+
+# Compiled C++ executables and object files
+*.exe
+*.out
+*.app
+*.o
+*.obj
+hms
