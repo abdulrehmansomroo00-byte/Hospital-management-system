@@ -1,0 +1,1400 @@
+Doctor ID: 101
+Name: Dr. Saad Shah
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0301-2221118
+Experience: 13 years
+-------------------------
+Doctor ID: 102
+Name: Dr. Bushra Javed
+Specialization: Radiologist
+Department: Radiology
+Contact: 0322-1257256
+Experience: 14 years
+-------------------------
+Doctor ID: 103
+Name: Dr. Laiba Hayat
+Specialization: Internal Medicine
+Department: Wards
+Contact: 0306-7654381
+Experience: 16 years
+-------------------------
+Doctor ID: 104
+Name: Dr. Aleena Farooq
+Specialization: Cardiac Surgeon
+Department: Surgery
+Contact: 0331-6174467
+Experience: 17 years
+-------------------------
+Doctor ID: 105
+Name: Dr. Amna Sial
+Specialization: Psychiatrist
+Department: OPD
+Contact: 0323-4407913
+Experience: 24 years
+-------------------------
+Doctor ID: 106
+Name: Dr. Tariq Malik
+Specialization: General Physician
+Department: OPD
+Contact: 0321-8005797
+Experience: 19 years
+-------------------------
+Doctor ID: 107
+Name: Dr. Talha Zafar
+Specialization: ENT Specialist
+Department: OPD
+Contact: 0307-9376888
+Experience: 22 years
+-------------------------
+Doctor ID: 108
+Name: Dr. Aleena Baig
+Specialization: Psychiatrist
+Department: OPD
+Contact: 0331-3839807
+Experience: 9 years
+-------------------------
+Doctor ID: 109
+Name: Dr. Rehan Qureshi
+Specialization: Anesthesiologist
+Department: ICU
+Contact: 0346-1567468
+Experience: 5 years
+-------------------------
+Doctor ID: 110
+Name: Dr. Haris Siddiqui
+Specialization: Internal Medicine
+Department: Wards
+Contact: 0307-2140312
+Experience: 10 years
+-------------------------
+Doctor ID: 111
+Name: Dr. Rukhsar Qureshi
+Specialization: Orthopedic Specialist
+Department: OPD
+Contact: 0345-9184838
+Experience: 2 years
+-------------------------
+Doctor ID: 112
+Name: Dr. Ayesha Malik
+Specialization: Orthopedic Specialist
+Department: OPD
+Contact: 0346-5609384
+Experience: 35 years
+-------------------------
+Doctor ID: 113
+Name: Dr. Mehwish Mirza
+Specialization: Internal Medicine
+Department: Wards
+Contact: 0303-9797727
+Experience: 10 years
+-------------------------
+Doctor ID: 114
+Name: Dr. Farah Niazi
+Specialization: Urologist
+Department: OPD
+Contact: 0332-2325722
+Experience: 24 years
+-------------------------
+Doctor ID: 115
+Name: Dr. Waqas Lodhi
+Specialization: Hospitalist
+Department: Wards
+Contact: 0302-1531577
+Experience: 6 years
+-------------------------
+Doctor ID: 116
+Name: Dr. Maryam Khan
+Specialization: Gynecologist
+Department: OPD
+Contact: 0305-2387242
+Experience: 32 years
+-------------------------
+Doctor ID: 117
+Name: Dr. Moiz Sheikh
+Specialization: Radiologist
+Department: Radiology
+Contact: 0307-4546989
+Experience: 31 years
+-------------------------
+Doctor ID: 118
+Name: Dr. Nida Zafar
+Specialization: Cardiologist
+Department: OPD
+Contact: 0301-4009069
+Experience: 21 years
+-------------------------
+Doctor ID: 119
+Name: Dr. Yasir Chaudhry
+Specialization: Dermatologist
+Department: OPD
+Contact: 0322-3725462
+Experience: 16 years
+-------------------------
+Doctor ID: 120
+Name: Dr. Samina Siddiqui
+Specialization: Plastic Surgeon
+Department: Surgery
+Contact: 0302-9401909
+Experience: 23 years
+-------------------------
+Doctor ID: 121
+Name: Dr. Usman Javed
+Specialization: Gynecologist
+Department: OPD
+Contact: 0332-6475691
+Experience: 2 years
+-------------------------
+Doctor ID: 122
+Name: Dr. Nimra Iqbal
+Specialization: Plastic Surgeon
+Department: Surgery
+Contact: 0332-8245206
+Experience: 12 years
+-------------------------
+Doctor ID: 123
+Name: Dr. Sajid Dar
+Specialization: Plastic Surgeon
+Department: Surgery
+Contact: 0307-2233237
+Experience: 6 years
+-------------------------
+Doctor ID: 124
+Name: Dr. Talha Abbasi
+Specialization: Gynecologist
+Department: OPD
+Contact: 0331-2787627
+Experience: 6 years
+-------------------------
+Doctor ID: 125
+Name: Dr. Rukhsar Niazi
+Specialization: Pediatrician
+Department: OPD
+Contact: 0303-3223098
+Experience: 6 years
+-------------------------
+Doctor ID: 126
+Name: Dr. Amna Malik
+Specialization: Psychiatrist
+Department: OPD
+Contact: 0302-6937696
+Experience: 6 years
+-------------------------
+Doctor ID: 127
+Name: Dr. Ayesha Dar
+Specialization: Cardiac Surgeon
+Department: Surgery
+Contact: 0333-7506196
+Experience: 6 years
+-------------------------
+Doctor ID: 128
+Name: Dr. Talha Baig
+Specialization: Intensivist
+Department: ICU
+Contact: 0304-5511711
+Experience: 20 years
+-------------------------
+Doctor ID: 129
+Name: Dr. Zubair Khokhar
+Specialization: Neurologist
+Department: OPD
+Contact: 0321-8064924
+Experience: 20 years
+-------------------------
+Doctor ID: 130
+Name: Dr. Areeba Awan
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0345-4280754
+Experience: 30 years
+-------------------------
+Doctor ID: 131
+Name: Dr. Yasir Javed
+Specialization: Pediatrician
+Department: OPD
+Contact: 0332-6528792
+Experience: 29 years
+-------------------------
+Doctor ID: 132
+Name: Dr. Hamza Abbasi
+Specialization: Ophthalmologist
+Department: OPD
+Contact: 0306-9036449
+Experience: 21 years
+-------------------------
+Doctor ID: 133
+Name: Dr. Kinza Mughal
+Specialization: Gynecologist
+Department: OPD
+Contact: 0307-6467463
+Experience: 25 years
+-------------------------
+Doctor ID: 134
+Name: Dr. Noor Zafar
+Specialization: Gynecologist
+Department: OPD
+Contact: 0306-4018677
+Experience: 2 years
+-------------------------
+Doctor ID: 135
+Name: Dr. Owais Dar
+Specialization: Hospitalist
+Department: Wards
+Contact: 0302-7864256
+Experience: 32 years
+-------------------------
+Doctor ID: 136
+Name: Dr. Rizwan Ansari
+Specialization: Pediatrician
+Department: OPD
+Contact: 0333-7324856
+Experience: 5 years
+-------------------------
+Doctor ID: 137
+Name: Dr. Warda Gilani
+Specialization: Urologist
+Department: OPD
+Contact: 0346-8017921
+Experience: 35 years
+-------------------------
+Doctor ID: 138
+Name: Dr. Imran Awan
+Specialization: ENT Specialist
+Department: OPD
+Contact: 0331-3790696
+Experience: 3 years
+-------------------------
+Doctor ID: 139
+Name: Dr. Shazia Mirza
+Specialization: Plastic Surgeon
+Department: Surgery
+Contact: 0300-2654343
+Experience: 17 years
+-------------------------
+Doctor ID: 140
+Name: Dr. Owais Akhtar
+Specialization: Endocrinologist
+Department: OPD
+Contact: 0332-8768911
+Experience: 33 years
+-------------------------
+Doctor ID: 141
+Name: Dr. Amna Dar
+Specialization: General Physician
+Department: OPD
+Contact: 0333-2440404
+Experience: 8 years
+-------------------------
+Doctor ID: 142
+Name: Dr. Mahnoor Javed
+Specialization: Radiologist
+Department: Radiology
+Contact: 0334-4470657
+Experience: 34 years
+-------------------------
+Doctor ID: 143
+Name: Dr. Owais Warraich
+Specialization: Trauma Specialist
+Department: Emergency
+Contact: 0323-2126998
+Experience: 20 years
+-------------------------
+Doctor ID: 144
+Name: Dr. Ali Javed
+Specialization: Endocrinologist
+Department: OPD
+Contact: 0303-3757404
+Experience: 16 years
+-------------------------
+Doctor ID: 145
+Name: Dr. Rida Khokhar
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0334-4889890
+Experience: 26 years
+-------------------------
+Doctor ID: 146
+Name: Dr. Tahira Malik
+Specialization: Neurosurgeon
+Department: Surgery
+Contact: 0306-8542617
+Experience: 28 years
+-------------------------
+Doctor ID: 147
+Name: Dr. Shahid Niazi
+Specialization: Endocrinologist
+Department: OPD
+Contact: 0302-2707116
+Experience: 35 years
+-------------------------
+Doctor ID: 148
+Name: Dr. Shoaib Raza
+Specialization: ENT Specialist
+Department: OPD
+Contact: 0321-9212178
+Experience: 34 years
+-------------------------
+Doctor ID: 149
+Name: Dr. Aqsa Gilani
+Specialization: Hospitalist
+Department: Wards
+Contact: 0303-6837206
+Experience: 23 years
+-------------------------
+Doctor ID: 150
+Name: Dr. Aqsa Latif
+Specialization: Radiologist
+Department: Radiology
+Contact: 0302-3247270
+Experience: 21 years
+-------------------------
+Doctor ID: 151
+Name: Dr. Asad Akhtar
+Specialization: Pediatrician
+Department: OPD
+Contact: 0304-9570219
+Experience: 25 years
+-------------------------
+Doctor ID: 152
+Name: Dr. Shazia Gill
+Specialization: Neurologist
+Department: OPD
+Contact: 0345-3906397
+Experience: 11 years
+-------------------------
+Doctor ID: 153
+Name: Dr. Danish Warraich
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0301-7023677
+Experience: 1 years
+-------------------------
+Doctor ID: 154
+Name: Dr. Rida Rehman
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0345-7864135
+Experience: 32 years
+-------------------------
+Doctor ID: 155
+Name: Dr. Rabia Butt
+Specialization: Psychiatrist
+Department: OPD
+Contact: 0300-4699871
+Experience: 19 years
+-------------------------
+Doctor ID: 156
+Name: Dr. Rabia Tiwana
+Specialization: Dermatologist
+Department: OPD
+Contact: 0345-9569902
+Experience: 8 years
+-------------------------
+Doctor ID: 157
+Name: Dr. Nida Sheikh
+Specialization: Cardiac Surgeon
+Department: Surgery
+Contact: 0334-4666525
+Experience: 28 years
+-------------------------
+Doctor ID: 158
+Name: Dr. Hamza Sheikh
+Specialization: Ophthalmologist
+Department: OPD
+Contact: 0334-5409307
+Experience: 23 years
+-------------------------
+Doctor ID: 159
+Name: Dr. Noor Awan
+Specialization: Radiologist
+Department: Radiology
+Contact: 0306-6882609
+Experience: 28 years
+-------------------------
+Doctor ID: 160
+Name: Dr. Shahid Qureshi
+Specialization: Neurologist
+Department: OPD
+Contact: 0331-9930189
+Experience: 18 years
+-------------------------
+Doctor ID: 161
+Name: Dr. Kinza Dar
+Specialization: Neurosurgeon
+Department: Surgery
+Contact: 0321-9630451
+Experience: 7 years
+-------------------------
+Doctor ID: 162
+Name: Dr. Saad Siddiqui
+Specialization: Gynecologist
+Department: OPD
+Contact: 0304-5188889
+Experience: 10 years
+-------------------------
+Doctor ID: 163
+Name: Dr. Mariam Ansari
+Specialization: Intensivist
+Department: ICU
+Contact: 0321-7949543
+Experience: 25 years
+-------------------------
+Doctor ID: 164
+Name: Dr. Khadija Niazi
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0331-8628527
+Experience: 32 years
+-------------------------
+Doctor ID: 165
+Name: Dr. Shoaib Iqbal
+Specialization: General Physician
+Department: OPD
+Contact: 0302-9966154
+Experience: 26 years
+-------------------------
+Doctor ID: 166
+Name: Dr. Irfan Niazi
+Specialization: Gynecologist
+Department: OPD
+Contact: 0323-5757902
+Experience: 22 years
+-------------------------
+Doctor ID: 167
+Name: Dr. Anum Qureshi
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0301-2670586
+Experience: 30 years
+-------------------------
+Doctor ID: 168
+Name: Dr. Aleena Khan
+Specialization: Neurologist
+Department: OPD
+Contact: 0333-4394336
+Experience: 9 years
+-------------------------
+Doctor ID: 169
+Name: Dr. Saad Butt
+Specialization: Pathologist
+Department: Laboratory
+Contact: 0331-5200835
+Experience: 6 years
+-------------------------
+Doctor ID: 170
+Name: Dr. Hussain Gilani
+Specialization: Ophthalmologist
+Department: OPD
+Contact: 0322-4928281
+Experience: 28 years
+-------------------------
+Doctor ID: 171
+Name: Dr. Shahid Sial
+Specialization: General Surgeon
+Department: Surgery
+Contact: 0302-3226333
+Experience: 15 years
+-------------------------
+Doctor ID: 172
+Name: Dr. Ahmed Javed
+Specialization: Trauma Specialist
+Department: Emergency
+Contact: 0303-8085252
+Experience: 9 years
+-------------------------
+Doctor ID: 173
+Name: Dr. Sana Mirza
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0303-6257165
+Experience: 24 years
+-------------------------
+Doctor ID: 174
+Name: Dr. Iqra Ansari
+Specialization: Pathologist
+Department: Laboratory
+Contact: 0302-9900451
+Experience: 1 years
+-------------------------
+Doctor ID: 175
+Name: Dr. Farah Bhatti
+Specialization: Neurosurgeon
+Department: Surgery
+Contact: 0304-7907345
+Experience: 29 years
+-------------------------
+Doctor ID: 176
+Name: Dr. Faisal Raza
+Specialization: Radiologist
+Department: Radiology
+Contact: 0332-6897789
+Experience: 28 years
+-------------------------
+Doctor ID: 177
+Name: Dr. Zain Hayat
+Specialization: Neurologist
+Department: OPD
+Contact: 0322-1450038
+Experience: 20 years
+-------------------------
+Doctor ID: 178
+Name: Dr. Yasir Dar
+Specialization: Urologist
+Department: OPD
+Contact: 0301-5015476
+Experience: 32 years
+-------------------------
+Doctor ID: 179
+Name: Dr. Javeria Chaudhry
+Specialization: Dermatologist
+Department: OPD
+Contact: 0346-1202450
+Experience: 24 years
+-------------------------
+Doctor ID: 180
+Name: Dr. Sumbal Bukhari
+Specialization: Internal Medicine
+Department: Wards
+Contact: 0331-3898604
+Experience: 31 years
+-------------------------
+Doctor ID: 181
+Name: Dr. Abdullah Chaudhry
+Specialization: Internal Medicine
+Department: Wards
+Contact: 0300-5398739
+Experience: 14 years
+-------------------------
+Doctor ID: 182
+Name: Dr. Khadija Dar
+Specialization: General Physician
+Department: OPD
+Contact: 0346-7969792
+Experience: 28 years
+-------------------------
+Doctor ID: 183
+Name: Dr. Sana Rehman
+Specialization: Intensivist
+Department: ICU
+Contact: 0306-3606795
+Experience: 35 years
+-------------------------
+Doctor ID: 184
+Name: Dr. Hamza Khokhar
+Specialization: Urologist
+Department: OPD
+Contact: 0307-1971500
+Experience: 16 years
+-------------------------
+Doctor ID: 185
+Name: Dr. Shoaib Mehmood
+Specialization: Gynecologist
+Department: OPD
+Contact: 0301-6189026
+Experience: 12 years
+-------------------------
+Doctor ID: 186
+Name: Dr. Ahmed Baig
+Specialization: Endocrinologist
+Department: OPD
+Contact: 0345-6816746
+Experience: 34 years
+-------------------------
+Doctor ID: 187
+Name: Dr. Umar Siddiqui
+Specialization: Trauma Specialist
+Department: Emergency
+Contact: 0321-2980663
+Experience: 2 years
+-------------------------
+Doctor ID: 188
+Name: Dr. Alina Chaudhry
+Specialization: Gynecologist
+Department: OPD
+Contact: 0321-2293020
+Experience: 32 years
+-------------------------
+Doctor ID: 189
+Name: Dr. Irfan Zafar
+Specialization: Trauma Specialist
+Department: Emergency
+Contact: 0305-7168777
+Experience: 11 years
+-------------------------
+Doctor ID: 190
+Name: Dr. Waqas Rehman
+Specialization: Cardiologist
+Department: OPD
+Contact: 0300-1738833
+Experience: 1 years
+-------------------------
+Doctor ID: 191
+Name: Dr. Samina Ansari
+Specialization: Psychiatrist
+Department: OPD
+Contact: 0305-1593302
+Experience: 27 years
+-------------------------
+Doctor ID: 192
+Name: Dr. Sidra Niazi
+Specialization: Dermatologist
+Department: OPD
+Contact: 0302-7254683
+Experience: 8 years
+-------------------------
+Doctor ID: 193
+Name: Dr. Waqas Nawaz
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0301-7726402
+Experience: 5 years
+-------------------------
+Doctor ID: 194
+Name: Dr. Sidra Butt
+Specialization: Pathologist
+Department: Laboratory
+Contact: 0334-1133700
+Experience: 24 years
+-------------------------
+Doctor ID: 195
+Name: Dr. Aqsa Awan
+Specialization: Urologist
+Department: OPD
+Contact: 0334-7178606
+Experience: 32 years
+-------------------------
+Doctor ID: 196
+Name: Dr. Tariq Khan
+Specialization: Internal Medicine
+Department: Wards
+Contact: 0333-1401147
+Experience: 15 years
+-------------------------
+Doctor ID: 197
+Name: Dr. Ayesha Shah
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0322-2743975
+Experience: 14 years
+-------------------------
+Doctor ID: 198
+Name: Dr. Mariam Qureshi
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0304-5694689
+Experience: 6 years
+-------------------------
+Doctor ID: 199
+Name: Dr. Rukhsar Tiwana
+Specialization: Dermatologist
+Department: OPD
+Contact: 0302-2603516
+Experience: 33 years
+-------------------------
+Doctor ID: 200
+Name: Dr. Abdullah Zafar
+Specialization: Gynecologist
+Department: OPD
+Contact: 0301-8297801
+Experience: 9 years
+-------------------------
+Doctor ID: 201
+Name: Dr. Tahira Abbasi
+Specialization: Pediatrician
+Department: OPD
+Contact: 0323-8596016
+Experience: 18 years
+-------------------------
+Doctor ID: 202
+Name: Dr. Abdullah Mirza
+Specialization: Dermatologist
+Department: OPD
+Contact: 0304-2772642
+Experience: 11 years
+-------------------------
+Doctor ID: 203
+Name: Dr. Noor Farooq
+Specialization: ENT Specialist
+Department: OPD
+Contact: 0331-4483557
+Experience: 29 years
+-------------------------
+Doctor ID: 204
+Name: Dr. Bilal Baig
+Specialization: Pediatrician
+Department: OPD
+Contact: 0322-1676621
+Experience: 14 years
+-------------------------
+Doctor ID: 205
+Name: Dr. Bilal Awan
+Specialization: Radiologist
+Department: Radiology
+Contact: 0331-7647878
+Experience: 33 years
+-------------------------
+Doctor ID: 206
+Name: Dr. Mehwish Malik
+Specialization: Pediatrician
+Department: OPD
+Contact: 0332-8586676
+Experience: 16 years
+-------------------------
+Doctor ID: 207
+Name: Dr. Kamran Khan
+Specialization: Cardiologist
+Department: OPD
+Contact: 0301-4729376
+Experience: 9 years
+-------------------------
+Doctor ID: 208
+Name: Dr. Sana Latif
+Specialization: Gynecologist
+Department: OPD
+Contact: 0321-2258076
+Experience: 2 years
+-------------------------
+Doctor ID: 209
+Name: Dr. Iqra Butt
+Specialization: Internal Medicine
+Department: Wards
+Contact: 0323-3055673
+Experience: 3 years
+-------------------------
+Doctor ID: 210
+Name: Dr. Daniyal Khokhar
+Specialization: Internal Medicine
+Department: Wards
+Contact: 0332-9323619
+Experience: 2 years
+-------------------------
+Doctor ID: 211
+Name: Dr. Salman Bhatti
+Specialization: Gynecologist
+Department: OPD
+Contact: 0305-5613428
+Experience: 18 years
+-------------------------
+Doctor ID: 212
+Name: Dr. Sajid Mehmood
+Specialization: Neurologist
+Department: OPD
+Contact: 0307-5951043
+Experience: 32 years
+-------------------------
+Doctor ID: 213
+Name: Dr. Maryam Butt
+Specialization: Orthopedic Specialist
+Department: OPD
+Contact: 0321-7425930
+Experience: 9 years
+-------------------------
+Doctor ID: 214
+Name: Dr. Rehan Malik
+Specialization: Ophthalmologist
+Department: OPD
+Contact: 0332-7024901
+Experience: 31 years
+-------------------------
+Doctor ID: 215
+Name: Dr. Sumbal Rehman
+Specialization: Trauma Specialist
+Department: Emergency
+Contact: 0323-7515956
+Experience: 18 years
+-------------------------
+Doctor ID: 216
+Name: Dr. Ali Niazi
+Specialization: ENT Specialist
+Department: OPD
+Contact: 0301-8913550
+Experience: 34 years
+-------------------------
+Doctor ID: 217
+Name: Dr. Zubair Mirza
+Specialization: Urologist
+Department: OPD
+Contact: 0307-5045872
+Experience: 18 years
+-------------------------
+Doctor ID: 218
+Name: Dr. Daniyal Shah
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0331-3914404
+Experience: 12 years
+-------------------------
+Doctor ID: 219
+Name: Dr. Warda Malik
+Specialization: ENT Specialist
+Department: OPD
+Contact: 0331-3384080
+Experience: 13 years
+-------------------------
+Doctor ID: 220
+Name: Dr. Mehwish Mughal
+Specialization: Radiologist
+Department: Radiology
+Contact: 0301-2514267
+Experience: 4 years
+-------------------------
+Doctor ID: 221
+Name: Dr. Moiz Sial
+Specialization: Dermatologist
+Department: OPD
+Contact: 0300-6565572
+Experience: 13 years
+-------------------------
+Doctor ID: 222
+Name: Dr. Danish Qureshi
+Specialization: Radiologist
+Department: Radiology
+Contact: 0300-3478196
+Experience: 10 years
+-------------------------
+Doctor ID: 223
+Name: Dr. Umar Gilani
+Specialization: Anesthesiologist
+Department: ICU
+Contact: 0303-6646557
+Experience: 20 years
+-------------------------
+Doctor ID: 224
+Name: Dr. Mariam Abbasi
+Specialization: Neurologist
+Department: OPD
+Contact: 0305-6986539
+Experience: 15 years
+-------------------------
+Doctor ID: 225
+Name: Dr. Mahnoor Dar
+Specialization: Neurosurgeon
+Department: Surgery
+Contact: 0304-3981450
+Experience: 1 years
+-------------------------
+Doctor ID: 226
+Name: Dr. Asad Hayat
+Specialization: Hospitalist
+Department: Wards
+Contact: 0323-4706007
+Experience: 7 years
+-------------------------
+Doctor ID: 227
+Name: Dr. Hira Awan
+Specialization: Internal Medicine
+Department: Wards
+Contact: 0331-6360633
+Experience: 11 years
+-------------------------
+Doctor ID: 228
+Name: Dr. Komal Khan
+Specialization: General Surgeon
+Department: Surgery
+Contact: 0321-4517918
+Experience: 16 years
+-------------------------
+Doctor ID: 229
+Name: Dr. Amna Khan
+Specialization: Cardiac Surgeon
+Department: Surgery
+Contact: 0301-7474950
+Experience: 29 years
+-------------------------
+Doctor ID: 230
+Name: Dr. Mariam Shah
+Specialization: Intensivist
+Department: ICU
+Contact: 0331-7297287
+Experience: 7 years
+-------------------------
+Doctor ID: 231
+Name: Dr. Owais Chaudhry
+Specialization: Radiologist
+Department: Radiology
+Contact: 0301-5947745
+Experience: 2 years
+-------------------------
+Doctor ID: 232
+Name: Dr. Fahad Baig
+Specialization: Cardiologist
+Department: OPD
+Contact: 0332-3699529
+Experience: 5 years
+-------------------------
+Doctor ID: 233
+Name: Dr. Javeria Mehmood
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0345-1519979
+Experience: 28 years
+-------------------------
+Doctor ID: 234
+Name: Dr. Rabia Qureshi
+Specialization: Internal Medicine
+Department: Wards
+Contact: 0303-6554845
+Experience: 14 years
+-------------------------
+Doctor ID: 235
+Name: Dr. Kinza Lodhi
+Specialization: Hospitalist
+Department: Wards
+Contact: 0307-2609202
+Experience: 4 years
+-------------------------
+Doctor ID: 236
+Name: Dr. Sadia Qureshi
+Specialization: Orthopedic Specialist
+Department: OPD
+Contact: 0331-1064014
+Experience: 28 years
+-------------------------
+Doctor ID: 237
+Name: Dr. Saima Mirza
+Specialization: Ophthalmologist
+Department: OPD
+Contact: 0300-4472094
+Experience: 11 years
+-------------------------
+Doctor ID: 238
+Name: Dr. Noor Lodhi
+Specialization: General Surgeon
+Department: Surgery
+Contact: 0332-8901136
+Experience: 32 years
+-------------------------
+Doctor ID: 239
+Name: Dr. Rehan Shah
+Specialization: Pathologist
+Department: Laboratory
+Contact: 0305-7224691
+Experience: 25 years
+-------------------------
+Doctor ID: 240
+Name: Dr. Rizwan Warraich
+Specialization: Psychiatrist
+Department: OPD
+Contact: 0334-5419132
+Experience: 15 years
+-------------------------
+Doctor ID: 241
+Name: Dr. Imran Butt
+Specialization: Radiologist
+Department: Radiology
+Contact: 0331-7945543
+Experience: 15 years
+-------------------------
+Doctor ID: 242
+Name: Dr. Nida Sial
+Specialization: Plastic Surgeon
+Department: Surgery
+Contact: 0307-8990355
+Experience: 20 years
+-------------------------
+Doctor ID: 243
+Name: Dr. Kashif Zafar
+Specialization: Endocrinologist
+Department: OPD
+Contact: 0346-3473761
+Experience: 8 years
+-------------------------
+Doctor ID: 244
+Name: Dr. Zubair Bhatti
+Specialization: Hospitalist
+Department: Wards
+Contact: 0306-3117049
+Experience: 3 years
+-------------------------
+Doctor ID: 245
+Name: Dr. Saima Ansari
+Specialization: Ophthalmologist
+Department: OPD
+Contact: 0321-6364506
+Experience: 5 years
+-------------------------
+Doctor ID: 246
+Name: Dr. Rida Abbasi
+Specialization: Orthopedic Specialist
+Department: OPD
+Contact: 0321-9718920
+Experience: 30 years
+-------------------------
+Doctor ID: 247
+Name: Dr. Noor Bukhari
+Specialization: Pathologist
+Department: Laboratory
+Contact: 0304-3486379
+Experience: 7 years
+-------------------------
+Doctor ID: 248
+Name: Dr. Nida Iqbal
+Specialization: Pathologist
+Department: Laboratory
+Contact: 0333-5431477
+Experience: 25 years
+-------------------------
+Doctor ID: 249
+Name: Dr. Asad Niazi
+Specialization: Plastic Surgeon
+Department: Surgery
+Contact: 0332-3413447
+Experience: 26 years
+-------------------------
+Doctor ID: 250
+Name: Dr. Hussain Sial
+Specialization: ENT Specialist
+Department: OPD
+Contact: 0321-7248518
+Experience: 2 years
+-------------------------
+Doctor ID: 251
+Name: Dr. Hina Mughal
+Specialization: Pediatrician
+Department: OPD
+Contact: 0303-4824490
+Experience: 9 years
+-------------------------
+Doctor ID: 252
+Name: Dr. Javeria Butt
+Specialization: Endocrinologist
+Department: OPD
+Contact: 0306-8410774
+Experience: 14 years
+-------------------------
+Doctor ID: 253
+Name: Dr. Alina Akhtar
+Specialization: Pathologist
+Department: Laboratory
+Contact: 0301-9644791
+Experience: 11 years
+-------------------------
+Doctor ID: 254
+Name: Dr. Iqra Nawaz
+Specialization: Endocrinologist
+Department: OPD
+Contact: 0300-3914829
+Experience: 13 years
+-------------------------
+Doctor ID: 255
+Name: Dr. Adnan Sheikh
+Specialization: Pathologist
+Department: Laboratory
+Contact: 0334-1848243
+Experience: 24 years
+-------------------------
+Doctor ID: 256
+Name: Dr. Aleena Rehman
+Specialization: Anesthesiologist
+Department: ICU
+Contact: 0332-3078241
+Experience: 2 years
+-------------------------
+Doctor ID: 257
+Name: Dr. Mehwish Sial
+Specialization: Psychiatrist
+Department: OPD
+Contact: 0331-6775539
+Experience: 11 years
+-------------------------
+Doctor ID: 258
+Name: Dr. Junaid Malik
+Specialization: Radiologist
+Department: Radiology
+Contact: 0332-1833006
+Experience: 11 years
+-------------------------
+Doctor ID: 259
+Name: Dr. Waqas Bhatti
+Specialization: Radiologist
+Department: Radiology
+Contact: 0321-7870390
+Experience: 33 years
+-------------------------
+Doctor ID: 260
+Name: Dr. Nadeem Siddiqui
+Specialization: Ophthalmologist
+Department: OPD
+Contact: 0305-1141997
+Experience: 15 years
+-------------------------
+Doctor ID: 261
+Name: Dr. Shazia Shah
+Specialization: Pediatrician
+Department: OPD
+Contact: 0331-8700708
+Experience: 17 years
+-------------------------
+Doctor ID: 262
+Name: Dr. Warda Mirza
+Specialization: Pediatrician
+Department: OPD
+Contact: 0300-9581776
+Experience: 24 years
+-------------------------
+Doctor ID: 263
+Name: Dr. Fahad Niazi
+Specialization: Cardiac Surgeon
+Department: Surgery
+Contact: 0323-5645358
+Experience: 17 years
+-------------------------
+Doctor ID: 264
+Name: Dr. Tariq Nawaz
+Specialization: Cardiac Surgeon
+Department: Surgery
+Contact: 0307-1952520
+Experience: 26 years
+-------------------------
+Doctor ID: 265
+Name: Dr. Irfan Dar
+Specialization: Neurosurgeon
+Department: Surgery
+Contact: 0321-8022366
+Experience: 26 years
+-------------------------
+Doctor ID: 266
+Name: Dr. Fahad Rana
+Specialization: General Physician
+Department: OPD
+Contact: 0345-7014583
+Experience: 33 years
+-------------------------
+Doctor ID: 267
+Name: Dr. Junaid Mirza
+Specialization: Neurologist
+Department: OPD
+Contact: 0345-3146546
+Experience: 17 years
+-------------------------
+Doctor ID: 268
+Name: Dr. Sana Rana
+Specialization: Intensivist
+Department: ICU
+Contact: 0331-4746820
+Experience: 20 years
+-------------------------
+Doctor ID: 269
+Name: Dr. Areeba Latif
+Specialization: ENT Specialist
+Department: OPD
+Contact: 0322-8780612
+Experience: 8 years
+-------------------------
+Doctor ID: 270
+Name: Dr. Saima Rehman
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0303-7403346
+Experience: 34 years
+-------------------------
+Doctor ID: 271
+Name: Dr. Faisal Cheema
+Specialization: General Physician
+Department: OPD
+Contact: 0323-7865099
+Experience: 30 years
+-------------------------
+Doctor ID: 272
+Name: Dr. Bilal Mughal
+Specialization: Endocrinologist
+Department: OPD
+Contact: 0323-3966618
+Experience: 21 years
+-------------------------
+Doctor ID: 273
+Name: Dr. Hina Bhatti
+Specialization: General Surgeon
+Department: Surgery
+Contact: 0305-3658100
+Experience: 32 years
+-------------------------
+Doctor ID: 274
+Name: Dr. Sajid Khokhar
+Specialization: Intensivist
+Department: ICU
+Contact: 0333-7767819
+Experience: 28 years
+-------------------------
+Doctor ID: 275
+Name: Dr. Hassan Farooq
+Specialization: Hospitalist
+Department: Wards
+Contact: 0306-7259602
+Experience: 1 years
+-------------------------
+Doctor ID: 276
+Name: Dr. Ahmed Awan
+Specialization: Pathologist
+Department: Laboratory
+Contact: 0307-6777230
+Experience: 20 years
+-------------------------
+Doctor ID: 277
+Name: Dr. Rabia Chaudhry
+Specialization: Gynecologist
+Department: OPD
+Contact: 0301-6003003
+Experience: 19 years
+-------------------------
+Doctor ID: 278
+Name: Dr. Iqra Javed
+Specialization: Trauma Specialist
+Department: Emergency
+Contact: 0345-7027229
+Experience: 13 years
+-------------------------
+Doctor ID: 279
+Name: Dr. Waqas Rana
+Specialization: Gynecologist
+Department: OPD
+Contact: 0304-4543184
+Experience: 2 years
+-------------------------
+Doctor ID: 280
+Name: Dr. Umar Sheikh
+Specialization: Neurosurgeon
+Department: Surgery
+Contact: 0332-5291430
+Experience: 35 years
+-------------------------
+Doctor ID: 281
+Name: Dr. Ali Qureshi
+Specialization: General Surgeon
+Department: Surgery
+Contact: 0303-7992333
+Experience: 29 years
+-------------------------
+Doctor ID: 282
+Name: Dr. Zoya Ansari
+Specialization: Orthopedic Specialist
+Department: OPD
+Contact: 0306-1156104
+Experience: 20 years
+-------------------------
+Doctor ID: 283
+Name: Dr. Aqsa Hayat
+Specialization: Cardiologist
+Department: OPD
+Contact: 0304-8026730
+Experience: 7 years
+-------------------------
+Doctor ID: 284
+Name: Dr. Noor Mirza
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0345-4332737
+Experience: 13 years
+-------------------------
+Doctor ID: 285
+Name: Dr. Uzma Dar
+Specialization: Intensivist
+Department: ICU
+Contact: 0305-1661118
+Experience: 32 years
+-------------------------
+Doctor ID: 286
+Name: Dr. Laiba Khan
+Specialization: Pathologist
+Department: Laboratory
+Contact: 0300-2493219
+Experience: 8 years
+-------------------------
+Doctor ID: 287
+Name: Dr. Bilal Rehman
+Specialization: Radiologist
+Department: Radiology
+Contact: 0302-2699372
+Experience: 17 years
+-------------------------
+Doctor ID: 288
+Name: Dr. Areeba Tiwana
+Specialization: Plastic Surgeon
+Department: Surgery
+Contact: 0301-2674515
+Experience: 12 years
+-------------------------
+Doctor ID: 289
+Name: Dr. Sidra Khokhar
+Specialization: Radiologist
+Department: Radiology
+Contact: 0303-2593809
+Experience: 3 years
+-------------------------
+Doctor ID: 290
+Name: Dr. Fahad Iqbal
+Specialization: Neurologist
+Department: OPD
+Contact: 0334-5501484
+Experience: 6 years
+-------------------------
+Doctor ID: 291
+Name: Dr. Kamran Gilani
+Specialization: ENT Specialist
+Department: OPD
+Contact: 0332-8659448
+Experience: 18 years
+-------------------------
+Doctor ID: 292
+Name: Dr. Rabia Raza
+Specialization: Radiologist
+Department: Radiology
+Contact: 0304-1983923
+Experience: 11 years
+-------------------------
+Doctor ID: 293
+Name: Dr. Sumbal Warraich
+Specialization: Urologist
+Department: OPD
+Contact: 0305-7371160
+Experience: 23 years
+-------------------------
+Doctor ID: 294
+Name: Dr. Mariam Raza
+Specialization: Neurosurgeon
+Department: Surgery
+Contact: 0333-8393515
+Experience: 3 years
+-------------------------
+Doctor ID: 295
+Name: Dr. Ayesha Nawaz
+Specialization: Ophthalmologist
+Department: OPD
+Contact: 0307-6675742
+Experience: 34 years
+-------------------------
+Doctor ID: 296
+Name: Dr. Laiba Sial
+Specialization: Emergency Physician
+Department: Emergency
+Contact: 0331-7457158
+Experience: 10 years
+-------------------------
+Doctor ID: 297
+Name: Dr. Zubair Rehman
+Specialization: Radiologist
+Department: Radiology
+Contact: 0345-9318729
+Experience: 11 years
+-------------------------
+Doctor ID: 298
+Name: Dr. Laiba Javed
+Specialization: Psychiatrist
+Department: OPD
+Contact: 0321-1844744
+Experience: 33 years
+-------------------------
+Doctor ID: 299
+Name: Dr. Tahira Awan
+Specialization: Ophthalmologist
+Department: OPD
+Contact: 0302-8702329
+Experience: 29 years
+-------------------------
+Doctor ID: 300
+Name: Dr. Irfan Warraich
+Specialization: Radiologist
+Department: Radiology
+Contact: 0323-2991570
+Experience: 32 years
+-------------------------

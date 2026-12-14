@@ -1,0 +1,2100 @@
+Record ID: 8001
+Patient ID: 1221
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2025-02-06
+-------------------------
+Record ID: 8002
+Patient ID: 1022
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-06-09
+-------------------------
+Record ID: 8003
+Patient ID: 1240
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2025-06-18
+-------------------------
+Record ID: 8004
+Patient ID: 1193
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2026-04-03
+-------------------------
+Record ID: 8005
+Patient ID: 1061
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2026-05-03
+-------------------------
+Record ID: 8006
+Patient ID: 1054
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2026-10-04
+-------------------------
+Record ID: 8007
+Patient ID: 1014
+Diagnosis: Anemia
+Treatment: Iron supplements and diet
+Medicines: Ferrous sulfate; Folic acid
+Date: 2025-10-19
+-------------------------
+Record ID: 8008
+Patient ID: 1014
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2025-07-04
+-------------------------
+Record ID: 8009
+Patient ID: 1103
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2026-06-12
+-------------------------
+Record ID: 8010
+Patient ID: 1122
+Diagnosis: Urinary Tract Infection
+Treatment: Antibiotics and fluids
+Medicines: Nitrofurantoin; Cranberry extract
+Date: 2026-08-14
+-------------------------
+Record ID: 8011
+Patient ID: 1098
+Diagnosis: Gastritis
+Treatment: Antacid therapy and diet change
+Medicines: Omeprazole; Antacid syrup
+Date: 2026-03-08
+-------------------------
+Record ID: 8012
+Patient ID: 1068
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2025-06-09
+-------------------------
+Record ID: 8013
+Patient ID: 1223
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2026-04-26
+-------------------------
+Record ID: 8014
+Patient ID: 1074
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2026-05-12
+-------------------------
+Record ID: 8015
+Patient ID: 1174
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2025-12-16
+-------------------------
+Record ID: 8016
+Patient ID: 1175
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2025-02-15
+-------------------------
+Record ID: 8017
+Patient ID: 1235
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2026-08-13
+-------------------------
+Record ID: 8018
+Patient ID: 1245
+Diagnosis: Anemia
+Treatment: Iron supplements and diet
+Medicines: Ferrous sulfate; Folic acid
+Date: 2026-04-23
+-------------------------
+Record ID: 8019
+Patient ID: 1236
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2025-10-28
+-------------------------
+Record ID: 8020
+Patient ID: 1070
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-10-22
+-------------------------
+Record ID: 8021
+Patient ID: 1066
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2026-10-11
+-------------------------
+Record ID: 8022
+Patient ID: 1119
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2025-09-24
+-------------------------
+Record ID: 8023
+Patient ID: 1198
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2025-08-04
+-------------------------
+Record ID: 8024
+Patient ID: 1087
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2025-07-17
+-------------------------
+Record ID: 8025
+Patient ID: 1141
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-01-11
+-------------------------
+Record ID: 8026
+Patient ID: 1213
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2025-03-14
+-------------------------
+Record ID: 8027
+Patient ID: 1106
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2025-04-17
+-------------------------
+Record ID: 8028
+Patient ID: 1027
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2026-05-09
+-------------------------
+Record ID: 8029
+Patient ID: 1057
+Diagnosis: Anemia
+Treatment: Iron supplements and diet
+Medicines: Ferrous sulfate; Folic acid
+Date: 2025-11-11
+-------------------------
+Record ID: 8030
+Patient ID: 1050
+Diagnosis: Pneumonia
+Treatment: Antibiotics and oxygen support
+Medicines: Amoxicillin; Azithromycin
+Date: 2025-02-07
+-------------------------
+Record ID: 8031
+Patient ID: 1159
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2025-04-11
+-------------------------
+Record ID: 8032
+Patient ID: 1241
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2026-10-21
+-------------------------
+Record ID: 8033
+Patient ID: 1244
+Diagnosis: Migraine
+Treatment: Pain management and rest
+Medicines: Sumatriptan; Ibuprofen
+Date: 2026-10-26
+-------------------------
+Record ID: 8034
+Patient ID: 1182
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2025-05-11
+-------------------------
+Record ID: 8035
+Patient ID: 1220
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2026-11-04
+-------------------------
+Record ID: 8036
+Patient ID: 1097
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2026-09-20
+-------------------------
+Record ID: 8037
+Patient ID: 1230
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2025-05-02
+-------------------------
+Record ID: 8038
+Patient ID: 1065
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2025-11-22
+-------------------------
+Record ID: 8039
+Patient ID: 1170
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2025-03-22
+-------------------------
+Record ID: 8040
+Patient ID: 1237
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2025-11-04
+-------------------------
+Record ID: 8041
+Patient ID: 1178
+Diagnosis: Bronchitis
+Treatment: Cough suppressant and rest
+Medicines: Ambroxol; Azithromycin
+Date: 2025-12-24
+-------------------------
+Record ID: 8042
+Patient ID: 1042
+Diagnosis: Pneumonia
+Treatment: Antibiotics and oxygen support
+Medicines: Amoxicillin; Azithromycin
+Date: 2025-03-20
+-------------------------
+Record ID: 8043
+Patient ID: 1199
+Diagnosis: Pneumonia
+Treatment: Antibiotics and oxygen support
+Medicines: Amoxicillin; Azithromycin
+Date: 2025-03-08
+-------------------------
+Record ID: 8044
+Patient ID: 1100
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2026-01-05
+-------------------------
+Record ID: 8045
+Patient ID: 1067
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2025-10-20
+-------------------------
+Record ID: 8046
+Patient ID: 1113
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2025-03-16
+-------------------------
+Record ID: 8047
+Patient ID: 1238
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2025-08-10
+-------------------------
+Record ID: 8048
+Patient ID: 1101
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2025-07-15
+-------------------------
+Record ID: 8049
+Patient ID: 1028
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2025-06-08
+-------------------------
+Record ID: 8050
+Patient ID: 1197
+Diagnosis: Depression
+Treatment: Counseling and medication
+Medicines: Sertraline
+Date: 2026-04-22
+-------------------------
+Record ID: 8051
+Patient ID: 1158
+Diagnosis: Migraine
+Treatment: Pain management and rest
+Medicines: Sumatriptan; Ibuprofen
+Date: 2025-04-25
+-------------------------
+Record ID: 8052
+Patient ID: 1184
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2025-10-14
+-------------------------
+Record ID: 8053
+Patient ID: 1009
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2025-03-19
+-------------------------
+Record ID: 8054
+Patient ID: 1147
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2025-10-05
+-------------------------
+Record ID: 8055
+Patient ID: 1005
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2026-07-06
+-------------------------
+Record ID: 8056
+Patient ID: 1168
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2025-01-01
+-------------------------
+Record ID: 8057
+Patient ID: 1171
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2026-03-08
+-------------------------
+Record ID: 8058
+Patient ID: 1039
+Diagnosis: Pneumonia
+Treatment: Antibiotics and oxygen support
+Medicines: Amoxicillin; Azithromycin
+Date: 2026-01-02
+-------------------------
+Record ID: 8059
+Patient ID: 1148
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2025-01-04
+-------------------------
+Record ID: 8060
+Patient ID: 1182
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2026-06-27
+-------------------------
+Record ID: 8061
+Patient ID: 1112
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2026-03-22
+-------------------------
+Record ID: 8062
+Patient ID: 1139
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2025-09-08
+-------------------------
+Record ID: 8063
+Patient ID: 1099
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2026-06-18
+-------------------------
+Record ID: 8064
+Patient ID: 1146
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2026-08-17
+-------------------------
+Record ID: 8065
+Patient ID: 1086
+Diagnosis: Anemia
+Treatment: Iron supplements and diet
+Medicines: Ferrous sulfate; Folic acid
+Date: 2025-12-03
+-------------------------
+Record ID: 8066
+Patient ID: 1015
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2026-12-04
+-------------------------
+Record ID: 8067
+Patient ID: 1094
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2026-08-16
+-------------------------
+Record ID: 8068
+Patient ID: 1021
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2026-05-23
+-------------------------
+Record ID: 8069
+Patient ID: 1166
+Diagnosis: Urinary Tract Infection
+Treatment: Antibiotics and fluids
+Medicines: Nitrofurantoin; Cranberry extract
+Date: 2025-08-12
+-------------------------
+Record ID: 8070
+Patient ID: 1142
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2025-02-13
+-------------------------
+Record ID: 8071
+Patient ID: 1170
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2025-07-28
+-------------------------
+Record ID: 8072
+Patient ID: 1179
+Diagnosis: Urinary Tract Infection
+Treatment: Antibiotics and fluids
+Medicines: Nitrofurantoin; Cranberry extract
+Date: 2026-03-08
+-------------------------
+Record ID: 8073
+Patient ID: 1162
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2026-02-04
+-------------------------
+Record ID: 8074
+Patient ID: 1022
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2026-12-04
+-------------------------
+Record ID: 8075
+Patient ID: 1189
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2025-07-27
+-------------------------
+Record ID: 8076
+Patient ID: 1010
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2025-08-02
+-------------------------
+Record ID: 8077
+Patient ID: 1185
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2026-10-20
+-------------------------
+Record ID: 8078
+Patient ID: 1126
+Diagnosis: Gastritis
+Treatment: Antacid therapy and diet change
+Medicines: Omeprazole; Antacid syrup
+Date: 2026-03-07
+-------------------------
+Record ID: 8079
+Patient ID: 1203
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2026-08-22
+-------------------------
+Record ID: 8080
+Patient ID: 1128
+Diagnosis: Urinary Tract Infection
+Treatment: Antibiotics and fluids
+Medicines: Nitrofurantoin; Cranberry extract
+Date: 2026-08-15
+-------------------------
+Record ID: 8081
+Patient ID: 1248
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2025-01-17
+-------------------------
+Record ID: 8082
+Patient ID: 1087
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2025-03-02
+-------------------------
+Record ID: 8083
+Patient ID: 1202
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-02-16
+-------------------------
+Record ID: 8084
+Patient ID: 1031
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2025-08-21
+-------------------------
+Record ID: 8085
+Patient ID: 1118
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2026-08-18
+-------------------------
+Record ID: 8086
+Patient ID: 1190
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2026-10-06
+-------------------------
+Record ID: 8087
+Patient ID: 1237
+Diagnosis: Gastritis
+Treatment: Antacid therapy and diet change
+Medicines: Omeprazole; Antacid syrup
+Date: 2025-03-18
+-------------------------
+Record ID: 8088
+Patient ID: 1189
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2025-06-05
+-------------------------
+Record ID: 8089
+Patient ID: 1168
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2025-01-20
+-------------------------
+Record ID: 8090
+Patient ID: 1233
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2026-11-18
+-------------------------
+Record ID: 8091
+Patient ID: 1063
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2025-05-22
+-------------------------
+Record ID: 8092
+Patient ID: 1045
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2026-12-04
+-------------------------
+Record ID: 8093
+Patient ID: 1232
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2025-12-07
+-------------------------
+Record ID: 8094
+Patient ID: 1117
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2026-11-10
+-------------------------
+Record ID: 8095
+Patient ID: 1214
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2026-10-18
+-------------------------
+Record ID: 8096
+Patient ID: 1210
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2025-04-25
+-------------------------
+Record ID: 8097
+Patient ID: 1128
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2026-10-22
+-------------------------
+Record ID: 8098
+Patient ID: 1057
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2025-03-09
+-------------------------
+Record ID: 8099
+Patient ID: 1110
+Diagnosis: Migraine
+Treatment: Pain management and rest
+Medicines: Sumatriptan; Ibuprofen
+Date: 2026-01-10
+-------------------------
+Record ID: 8100
+Patient ID: 1084
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2025-05-12
+-------------------------
+Record ID: 8101
+Patient ID: 1140
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2025-06-01
+-------------------------
+Record ID: 8102
+Patient ID: 1215
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-08-23
+-------------------------
+Record ID: 8103
+Patient ID: 1152
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2025-07-10
+-------------------------
+Record ID: 8104
+Patient ID: 1017
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-05-12
+-------------------------
+Record ID: 8105
+Patient ID: 1037
+Diagnosis: Pneumonia
+Treatment: Antibiotics and oxygen support
+Medicines: Amoxicillin; Azithromycin
+Date: 2026-04-06
+-------------------------
+Record ID: 8106
+Patient ID: 1179
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2026-02-15
+-------------------------
+Record ID: 8107
+Patient ID: 1043
+Diagnosis: Depression
+Treatment: Counseling and medication
+Medicines: Sertraline
+Date: 2026-05-02
+-------------------------
+Record ID: 8108
+Patient ID: 1237
+Diagnosis: Gastritis
+Treatment: Antacid therapy and diet change
+Medicines: Omeprazole; Antacid syrup
+Date: 2026-10-08
+-------------------------
+Record ID: 8109
+Patient ID: 1035
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2025-04-19
+-------------------------
+Record ID: 8110
+Patient ID: 1097
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2025-06-22
+-------------------------
+Record ID: 8111
+Patient ID: 1226
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2026-06-23
+-------------------------
+Record ID: 8112
+Patient ID: 1002
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2025-01-08
+-------------------------
+Record ID: 8113
+Patient ID: 1238
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2025-04-08
+-------------------------
+Record ID: 8114
+Patient ID: 1228
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2025-11-11
+-------------------------
+Record ID: 8115
+Patient ID: 1178
+Diagnosis: Bronchitis
+Treatment: Cough suppressant and rest
+Medicines: Ambroxol; Azithromycin
+Date: 2026-06-12
+-------------------------
+Record ID: 8116
+Patient ID: 1053
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2025-06-07
+-------------------------
+Record ID: 8117
+Patient ID: 1134
+Diagnosis: Pneumonia
+Treatment: Antibiotics and oxygen support
+Medicines: Amoxicillin; Azithromycin
+Date: 2026-05-14
+-------------------------
+Record ID: 8118
+Patient ID: 1062
+Diagnosis: Bronchitis
+Treatment: Cough suppressant and rest
+Medicines: Ambroxol; Azithromycin
+Date: 2025-07-11
+-------------------------
+Record ID: 8119
+Patient ID: 1178
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2025-02-11
+-------------------------
+Record ID: 8120
+Patient ID: 1047
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2026-07-08
+-------------------------
+Record ID: 8121
+Patient ID: 1244
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2025-04-07
+-------------------------
+Record ID: 8122
+Patient ID: 1090
+Diagnosis: Urinary Tract Infection
+Treatment: Antibiotics and fluids
+Medicines: Nitrofurantoin; Cranberry extract
+Date: 2026-04-09
+-------------------------
+Record ID: 8123
+Patient ID: 1143
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2025-09-18
+-------------------------
+Record ID: 8124
+Patient ID: 1031
+Diagnosis: Migraine
+Treatment: Pain management and rest
+Medicines: Sumatriptan; Ibuprofen
+Date: 2026-08-11
+-------------------------
+Record ID: 8125
+Patient ID: 1159
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2026-02-07
+-------------------------
+Record ID: 8126
+Patient ID: 1130
+Diagnosis: Depression
+Treatment: Counseling and medication
+Medicines: Sertraline
+Date: 2025-09-01
+-------------------------
+Record ID: 8127
+Patient ID: 1198
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2026-11-26
+-------------------------
+Record ID: 8128
+Patient ID: 1071
+Diagnosis: Migraine
+Treatment: Pain management and rest
+Medicines: Sumatriptan; Ibuprofen
+Date: 2025-02-27
+-------------------------
+Record ID: 8129
+Patient ID: 1029
+Diagnosis: Migraine
+Treatment: Pain management and rest
+Medicines: Sumatriptan; Ibuprofen
+Date: 2025-06-13
+-------------------------
+Record ID: 8130
+Patient ID: 1128
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2025-07-13
+-------------------------
+Record ID: 8131
+Patient ID: 1172
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2025-02-17
+-------------------------
+Record ID: 8132
+Patient ID: 1166
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2026-02-09
+-------------------------
+Record ID: 8133
+Patient ID: 1054
+Diagnosis: Urinary Tract Infection
+Treatment: Antibiotics and fluids
+Medicines: Nitrofurantoin; Cranberry extract
+Date: 2026-04-26
+-------------------------
+Record ID: 8134
+Patient ID: 1086
+Diagnosis: Pneumonia
+Treatment: Antibiotics and oxygen support
+Medicines: Amoxicillin; Azithromycin
+Date: 2026-11-16
+-------------------------
+Record ID: 8135
+Patient ID: 1012
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2025-04-23
+-------------------------
+Record ID: 8136
+Patient ID: 1237
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2026-08-19
+-------------------------
+Record ID: 8137
+Patient ID: 1041
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2025-02-02
+-------------------------
+Record ID: 8138
+Patient ID: 1132
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2025-05-07
+-------------------------
+Record ID: 8139
+Patient ID: 1230
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2025-09-17
+-------------------------
+Record ID: 8140
+Patient ID: 1152
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2026-10-06
+-------------------------
+Record ID: 8141
+Patient ID: 1108
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-08-08
+-------------------------
+Record ID: 8142
+Patient ID: 1059
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-05-01
+-------------------------
+Record ID: 8143
+Patient ID: 1059
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-04-17
+-------------------------
+Record ID: 8144
+Patient ID: 1189
+Diagnosis: Gastritis
+Treatment: Antacid therapy and diet change
+Medicines: Omeprazole; Antacid syrup
+Date: 2026-04-03
+-------------------------
+Record ID: 8145
+Patient ID: 1097
+Diagnosis: Migraine
+Treatment: Pain management and rest
+Medicines: Sumatriptan; Ibuprofen
+Date: 2025-09-02
+-------------------------
+Record ID: 8146
+Patient ID: 1121
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2026-10-12
+-------------------------
+Record ID: 8147
+Patient ID: 1014
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2026-04-27
+-------------------------
+Record ID: 8148
+Patient ID: 1056
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2026-11-09
+-------------------------
+Record ID: 8149
+Patient ID: 1046
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2026-03-05
+-------------------------
+Record ID: 8150
+Patient ID: 1035
+Diagnosis: Anemia
+Treatment: Iron supplements and diet
+Medicines: Ferrous sulfate; Folic acid
+Date: 2026-05-21
+-------------------------
+Record ID: 8151
+Patient ID: 1162
+Diagnosis: Migraine
+Treatment: Pain management and rest
+Medicines: Sumatriptan; Ibuprofen
+Date: 2026-02-04
+-------------------------
+Record ID: 8152
+Patient ID: 1052
+Diagnosis: Pneumonia
+Treatment: Antibiotics and oxygen support
+Medicines: Amoxicillin; Azithromycin
+Date: 2026-01-08
+-------------------------
+Record ID: 8153
+Patient ID: 1009
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2026-09-23
+-------------------------
+Record ID: 8154
+Patient ID: 1072
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2025-05-28
+-------------------------
+Record ID: 8155
+Patient ID: 1219
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2026-06-01
+-------------------------
+Record ID: 8156
+Patient ID: 1108
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2025-07-08
+-------------------------
+Record ID: 8157
+Patient ID: 1057
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-11-23
+-------------------------
+Record ID: 8158
+Patient ID: 1041
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2026-12-10
+-------------------------
+Record ID: 8159
+Patient ID: 1232
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2025-07-07
+-------------------------
+Record ID: 8160
+Patient ID: 1249
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2026-09-07
+-------------------------
+Record ID: 8161
+Patient ID: 1023
+Diagnosis: Gastritis
+Treatment: Antacid therapy and diet change
+Medicines: Omeprazole; Antacid syrup
+Date: 2026-04-02
+-------------------------
+Record ID: 8162
+Patient ID: 1126
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2025-08-26
+-------------------------
+Record ID: 8163
+Patient ID: 1122
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2026-05-26
+-------------------------
+Record ID: 8164
+Patient ID: 1004
+Diagnosis: Pneumonia
+Treatment: Antibiotics and oxygen support
+Medicines: Amoxicillin; Azithromycin
+Date: 2026-04-19
+-------------------------
+Record ID: 8165
+Patient ID: 1064
+Diagnosis: Gastritis
+Treatment: Antacid therapy and diet change
+Medicines: Omeprazole; Antacid syrup
+Date: 2025-12-28
+-------------------------
+Record ID: 8166
+Patient ID: 1149
+Diagnosis: Bronchitis
+Treatment: Cough suppressant and rest
+Medicines: Ambroxol; Azithromycin
+Date: 2025-09-04
+-------------------------
+Record ID: 8167
+Patient ID: 1243
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2025-06-13
+-------------------------
+Record ID: 8168
+Patient ID: 1230
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2025-01-06
+-------------------------
+Record ID: 8169
+Patient ID: 1012
+Diagnosis: Bronchitis
+Treatment: Cough suppressant and rest
+Medicines: Ambroxol; Azithromycin
+Date: 2025-02-14
+-------------------------
+Record ID: 8170
+Patient ID: 1188
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2026-07-13
+-------------------------
+Record ID: 8171
+Patient ID: 1109
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2026-08-12
+-------------------------
+Record ID: 8172
+Patient ID: 1123
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2025-04-17
+-------------------------
+Record ID: 8173
+Patient ID: 1127
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2025-09-23
+-------------------------
+Record ID: 8174
+Patient ID: 1143
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2025-01-13
+-------------------------
+Record ID: 8175
+Patient ID: 1244
+Diagnosis: Bronchitis
+Treatment: Cough suppressant and rest
+Medicines: Ambroxol; Azithromycin
+Date: 2025-08-28
+-------------------------
+Record ID: 8176
+Patient ID: 1092
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2025-11-23
+-------------------------
+Record ID: 8177
+Patient ID: 1166
+Diagnosis: Gastritis
+Treatment: Antacid therapy and diet change
+Medicines: Omeprazole; Antacid syrup
+Date: 2025-04-09
+-------------------------
+Record ID: 8178
+Patient ID: 1123
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2025-12-05
+-------------------------
+Record ID: 8179
+Patient ID: 1181
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2026-05-23
+-------------------------
+Record ID: 8180
+Patient ID: 1192
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2026-10-10
+-------------------------
+Record ID: 8181
+Patient ID: 1250
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2026-05-18
+-------------------------
+Record ID: 8182
+Patient ID: 1198
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2025-06-02
+-------------------------
+Record ID: 8183
+Patient ID: 1048
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2026-02-16
+-------------------------
+Record ID: 8184
+Patient ID: 1181
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2026-12-05
+-------------------------
+Record ID: 8185
+Patient ID: 1221
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2026-11-27
+-------------------------
+Record ID: 8186
+Patient ID: 1099
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2026-01-05
+-------------------------
+Record ID: 8187
+Patient ID: 1009
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2025-11-24
+-------------------------
+Record ID: 8188
+Patient ID: 1193
+Diagnosis: Bronchitis
+Treatment: Cough suppressant and rest
+Medicines: Ambroxol; Azithromycin
+Date: 2025-10-25
+-------------------------
+Record ID: 8189
+Patient ID: 1139
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2026-10-02
+-------------------------
+Record ID: 8190
+Patient ID: 1202
+Diagnosis: Migraine
+Treatment: Pain management and rest
+Medicines: Sumatriptan; Ibuprofen
+Date: 2025-03-27
+-------------------------
+Record ID: 8191
+Patient ID: 1226
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2026-01-08
+-------------------------
+Record ID: 8192
+Patient ID: 1132
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2026-02-09
+-------------------------
+Record ID: 8193
+Patient ID: 1029
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2026-03-01
+-------------------------
+Record ID: 8194
+Patient ID: 1120
+Diagnosis: Anemia
+Treatment: Iron supplements and diet
+Medicines: Ferrous sulfate; Folic acid
+Date: 2026-11-18
+-------------------------
+Record ID: 8195
+Patient ID: 1094
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2026-02-12
+-------------------------
+Record ID: 8196
+Patient ID: 1166
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2026-09-13
+-------------------------
+Record ID: 8197
+Patient ID: 1144
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2025-08-14
+-------------------------
+Record ID: 8198
+Patient ID: 1086
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2025-09-21
+-------------------------
+Record ID: 8199
+Patient ID: 1030
+Diagnosis: Depression
+Treatment: Counseling and medication
+Medicines: Sertraline
+Date: 2026-06-14
+-------------------------
+Record ID: 8200
+Patient ID: 1224
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2025-08-19
+-------------------------
+Record ID: 8201
+Patient ID: 1083
+Diagnosis: Gastritis
+Treatment: Antacid therapy and diet change
+Medicines: Omeprazole; Antacid syrup
+Date: 2026-01-26
+-------------------------
+Record ID: 8202
+Patient ID: 1129
+Diagnosis: Pneumonia
+Treatment: Antibiotics and oxygen support
+Medicines: Amoxicillin; Azithromycin
+Date: 2026-04-14
+-------------------------
+Record ID: 8203
+Patient ID: 1014
+Diagnosis: Pneumonia
+Treatment: Antibiotics and oxygen support
+Medicines: Amoxicillin; Azithromycin
+Date: 2025-03-09
+-------------------------
+Record ID: 8204
+Patient ID: 1089
+Diagnosis: Anemia
+Treatment: Iron supplements and diet
+Medicines: Ferrous sulfate; Folic acid
+Date: 2026-05-16
+-------------------------
+Record ID: 8205
+Patient ID: 1129
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2026-08-08
+-------------------------
+Record ID: 8206
+Patient ID: 1121
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2026-08-13
+-------------------------
+Record ID: 8207
+Patient ID: 1231
+Diagnosis: Depression
+Treatment: Counseling and medication
+Medicines: Sertraline
+Date: 2025-11-20
+-------------------------
+Record ID: 8208
+Patient ID: 1159
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2026-02-13
+-------------------------
+Record ID: 8209
+Patient ID: 1049
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2026-05-21
+-------------------------
+Record ID: 8210
+Patient ID: 1021
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2026-03-09
+-------------------------
+Record ID: 8211
+Patient ID: 1074
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2025-03-23
+-------------------------
+Record ID: 8212
+Patient ID: 1043
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2025-11-03
+-------------------------
+Record ID: 8213
+Patient ID: 1179
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2025-06-12
+-------------------------
+Record ID: 8214
+Patient ID: 1039
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2025-08-14
+-------------------------
+Record ID: 8215
+Patient ID: 1244
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2026-11-27
+-------------------------
+Record ID: 8216
+Patient ID: 1076
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2026-04-07
+-------------------------
+Record ID: 8217
+Patient ID: 1239
+Diagnosis: Depression
+Treatment: Counseling and medication
+Medicines: Sertraline
+Date: 2025-05-24
+-------------------------
+Record ID: 8218
+Patient ID: 1089
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2026-04-11
+-------------------------
+Record ID: 8219
+Patient ID: 1189
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2025-01-22
+-------------------------
+Record ID: 8220
+Patient ID: 1049
+Diagnosis: Urinary Tract Infection
+Treatment: Antibiotics and fluids
+Medicines: Nitrofurantoin; Cranberry extract
+Date: 2025-03-09
+-------------------------
+Record ID: 8221
+Patient ID: 1224
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2025-09-14
+-------------------------
+Record ID: 8222
+Patient ID: 1166
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2026-01-08
+-------------------------
+Record ID: 8223
+Patient ID: 1149
+Diagnosis: Bronchitis
+Treatment: Cough suppressant and rest
+Medicines: Ambroxol; Azithromycin
+Date: 2026-01-16
+-------------------------
+Record ID: 8224
+Patient ID: 1125
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2026-10-20
+-------------------------
+Record ID: 8225
+Patient ID: 1216
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2026-09-02
+-------------------------
+Record ID: 8226
+Patient ID: 1118
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2025-12-04
+-------------------------
+Record ID: 8227
+Patient ID: 1034
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2025-12-06
+-------------------------
+Record ID: 8228
+Patient ID: 1203
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2025-10-15
+-------------------------
+Record ID: 8229
+Patient ID: 1124
+Diagnosis: Gastritis
+Treatment: Antacid therapy and diet change
+Medicines: Omeprazole; Antacid syrup
+Date: 2026-02-17
+-------------------------
+Record ID: 8230
+Patient ID: 1198
+Diagnosis: Urinary Tract Infection
+Treatment: Antibiotics and fluids
+Medicines: Nitrofurantoin; Cranberry extract
+Date: 2025-02-21
+-------------------------
+Record ID: 8231
+Patient ID: 1091
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2025-11-12
+-------------------------
+Record ID: 8232
+Patient ID: 1245
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2025-07-03
+-------------------------
+Record ID: 8233
+Patient ID: 1237
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2025-06-25
+-------------------------
+Record ID: 8234
+Patient ID: 1074
+Diagnosis: Depression
+Treatment: Counseling and medication
+Medicines: Sertraline
+Date: 2025-07-19
+-------------------------
+Record ID: 8235
+Patient ID: 1215
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2025-06-18
+-------------------------
+Record ID: 8236
+Patient ID: 1061
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2025-05-08
+-------------------------
+Record ID: 8237
+Patient ID: 1082
+Diagnosis: Typhoid
+Treatment: Antibiotic course and hydration
+Medicines: Ciprofloxacin; ORS
+Date: 2026-10-01
+-------------------------
+Record ID: 8238
+Patient ID: 1113
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2025-10-15
+-------------------------
+Record ID: 8239
+Patient ID: 1048
+Diagnosis: Anemia
+Treatment: Iron supplements and diet
+Medicines: Ferrous sulfate; Folic acid
+Date: 2025-08-15
+-------------------------
+Record ID: 8240
+Patient ID: 1182
+Diagnosis: Depression
+Treatment: Counseling and medication
+Medicines: Sertraline
+Date: 2025-02-08
+-------------------------
+Record ID: 8241
+Patient ID: 1089
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-06-12
+-------------------------
+Record ID: 8242
+Patient ID: 1115
+Diagnosis: Anemia
+Treatment: Iron supplements and diet
+Medicines: Ferrous sulfate; Folic acid
+Date: 2026-08-21
+-------------------------
+Record ID: 8243
+Patient ID: 1137
+Diagnosis: Asthma
+Treatment: Inhaler therapy
+Medicines: Salbutamol; Montelukast
+Date: 2025-12-01
+-------------------------
+Record ID: 8244
+Patient ID: 1236
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2025-01-26
+-------------------------
+Record ID: 8245
+Patient ID: 1239
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2026-07-08
+-------------------------
+Record ID: 8246
+Patient ID: 1243
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2026-05-22
+-------------------------
+Record ID: 8247
+Patient ID: 1040
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-01-05
+-------------------------
+Record ID: 8248
+Patient ID: 1250
+Diagnosis: Depression
+Treatment: Counseling and medication
+Medicines: Sertraline
+Date: 2026-07-16
+-------------------------
+Record ID: 8249
+Patient ID: 1166
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-11-23
+-------------------------
+Record ID: 8250
+Patient ID: 1230
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2025-11-17
+-------------------------
+Record ID: 8251
+Patient ID: 1171
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2025-06-11
+-------------------------
+Record ID: 8252
+Patient ID: 1187
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2026-05-05
+-------------------------
+Record ID: 8253
+Patient ID: 1177
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2025-05-04
+-------------------------
+Record ID: 8254
+Patient ID: 1231
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2025-02-14
+-------------------------
+Record ID: 8255
+Patient ID: 1174
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2026-09-05
+-------------------------
+Record ID: 8256
+Patient ID: 1079
+Diagnosis: Hypertension
+Treatment: Low-salt diet and daily medication
+Medicines: Amlodipine; Losartan
+Date: 2025-01-26
+-------------------------
+Record ID: 8257
+Patient ID: 1159
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2025-09-02
+-------------------------
+Record ID: 8258
+Patient ID: 1092
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2025-04-11
+-------------------------
+Record ID: 8259
+Patient ID: 1015
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2026-11-07
+-------------------------
+Record ID: 8260
+Patient ID: 1150
+Diagnosis: Migraine
+Treatment: Pain management and rest
+Medicines: Sumatriptan; Ibuprofen
+Date: 2026-08-08
+-------------------------
+Record ID: 8261
+Patient ID: 1201
+Diagnosis: Gastritis
+Treatment: Antacid therapy and diet change
+Medicines: Omeprazole; Antacid syrup
+Date: 2025-11-05
+-------------------------
+Record ID: 8262
+Patient ID: 1006
+Diagnosis: Migraine
+Treatment: Pain management and rest
+Medicines: Sumatriptan; Ibuprofen
+Date: 2025-04-02
+-------------------------
+Record ID: 8263
+Patient ID: 1218
+Diagnosis: Depression
+Treatment: Counseling and medication
+Medicines: Sertraline
+Date: 2026-05-09
+-------------------------
+Record ID: 8264
+Patient ID: 1250
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2026-07-21
+-------------------------
+Record ID: 8265
+Patient ID: 1050
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2026-06-27
+-------------------------
+Record ID: 8266
+Patient ID: 1155
+Diagnosis: Fractured Arm
+Treatment: Cast and physiotherapy
+Medicines: Ibuprofen; Calcium
+Date: 2026-11-04
+-------------------------
+Record ID: 8267
+Patient ID: 1242
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2025-03-02
+-------------------------
+Record ID: 8268
+Patient ID: 1102
+Diagnosis: Anemia
+Treatment: Iron supplements and diet
+Medicines: Ferrous sulfate; Folic acid
+Date: 2025-06-12
+-------------------------
+Record ID: 8269
+Patient ID: 1095
+Diagnosis: Bronchitis
+Treatment: Cough suppressant and rest
+Medicines: Ambroxol; Azithromycin
+Date: 2026-03-04
+-------------------------
+Record ID: 8270
+Patient ID: 1004
+Diagnosis: Anemia
+Treatment: Iron supplements and diet
+Medicines: Ferrous sulfate; Folic acid
+Date: 2025-11-12
+-------------------------
+Record ID: 8271
+Patient ID: 1090
+Diagnosis: Anemia
+Treatment: Iron supplements and diet
+Medicines: Ferrous sulfate; Folic acid
+Date: 2025-12-08
+-------------------------
+Record ID: 8272
+Patient ID: 1224
+Diagnosis: Appendicitis
+Treatment: Appendectomy surgery
+Medicines: Ceftriaxone; Paracetamol
+Date: 2026-09-15
+-------------------------
+Record ID: 8273
+Patient ID: 1056
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2026-05-07
+-------------------------
+Record ID: 8274
+Patient ID: 1206
+Diagnosis: Bronchitis
+Treatment: Cough suppressant and rest
+Medicines: Ambroxol; Azithromycin
+Date: 2026-05-06
+-------------------------
+Record ID: 8275
+Patient ID: 1042
+Diagnosis: Urinary Tract Infection
+Treatment: Antibiotics and fluids
+Medicines: Nitrofurantoin; Cranberry extract
+Date: 2026-04-15
+-------------------------
+Record ID: 8276
+Patient ID: 1036
+Diagnosis: Bronchitis
+Treatment: Cough suppressant and rest
+Medicines: Ambroxol; Azithromycin
+Date: 2026-10-14
+-------------------------
+Record ID: 8277
+Patient ID: 1023
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2025-06-08
+-------------------------
+Record ID: 8278
+Patient ID: 1078
+Diagnosis: Migraine
+Treatment: Pain management and rest
+Medicines: Sumatriptan; Ibuprofen
+Date: 2026-06-11
+-------------------------
+Record ID: 8279
+Patient ID: 1086
+Diagnosis: Thyroid Disorder
+Treatment: Hormone replacement
+Medicines: Levothyroxine
+Date: 2025-03-12
+-------------------------
+Record ID: 8280
+Patient ID: 1194
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2026-02-21
+-------------------------
+Record ID: 8281
+Patient ID: 1002
+Diagnosis: Dengue Fever
+Treatment: Fluids and platelet monitoring
+Medicines: Paracetamol; ORS
+Date: 2026-03-28
+-------------------------
+Record ID: 8282
+Patient ID: 1107
+Diagnosis: Pneumonia
+Treatment: Antibiotics and oxygen support
+Medicines: Amoxicillin; Azithromycin
+Date: 2025-07-12
+-------------------------
+Record ID: 8283
+Patient ID: 1119
+Diagnosis: Depression
+Treatment: Counseling and medication
+Medicines: Sertraline
+Date: 2026-09-22
+-------------------------
+Record ID: 8284
+Patient ID: 1052
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2025-07-23
+-------------------------
+Record ID: 8285
+Patient ID: 1075
+Diagnosis: Skin Allergy
+Treatment: Antihistamines and topical cream
+Medicines: Loratadine; Hydrocortisone cream
+Date: 2026-09-08
+-------------------------
+Record ID: 8286
+Patient ID: 1011
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2025-12-02
+-------------------------
+Record ID: 8287
+Patient ID: 1078
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2026-07-02
+-------------------------
+Record ID: 8288
+Patient ID: 1190
+Diagnosis: Depression
+Treatment: Counseling and medication
+Medicines: Sertraline
+Date: 2026-05-27
+-------------------------
+Record ID: 8289
+Patient ID: 1007
+Diagnosis: Gastritis
+Treatment: Antacid therapy and diet change
+Medicines: Omeprazole; Antacid syrup
+Date: 2025-01-03
+-------------------------
+Record ID: 8290
+Patient ID: 1068
+Diagnosis: Type 2 Diabetes
+Treatment: Diet control and blood sugar monitoring
+Medicines: Metformin; Glimepiride
+Date: 2025-11-28
+-------------------------
+Record ID: 8291
+Patient ID: 1032
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2025-11-15
+-------------------------
+Record ID: 8292
+Patient ID: 1046
+Diagnosis: Bronchitis
+Treatment: Cough suppressant and rest
+Medicines: Ambroxol; Azithromycin
+Date: 2026-06-28
+-------------------------
+Record ID: 8293
+Patient ID: 1008
+Diagnosis: Gastritis
+Treatment: Antacid therapy and diet change
+Medicines: Omeprazole; Antacid syrup
+Date: 2025-05-11
+-------------------------
+Record ID: 8294
+Patient ID: 1127
+Diagnosis: Pneumonia
+Treatment: Antibiotics and oxygen support
+Medicines: Amoxicillin; Azithromycin
+Date: 2025-03-13
+-------------------------
+Record ID: 8295
+Patient ID: 1191
+Diagnosis: Back Pain
+Treatment: Physiotherapy and pain relief
+Medicines: Naproxen; Muscle relaxant
+Date: 2026-02-07
+-------------------------
+Record ID: 8296
+Patient ID: 1124
+Diagnosis: Tonsillitis
+Treatment: Antibiotics and throat care
+Medicines: Amoxicillin; Ibuprofen
+Date: 2026-09-20
+-------------------------
+Record ID: 8297
+Patient ID: 1223
+Diagnosis: Bronchitis
+Treatment: Cough suppressant and rest
+Medicines: Ambroxol; Azithromycin
+Date: 2025-10-13
+-------------------------
+Record ID: 8298
+Patient ID: 1250
+Diagnosis: Kidney Stones
+Treatment: Pain control and hydration
+Medicines: Diclofenac; Tamsulosin
+Date: 2025-05-11
+-------------------------
+Record ID: 8299
+Patient ID: 1132
+Diagnosis: Anemia
+Treatment: Iron supplements and diet
+Medicines: Ferrous sulfate; Folic acid
+Date: 2026-10-02
+-------------------------
+Record ID: 8300
+Patient ID: 1217
+Diagnosis: Influenza
+Treatment: Rest and fluids
+Medicines: Paracetamol; Cetirizine
+Date: 2025-10-14
+-------------------------

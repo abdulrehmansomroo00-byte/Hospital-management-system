@@ -1,0 +1,26 @@
+Department: Entrance
+Department: Reception
+Department: Emergency
+Department: OPD
+Department: Laboratory
+Department: Radiology
+Department: Pharmacy
+Department: Surgery
+Department: ICU
+Department: Wards
+Department: Billing
+
+Corridor: Entrance <-> Reception (10 m)
+Corridor: Entrance <-> Emergency (15 m)
+Corridor: Reception <-> OPD (20 m)
+Corridor: Reception <-> Billing (12 m)
+Corridor: Reception <-> Pharmacy (25 m)
+Corridor: Emergency <-> Surgery (20 m)
+Corridor: Emergency <-> ICU (25 m)
+Corridor: OPD <-> Laboratory (18 m)
+Corridor: OPD <-> Radiology (22 m)
+Corridor: Laboratory <-> Radiology (10 m)
+Corridor: Radiology <-> Surgery (17 m)
+Corridor: Pharmacy <-> Wards (30 m)
+Corridor: Surgery <-> ICU (8 m)
+Corridor: ICU <-> Wards (15 m)

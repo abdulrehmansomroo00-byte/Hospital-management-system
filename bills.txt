@@ -1,0 +1,1800 @@
+Bill ID: 9001
+Patient ID: 1042
+Amount: 68361.73
+Payment status: Paid
+Date: 2025-02-27
+-------------------------
+Bill ID: 9002
+Patient ID: 1075
+Amount: 15487.85
+Payment status: Paid
+Date: 2026-08-11
+-------------------------
+Bill ID: 9003
+Patient ID: 1025
+Amount: 53257.78
+Payment status: Paid
+Date: 2026-10-26
+-------------------------
+Bill ID: 9004
+Patient ID: 1070
+Amount: 134693.18
+Payment status: Unpaid
+Date: 2026-02-08
+-------------------------
+Bill ID: 9005
+Patient ID: 1073
+Amount: 931.25
+Payment status: Paid
+Date: 2026-02-18
+-------------------------
+Bill ID: 9006
+Patient ID: 1040
+Amount: 4004.64
+Payment status: Paid
+Date: 2026-07-12
+-------------------------
+Bill ID: 9007
+Patient ID: 1244
+Amount: 137646.81
+Payment status: Unpaid
+Date: 2026-08-07
+-------------------------
+Bill ID: 9008
+Patient ID: 1235
+Amount: 4307.31
+Payment status: Paid
+Date: 2025-03-23
+-------------------------
+Bill ID: 9009
+Patient ID: 1093
+Amount: 8280.80
+Payment status: Paid
+Date: 2025-06-03
+-------------------------
+Bill ID: 9010
+Patient ID: 1078
+Amount: 27243.16
+Payment status: Paid
+Date: 2025-02-02
+-------------------------
+Bill ID: 9011
+Patient ID: 1059
+Amount: 45445.74
+Payment status: Paid
+Date: 2025-12-07
+-------------------------
+Bill ID: 9012
+Patient ID: 1029
+Amount: 39432.60
+Payment status: Unpaid
+Date: 2025-03-24
+-------------------------
+Bill ID: 9013
+Patient ID: 1204
+Amount: 584.63
+Payment status: Paid
+Date: 2026-07-22
+-------------------------
+Bill ID: 9014
+Patient ID: 1171
+Amount: 3169.29
+Payment status: Paid
+Date: 2025-01-11
+-------------------------
+Bill ID: 9015
+Patient ID: 1052
+Amount: 3895.48
+Payment status: Paid
+Date: 2025-07-22
+-------------------------
+Bill ID: 9016
+Patient ID: 1243
+Amount: 47466.84
+Payment status: Unpaid
+Date: 2026-10-06
+-------------------------
+Bill ID: 9017
+Patient ID: 1130
+Amount: 90076.13
+Payment status: Paid
+Date: 2026-09-24
+-------------------------
+Bill ID: 9018
+Patient ID: 1050
+Amount: 121589.28
+Payment status: Paid
+Date: 2025-11-09
+-------------------------
+Bill ID: 9019
+Patient ID: 1055
+Amount: 30519.47
+Payment status: Paid
+Date: 2026-07-13
+-------------------------
+Bill ID: 9020
+Patient ID: 1246
+Amount: 4330.84
+Payment status: Paid
+Date: 2025-04-26
+-------------------------
+Bill ID: 9021
+Patient ID: 1105
+Amount: 1313.82
+Payment status: Paid
+Date: 2025-05-04
+-------------------------
+Bill ID: 9022
+Patient ID: 1196
+Amount: 85908.20
+Payment status: Paid
+Date: 2026-02-06
+-------------------------
+Bill ID: 9023
+Patient ID: 1099
+Amount: 18928.30
+Payment status: Paid
+Date: 2025-11-11
+-------------------------
+Bill ID: 9024
+Patient ID: 1105
+Amount: 23404.36
+Payment status: Paid
+Date: 2025-11-18
+-------------------------
+Bill ID: 9025
+Patient ID: 1095
+Amount: 15699.04
+Payment status: Unpaid
+Date: 2025-07-16
+-------------------------
+Bill ID: 9026
+Patient ID: 1169
+Amount: 21853.97
+Payment status: Paid
+Date: 2025-04-04
+-------------------------
+Bill ID: 9027
+Patient ID: 1229
+Amount: 1036.48
+Payment status: Unpaid
+Date: 2025-07-05
+-------------------------
+Bill ID: 9028
+Patient ID: 1104
+Amount: 70635.80
+Payment status: Unpaid
+Date: 2025-05-14
+-------------------------
+Bill ID: 9029
+Patient ID: 1152
+Amount: 89893.21
+Payment status: Unpaid
+Date: 2025-10-28
+-------------------------
+Bill ID: 9030
+Patient ID: 1155
+Amount: 25024.61
+Payment status: Paid
+Date: 2026-03-23
+-------------------------
+Bill ID: 9031
+Patient ID: 1065
+Amount: 17785.36
+Payment status: Paid
+Date: 2026-06-26
+-------------------------
+Bill ID: 9032
+Patient ID: 1213
+Amount: 2737.73
+Payment status: Unpaid
+Date: 2025-03-14
+-------------------------
+Bill ID: 9033
+Patient ID: 1040
+Amount: 51491.48
+Payment status: Unpaid
+Date: 2025-12-03
+-------------------------
+Bill ID: 9034
+Patient ID: 1203
+Amount: 39182.07
+Payment status: Unpaid
+Date: 2026-06-02
+-------------------------
+Bill ID: 9035
+Patient ID: 1208
+Amount: 21552.33
+Payment status: Paid
+Date: 2026-08-22
+-------------------------
+Bill ID: 9036
+Patient ID: 1031
+Amount: 28814.51
+Payment status: Unpaid
+Date: 2026-03-01
+-------------------------
+Bill ID: 9037
+Patient ID: 1143
+Amount: 2525.52
+Payment status: Paid
+Date: 2025-12-03
+-------------------------
+Bill ID: 9038
+Patient ID: 1125
+Amount: 9103.61
+Payment status: Unpaid
+Date: 2025-05-01
+-------------------------
+Bill ID: 9039
+Patient ID: 1122
+Amount: 96454.07
+Payment status: Paid
+Date: 2026-09-16
+-------------------------
+Bill ID: 9040
+Patient ID: 1097
+Amount: 17667.13
+Payment status: Paid
+Date: 2026-11-16
+-------------------------
+Bill ID: 9041
+Patient ID: 1012
+Amount: 3544.20
+Payment status: Paid
+Date: 2025-05-20
+-------------------------
+Bill ID: 9042
+Patient ID: 1161
+Amount: 4266.20
+Payment status: Unpaid
+Date: 2026-01-14
+-------------------------
+Bill ID: 9043
+Patient ID: 1170
+Amount: 15703.70
+Payment status: Paid
+Date: 2025-09-27
+-------------------------
+Bill ID: 9044
+Patient ID: 1079
+Amount: 101103.80
+Payment status: Paid
+Date: 2025-05-06
+-------------------------
+Bill ID: 9045
+Patient ID: 1109
+Amount: 5492.80
+Payment status: Unpaid
+Date: 2026-09-22
+-------------------------
+Bill ID: 9046
+Patient ID: 1082
+Amount: 15529.32
+Payment status: Paid
+Date: 2026-02-23
+-------------------------
+Bill ID: 9047
+Patient ID: 1173
+Amount: 13060.53
+Payment status: Paid
+Date: 2025-08-15
+-------------------------
+Bill ID: 9048
+Patient ID: 1077
+Amount: 17569.21
+Payment status: Paid
+Date: 2026-02-09
+-------------------------
+Bill ID: 9049
+Patient ID: 1138
+Amount: 4862.42
+Payment status: Unpaid
+Date: 2025-08-24
+-------------------------
+Bill ID: 9050
+Patient ID: 1160
+Amount: 6188.28
+Payment status: Unpaid
+Date: 2025-04-11
+-------------------------
+Bill ID: 9051
+Patient ID: 1206
+Amount: 19454.83
+Payment status: Paid
+Date: 2026-08-12
+-------------------------
+Bill ID: 9052
+Patient ID: 1130
+Amount: 125478.21
+Payment status: Unpaid
+Date: 2025-11-28
+-------------------------
+Bill ID: 9053
+Patient ID: 1132
+Amount: 18498.69
+Payment status: Paid
+Date: 2026-05-17
+-------------------------
+Bill ID: 9054
+Patient ID: 1221
+Amount: 135707.59
+Payment status: Unpaid
+Date: 2025-07-24
+-------------------------
+Bill ID: 9055
+Patient ID: 1069
+Amount: 145454.05
+Payment status: Unpaid
+Date: 2026-12-10
+-------------------------
+Bill ID: 9056
+Patient ID: 1187
+Amount: 20360.56
+Payment status: Unpaid
+Date: 2026-11-26
+-------------------------
+Bill ID: 9057
+Patient ID: 1176
+Amount: 769.47
+Payment status: Paid
+Date: 2025-11-28
+-------------------------
+Bill ID: 9058
+Patient ID: 1217
+Amount: 4298.55
+Payment status: Paid
+Date: 2026-04-03
+-------------------------
+Bill ID: 9059
+Patient ID: 1104
+Amount: 49270.12
+Payment status: Paid
+Date: 2025-09-21
+-------------------------
+Bill ID: 9060
+Patient ID: 1144
+Amount: 9797.90
+Payment status: Paid
+Date: 2026-04-27
+-------------------------
+Bill ID: 9061
+Patient ID: 1067
+Amount: 27641.39
+Payment status: Paid
+Date: 2025-11-05
+-------------------------
+Bill ID: 9062
+Patient ID: 1006
+Amount: 132302.52
+Payment status: Paid
+Date: 2025-03-01
+-------------------------
+Bill ID: 9063
+Patient ID: 1105
+Amount: 4368.13
+Payment status: Unpaid
+Date: 2026-02-09
+-------------------------
+Bill ID: 9064
+Patient ID: 1061
+Amount: 77627.41
+Payment status: Unpaid
+Date: 2025-05-03
+-------------------------
+Bill ID: 9065
+Patient ID: 1244
+Amount: 44477.11
+Payment status: Unpaid
+Date: 2026-08-06
+-------------------------
+Bill ID: 9066
+Patient ID: 1081
+Amount: 1633.14
+Payment status: Unpaid
+Date: 2026-01-02
+-------------------------
+Bill ID: 9067
+Patient ID: 1109
+Amount: 126700.99
+Payment status: Paid
+Date: 2025-08-28
+-------------------------
+Bill ID: 9068
+Patient ID: 1221
+Amount: 9378.86
+Payment status: Paid
+Date: 2026-10-16
+-------------------------
+Bill ID: 9069
+Patient ID: 1109
+Amount: 751.66
+Payment status: Paid
+Date: 2026-06-11
+-------------------------
+Bill ID: 9070
+Patient ID: 1184
+Amount: 3572.32
+Payment status: Paid
+Date: 2026-02-13
+-------------------------
+Bill ID: 9071
+Patient ID: 1190
+Amount: 146016.62
+Payment status: Paid
+Date: 2025-02-28
+-------------------------
+Bill ID: 9072
+Patient ID: 1164
+Amount: 58761.10
+Payment status: Paid
+Date: 2026-02-08
+-------------------------
+Bill ID: 9073
+Patient ID: 1100
+Amount: 4564.21
+Payment status: Unpaid
+Date: 2025-01-09
+-------------------------
+Bill ID: 9074
+Patient ID: 1240
+Amount: 14824.39
+Payment status: Paid
+Date: 2025-09-18
+-------------------------
+Bill ID: 9075
+Patient ID: 1226
+Amount: 26485.42
+Payment status: Paid
+Date: 2026-03-25
+-------------------------
+Bill ID: 9076
+Patient ID: 1106
+Amount: 11850.91
+Payment status: Paid
+Date: 2026-01-05
+-------------------------
+Bill ID: 9077
+Patient ID: 1130
+Amount: 3728.24
+Payment status: Unpaid
+Date: 2025-03-12
+-------------------------
+Bill ID: 9078
+Patient ID: 1178
+Amount: 127611.37
+Payment status: Paid
+Date: 2025-02-01
+-------------------------
+Bill ID: 9079
+Patient ID: 1035
+Amount: 21034.32
+Payment status: Unpaid
+Date: 2025-01-04
+-------------------------
+Bill ID: 9080
+Patient ID: 1064
+Amount: 2302.98
+Payment status: Paid
+Date: 2026-07-25
+-------------------------
+Bill ID: 9081
+Patient ID: 1176
+Amount: 3711.04
+Payment status: Unpaid
+Date: 2026-04-01
+-------------------------
+Bill ID: 9082
+Patient ID: 1045
+Amount: 87403.86
+Payment status: Paid
+Date: 2026-10-20
+-------------------------
+Bill ID: 9083
+Patient ID: 1101
+Amount: 24988.22
+Payment status: Paid
+Date: 2026-02-23
+-------------------------
+Bill ID: 9084
+Patient ID: 1166
+Amount: 4751.41
+Payment status: Unpaid
+Date: 2026-11-11
+-------------------------
+Bill ID: 9085
+Patient ID: 1219
+Amount: 3319.82
+Payment status: Paid
+Date: 2025-07-05
+-------------------------
+Bill ID: 9086
+Patient ID: 1095
+Amount: 724.02
+Payment status: Paid
+Date: 2025-07-07
+-------------------------
+Bill ID: 9087
+Patient ID: 1238
+Amount: 7933.76
+Payment status: Unpaid
+Date: 2026-05-17
+-------------------------
+Bill ID: 9088
+Patient ID: 1221
+Amount: 4222.66
+Payment status: Paid
+Date: 2025-10-21
+-------------------------
+Bill ID: 9089
+Patient ID: 1211
+Amount: 1795.83
+Payment status: Paid
+Date: 2025-11-10
+-------------------------
+Bill ID: 9090
+Patient ID: 1250
+Amount: 3770.19
+Payment status: Paid
+Date: 2025-10-17
+-------------------------
+Bill ID: 9091
+Patient ID: 1118
+Amount: 59798.16
+Payment status: Unpaid
+Date: 2025-04-04
+-------------------------
+Bill ID: 9092
+Patient ID: 1055
+Amount: 68789.52
+Payment status: Paid
+Date: 2026-03-01
+-------------------------
+Bill ID: 9093
+Patient ID: 1014
+Amount: 3688.04
+Payment status: Paid
+Date: 2026-01-05
+-------------------------
+Bill ID: 9094
+Patient ID: 1248
+Amount: 72516.20
+Payment status: Unpaid
+Date: 2026-10-25
+-------------------------
+Bill ID: 9095
+Patient ID: 1078
+Amount: 30643.32
+Payment status: Paid
+Date: 2026-03-13
+-------------------------
+Bill ID: 9096
+Patient ID: 1067
+Amount: 3520.68
+Payment status: Paid
+Date: 2025-07-06
+-------------------------
+Bill ID: 9097
+Patient ID: 1182
+Amount: 2766.86
+Payment status: Paid
+Date: 2026-08-12
+-------------------------
+Bill ID: 9098
+Patient ID: 1250
+Amount: 2448.18
+Payment status: Paid
+Date: 2025-11-08
+-------------------------
+Bill ID: 9099
+Patient ID: 1195
+Amount: 28155.93
+Payment status: Paid
+Date: 2025-10-19
+-------------------------
+Bill ID: 9100
+Patient ID: 1196
+Amount: 49798.06
+Payment status: Unpaid
+Date: 2025-06-15
+-------------------------
+Bill ID: 9101
+Patient ID: 1039
+Amount: 28071.32
+Payment status: Paid
+Date: 2025-02-28
+-------------------------
+Bill ID: 9102
+Patient ID: 1030
+Amount: 61226.88
+Payment status: Paid
+Date: 2026-07-03
+-------------------------
+Bill ID: 9103
+Patient ID: 1029
+Amount: 13913.00
+Payment status: Paid
+Date: 2025-06-12
+-------------------------
+Bill ID: 9104
+Patient ID: 1192
+Amount: 1056.44
+Payment status: Unpaid
+Date: 2026-07-17
+-------------------------
+Bill ID: 9105
+Patient ID: 1249
+Amount: 4201.57
+Payment status: Paid
+Date: 2025-01-05
+-------------------------
+Bill ID: 9106
+Patient ID: 1128
+Amount: 2867.07
+Payment status: Paid
+Date: 2025-04-13
+-------------------------
+Bill ID: 9107
+Patient ID: 1096
+Amount: 111757.48
+Payment status: Paid
+Date: 2026-10-17
+-------------------------
+Bill ID: 9108
+Patient ID: 1213
+Amount: 4681.17
+Payment status: Paid
+Date: 2026-06-16
+-------------------------
+Bill ID: 9109
+Patient ID: 1012
+Amount: 2543.25
+Payment status: Paid
+Date: 2026-11-22
+-------------------------
+Bill ID: 9110
+Patient ID: 1205
+Amount: 117785.43
+Payment status: Unpaid
+Date: 2026-09-23
+-------------------------
+Bill ID: 9111
+Patient ID: 1015
+Amount: 26581.97
+Payment status: Paid
+Date: 2025-03-17
+-------------------------
+Bill ID: 9112
+Patient ID: 1248
+Amount: 20057.29
+Payment status: Paid
+Date: 2026-03-17
+-------------------------
+Bill ID: 9113
+Patient ID: 1193
+Amount: 26308.65
+Payment status: Paid
+Date: 2025-06-18
+-------------------------
+Bill ID: 9114
+Patient ID: 1155
+Amount: 17271.13
+Payment status: Unpaid
+Date: 2025-05-23
+-------------------------
+Bill ID: 9115
+Patient ID: 1227
+Amount: 2115.70
+Payment status: Paid
+Date: 2026-03-06
+-------------------------
+Bill ID: 9116
+Patient ID: 1158
+Amount: 19076.43
+Payment status: Unpaid
+Date: 2025-07-23
+-------------------------
+Bill ID: 9117
+Patient ID: 1174
+Amount: 15650.43
+Payment status: Unpaid
+Date: 2025-09-06
+-------------------------
+Bill ID: 9118
+Patient ID: 1135
+Amount: 141680.11
+Payment status: Paid
+Date: 2025-04-02
+-------------------------
+Bill ID: 9119
+Patient ID: 1033
+Amount: 15933.89
+Payment status: Paid
+Date: 2025-11-28
+-------------------------
+Bill ID: 9120
+Patient ID: 1235
+Amount: 4286.92
+Payment status: Paid
+Date: 2025-02-19
+-------------------------
+Bill ID: 9121
+Patient ID: 1146
+Amount: 17766.29
+Payment status: Unpaid
+Date: 2025-10-08
+-------------------------
+Bill ID: 9122
+Patient ID: 1170
+Amount: 2099.56
+Payment status: Paid
+Date: 2026-05-26
+-------------------------
+Bill ID: 9123
+Patient ID: 1181
+Amount: 1307.98
+Payment status: Paid
+Date: 2025-11-25
+-------------------------
+Bill ID: 9124
+Patient ID: 1068
+Amount: 23102.37
+Payment status: Paid
+Date: 2026-01-14
+-------------------------
+Bill ID: 9125
+Patient ID: 1155
+Amount: 4850.24
+Payment status: Paid
+Date: 2025-10-14
+-------------------------
+Bill ID: 9126
+Patient ID: 1004
+Amount: 4422.27
+Payment status: Paid
+Date: 2025-07-08
+-------------------------
+Bill ID: 9127
+Patient ID: 1155
+Amount: 78610.99
+Payment status: Unpaid
+Date: 2026-06-23
+-------------------------
+Bill ID: 9128
+Patient ID: 1177
+Amount: 104009.38
+Payment status: Unpaid
+Date: 2026-03-13
+-------------------------
+Bill ID: 9129
+Patient ID: 1005
+Amount: 4120.88
+Payment status: Paid
+Date: 2025-07-25
+-------------------------
+Bill ID: 9130
+Patient ID: 1216
+Amount: 107834.79
+Payment status: Paid
+Date: 2026-11-26
+-------------------------
+Bill ID: 9131
+Patient ID: 1109
+Amount: 18464.56
+Payment status: Paid
+Date: 2025-01-23
+-------------------------
+Bill ID: 9132
+Patient ID: 1121
+Amount: 27560.38
+Payment status: Unpaid
+Date: 2025-01-21
+-------------------------
+Bill ID: 9133
+Patient ID: 1101
+Amount: 54160.61
+Payment status: Unpaid
+Date: 2025-02-25
+-------------------------
+Bill ID: 9134
+Patient ID: 1218
+Amount: 7566.59
+Payment status: Unpaid
+Date: 2026-07-04
+-------------------------
+Bill ID: 9135
+Patient ID: 1103
+Amount: 19895.99
+Payment status: Paid
+Date: 2026-06-22
+-------------------------
+Bill ID: 9136
+Patient ID: 1016
+Amount: 23115.35
+Payment status: Paid
+Date: 2026-08-09
+-------------------------
+Bill ID: 9137
+Patient ID: 1107
+Amount: 19410.08
+Payment status: Unpaid
+Date: 2026-06-09
+-------------------------
+Bill ID: 9138
+Patient ID: 1006
+Amount: 20567.42
+Payment status: Unpaid
+Date: 2025-06-26
+-------------------------
+Bill ID: 9139
+Patient ID: 1151
+Amount: 1796.05
+Payment status: Paid
+Date: 2026-01-12
+-------------------------
+Bill ID: 9140
+Patient ID: 1076
+Amount: 26336.34
+Payment status: Paid
+Date: 2026-03-08
+-------------------------
+Bill ID: 9141
+Patient ID: 1121
+Amount: 110772.88
+Payment status: Paid
+Date: 2025-06-26
+-------------------------
+Bill ID: 9142
+Patient ID: 1045
+Amount: 119910.52
+Payment status: Paid
+Date: 2025-08-09
+-------------------------
+Bill ID: 9143
+Patient ID: 1054
+Amount: 17304.64
+Payment status: Paid
+Date: 2026-09-11
+-------------------------
+Bill ID: 9144
+Patient ID: 1045
+Amount: 5453.26
+Payment status: Unpaid
+Date: 2026-07-12
+-------------------------
+Bill ID: 9145
+Patient ID: 1144
+Amount: 81674.46
+Payment status: Paid
+Date: 2025-09-06
+-------------------------
+Bill ID: 9146
+Patient ID: 1143
+Amount: 2688.64
+Payment status: Unpaid
+Date: 2025-10-22
+-------------------------
+Bill ID: 9147
+Patient ID: 1181
+Amount: 134843.48
+Payment status: Unpaid
+Date: 2025-02-24
+-------------------------
+Bill ID: 9148
+Patient ID: 1201
+Amount: 4669.84
+Payment status: Unpaid
+Date: 2026-11-10
+-------------------------
+Bill ID: 9149
+Patient ID: 1027
+Amount: 42224.16
+Payment status: Paid
+Date: 2025-07-04
+-------------------------
+Bill ID: 9150
+Patient ID: 1182
+Amount: 3334.67
+Payment status: Unpaid
+Date: 2026-05-05
+-------------------------
+Bill ID: 9151
+Patient ID: 1086
+Amount: 3928.84
+Payment status: Paid
+Date: 2025-06-02
+-------------------------
+Bill ID: 9152
+Patient ID: 1208
+Amount: 1053.43
+Payment status: Paid
+Date: 2026-06-10
+-------------------------
+Bill ID: 9153
+Patient ID: 1107
+Amount: 17625.57
+Payment status: Unpaid
+Date: 2026-02-06
+-------------------------
+Bill ID: 9154
+Patient ID: 1059
+Amount: 120384.75
+Payment status: Paid
+Date: 2025-06-02
+-------------------------
+Bill ID: 9155
+Patient ID: 1133
+Amount: 15335.24
+Payment status: Unpaid
+Date: 2026-02-07
+-------------------------
+Bill ID: 9156
+Patient ID: 1242
+Amount: 122418.22
+Payment status: Unpaid
+Date: 2025-03-16
+-------------------------
+Bill ID: 9157
+Patient ID: 1101
+Amount: 881.50
+Payment status: Paid
+Date: 2025-02-10
+-------------------------
+Bill ID: 9158
+Patient ID: 1183
+Amount: 3470.79
+Payment status: Unpaid
+Date: 2026-08-01
+-------------------------
+Bill ID: 9159
+Patient ID: 1078
+Amount: 136293.94
+Payment status: Paid
+Date: 2025-12-14
+-------------------------
+Bill ID: 9160
+Patient ID: 1038
+Amount: 63573.69
+Payment status: Paid
+Date: 2026-03-22
+-------------------------
+Bill ID: 9161
+Patient ID: 1179
+Amount: 95331.03
+Payment status: Unpaid
+Date: 2026-01-18
+-------------------------
+Bill ID: 9162
+Patient ID: 1022
+Amount: 4494.54
+Payment status: Unpaid
+Date: 2025-02-10
+-------------------------
+Bill ID: 9163
+Patient ID: 1139
+Amount: 2918.45
+Payment status: Paid
+Date: 2025-11-11
+-------------------------
+Bill ID: 9164
+Patient ID: 1041
+Amount: 17791.79
+Payment status: Unpaid
+Date: 2025-01-24
+-------------------------
+Bill ID: 9165
+Patient ID: 1078
+Amount: 625.51
+Payment status: Unpaid
+Date: 2026-04-13
+-------------------------
+Bill ID: 9166
+Patient ID: 1130
+Amount: 7761.05
+Payment status: Paid
+Date: 2026-01-27
+-------------------------
+Bill ID: 9167
+Patient ID: 1189
+Amount: 23914.00
+Payment status: Paid
+Date: 2025-01-06
+-------------------------
+Bill ID: 9168
+Patient ID: 1229
+Amount: 126646.51
+Payment status: Paid
+Date: 2026-11-27
+-------------------------
+Bill ID: 9169
+Patient ID: 1201
+Amount: 26112.39
+Payment status: Paid
+Date: 2026-09-27
+-------------------------
+Bill ID: 9170
+Patient ID: 1133
+Amount: 3525.95
+Payment status: Paid
+Date: 2026-10-09
+-------------------------
+Bill ID: 9171
+Patient ID: 1213
+Amount: 1366.50
+Payment status: Unpaid
+Date: 2026-04-02
+-------------------------
+Bill ID: 9172
+Patient ID: 1020
+Amount: 6554.84
+Payment status: Paid
+Date: 2026-02-15
+-------------------------
+Bill ID: 9173
+Patient ID: 1150
+Amount: 15068.84
+Payment status: Unpaid
+Date: 2026-07-07
+-------------------------
+Bill ID: 9174
+Patient ID: 1107
+Amount: 29912.79
+Payment status: Unpaid
+Date: 2025-06-27
+-------------------------
+Bill ID: 9175
+Patient ID: 1132
+Amount: 1149.56
+Payment status: Unpaid
+Date: 2026-08-10
+-------------------------
+Bill ID: 9176
+Patient ID: 1144
+Amount: 86802.67
+Payment status: Paid
+Date: 2026-02-15
+-------------------------
+Bill ID: 9177
+Patient ID: 1147
+Amount: 4647.64
+Payment status: Paid
+Date: 2025-11-17
+-------------------------
+Bill ID: 9178
+Patient ID: 1125
+Amount: 8832.61
+Payment status: Paid
+Date: 2025-02-01
+-------------------------
+Bill ID: 9179
+Patient ID: 1079
+Amount: 4060.42
+Payment status: Unpaid
+Date: 2025-11-11
+-------------------------
+Bill ID: 9180
+Patient ID: 1018
+Amount: 1470.12
+Payment status: Paid
+Date: 2025-02-18
+-------------------------
+Bill ID: 9181
+Patient ID: 1122
+Amount: 19326.48
+Payment status: Unpaid
+Date: 2026-11-05
+-------------------------
+Bill ID: 9182
+Patient ID: 1039
+Amount: 8463.06
+Payment status: Unpaid
+Date: 2025-12-26
+-------------------------
+Bill ID: 9183
+Patient ID: 1102
+Amount: 20619.26
+Payment status: Paid
+Date: 2026-01-12
+-------------------------
+Bill ID: 9184
+Patient ID: 1023
+Amount: 136805.18
+Payment status: Paid
+Date: 2025-07-02
+-------------------------
+Bill ID: 9185
+Patient ID: 1166
+Amount: 125539.05
+Payment status: Paid
+Date: 2025-05-15
+-------------------------
+Bill ID: 9186
+Patient ID: 1014
+Amount: 144620.20
+Payment status: Paid
+Date: 2026-09-24
+-------------------------
+Bill ID: 9187
+Patient ID: 1240
+Amount: 2847.89
+Payment status: Paid
+Date: 2026-08-13
+-------------------------
+Bill ID: 9188
+Patient ID: 1215
+Amount: 1308.85
+Payment status: Unpaid
+Date: 2026-10-06
+-------------------------
+Bill ID: 9189
+Patient ID: 1126
+Amount: 25173.03
+Payment status: Paid
+Date: 2025-01-24
+-------------------------
+Bill ID: 9190
+Patient ID: 1066
+Amount: 32886.83
+Payment status: Paid
+Date: 2025-04-10
+-------------------------
+Bill ID: 9191
+Patient ID: 1197
+Amount: 1015.90
+Payment status: Paid
+Date: 2025-04-08
+-------------------------
+Bill ID: 9192
+Patient ID: 1084
+Amount: 1194.02
+Payment status: Paid
+Date: 2025-07-18
+-------------------------
+Bill ID: 9193
+Patient ID: 1229
+Amount: 6462.54
+Payment status: Paid
+Date: 2025-12-24
+-------------------------
+Bill ID: 9194
+Patient ID: 1193
+Amount: 1660.70
+Payment status: Paid
+Date: 2026-10-24
+-------------------------
+Bill ID: 9195
+Patient ID: 1069
+Amount: 17324.49
+Payment status: Unpaid
+Date: 2025-03-07
+-------------------------
+Bill ID: 9196
+Patient ID: 1060
+Amount: 1932.51
+Payment status: Paid
+Date: 2025-01-20
+-------------------------
+Bill ID: 9197
+Patient ID: 1167
+Amount: 1711.22
+Payment status: Unpaid
+Date: 2025-05-17
+-------------------------
+Bill ID: 9198
+Patient ID: 1201
+Amount: 40069.00
+Payment status: Paid
+Date: 2025-06-06
+-------------------------
+Bill ID: 9199
+Patient ID: 1247
+Amount: 123842.84
+Payment status: Unpaid
+Date: 2026-09-09
+-------------------------
+Bill ID: 9200
+Patient ID: 1249
+Amount: 85758.25
+Payment status: Paid
+Date: 2025-07-04
+-------------------------
+Bill ID: 9201
+Patient ID: 1175
+Amount: 87862.35
+Payment status: Paid
+Date: 2026-02-26
+-------------------------
+Bill ID: 9202
+Patient ID: 1042
+Amount: 55530.50
+Payment status: Paid
+Date: 2026-08-15
+-------------------------
+Bill ID: 9203
+Patient ID: 1186
+Amount: 3033.87
+Payment status: Unpaid
+Date: 2026-09-10
+-------------------------
+Bill ID: 9204
+Patient ID: 1082
+Amount: 55302.02
+Payment status: Unpaid
+Date: 2026-01-15
+-------------------------
+Bill ID: 9205
+Patient ID: 1083
+Amount: 29491.01
+Payment status: Paid
+Date: 2026-01-14
+-------------------------
+Bill ID: 9206
+Patient ID: 1237
+Amount: 69414.87
+Payment status: Paid
+Date: 2025-01-03
+-------------------------
+Bill ID: 9207
+Patient ID: 1230
+Amount: 3239.54
+Payment status: Paid
+Date: 2026-06-25
+-------------------------
+Bill ID: 9208
+Patient ID: 1138
+Amount: 124476.63
+Payment status: Unpaid
+Date: 2025-02-04
+-------------------------
+Bill ID: 9209
+Patient ID: 1209
+Amount: 4516.57
+Payment status: Paid
+Date: 2026-02-22
+-------------------------
+Bill ID: 9210
+Patient ID: 1032
+Amount: 51262.40
+Payment status: Unpaid
+Date: 2026-05-26
+-------------------------
+Bill ID: 9211
+Patient ID: 1072
+Amount: 31123.60
+Payment status: Paid
+Date: 2026-02-03
+-------------------------
+Bill ID: 9212
+Patient ID: 1127
+Amount: 105028.39
+Payment status: Paid
+Date: 2026-02-08
+-------------------------
+Bill ID: 9213
+Patient ID: 1051
+Amount: 114485.72
+Payment status: Paid
+Date: 2026-12-10
+-------------------------
+Bill ID: 9214
+Patient ID: 1050
+Amount: 26747.91
+Payment status: Paid
+Date: 2026-09-20
+-------------------------
+Bill ID: 9215
+Patient ID: 1017
+Amount: 51063.46
+Payment status: Paid
+Date: 2025-05-19
+-------------------------
+Bill ID: 9216
+Patient ID: 1071
+Amount: 57355.82
+Payment status: Unpaid
+Date: 2025-08-01
+-------------------------
+Bill ID: 9217
+Patient ID: 1065
+Amount: 146377.29
+Payment status: Paid
+Date: 2026-09-14
+-------------------------
+Bill ID: 9218
+Patient ID: 1014
+Amount: 81253.74
+Payment status: Unpaid
+Date: 2025-12-23
+-------------------------
+Bill ID: 9219
+Patient ID: 1127
+Amount: 62884.27
+Payment status: Paid
+Date: 2026-02-07
+-------------------------
+Bill ID: 9220
+Patient ID: 1108
+Amount: 2827.66
+Payment status: Paid
+Date: 2026-08-14
+-------------------------
+Bill ID: 9221
+Patient ID: 1207
+Amount: 2519.88
+Payment status: Unpaid
+Date: 2025-01-26
+-------------------------
+Bill ID: 9222
+Patient ID: 1051
+Amount: 4956.19
+Payment status: Unpaid
+Date: 2025-07-01
+-------------------------
+Bill ID: 9223
+Patient ID: 1207
+Amount: 1981.51
+Payment status: Paid
+Date: 2025-01-25
+-------------------------
+Bill ID: 9224
+Patient ID: 1122
+Amount: 20657.43
+Payment status: Paid
+Date: 2025-09-21
+-------------------------
+Bill ID: 9225
+Patient ID: 1242
+Amount: 128596.06
+Payment status: Unpaid
+Date: 2025-03-19
+-------------------------
+Bill ID: 9226
+Patient ID: 1032
+Amount: 121691.83
+Payment status: Paid
+Date: 2025-04-04
+-------------------------
+Bill ID: 9227
+Patient ID: 1033
+Amount: 75287.42
+Payment status: Paid
+Date: 2025-03-08
+-------------------------
+Bill ID: 9228
+Patient ID: 1027
+Amount: 66176.53
+Payment status: Paid
+Date: 2025-03-02
+-------------------------
+Bill ID: 9229
+Patient ID: 1106
+Amount: 3016.66
+Payment status: Paid
+Date: 2025-09-15
+-------------------------
+Bill ID: 9230
+Patient ID: 1204
+Amount: 24686.87
+Payment status: Paid
+Date: 2026-04-19
+-------------------------
+Bill ID: 9231
+Patient ID: 1117
+Amount: 70753.98
+Payment status: Unpaid
+Date: 2026-07-26
+-------------------------
+Bill ID: 9232
+Patient ID: 1152
+Amount: 42322.76
+Payment status: Unpaid
+Date: 2025-08-03
+-------------------------
+Bill ID: 9233
+Patient ID: 1186
+Amount: 8149.54
+Payment status: Paid
+Date: 2026-11-20
+-------------------------
+Bill ID: 9234
+Patient ID: 1150
+Amount: 2500.81
+Payment status: Paid
+Date: 2026-04-27
+-------------------------
+Bill ID: 9235
+Patient ID: 1199
+Amount: 72929.24
+Payment status: Unpaid
+Date: 2025-06-10
+-------------------------
+Bill ID: 9236
+Patient ID: 1133
+Amount: 12716.86
+Payment status: Unpaid
+Date: 2026-10-13
+-------------------------
+Bill ID: 9237
+Patient ID: 1109
+Amount: 58486.48
+Payment status: Unpaid
+Date: 2026-01-17
+-------------------------
+Bill ID: 9238
+Patient ID: 1171
+Amount: 1379.33
+Payment status: Paid
+Date: 2026-06-12
+-------------------------
+Bill ID: 9239
+Patient ID: 1145
+Amount: 29548.08
+Payment status: Unpaid
+Date: 2026-01-08
+-------------------------
+Bill ID: 9240
+Patient ID: 1234
+Amount: 15467.38
+Payment status: Unpaid
+Date: 2025-02-16
+-------------------------
+Bill ID: 9241
+Patient ID: 1160
+Amount: 106652.05
+Payment status: Paid
+Date: 2025-08-23
+-------------------------
+Bill ID: 9242
+Patient ID: 1097
+Amount: 23364.65
+Payment status: Unpaid
+Date: 2025-08-15
+-------------------------
+Bill ID: 9243
+Patient ID: 1008
+Amount: 2301.41
+Payment status: Paid
+Date: 2026-09-09
+-------------------------
+Bill ID: 9244
+Patient ID: 1093
+Amount: 53328.41
+Payment status: Unpaid
+Date: 2025-02-17
+-------------------------
+Bill ID: 9245
+Patient ID: 1185
+Amount: 4888.89
+Payment status: Unpaid
+Date: 2025-07-11
+-------------------------
+Bill ID: 9246
+Patient ID: 1068
+Amount: 2029.18
+Payment status: Paid
+Date: 2025-04-20
+-------------------------
+Bill ID: 9247
+Patient ID: 1054
+Amount: 594.47
+Payment status: Paid
+Date: 2025-12-05
+-------------------------
+Bill ID: 9248
+Patient ID: 1205
+Amount: 2552.92
+Payment status: Unpaid
+Date: 2026-11-23
+-------------------------
+Bill ID: 9249
+Patient ID: 1034
+Amount: 4467.49
+Payment status: Unpaid
+Date: 2025-07-27
+-------------------------
+Bill ID: 9250
+Patient ID: 1163
+Amount: 74910.64
+Payment status: Paid
+Date: 2025-09-27
+-------------------------
+Bill ID: 9251
+Patient ID: 1039
+Amount: 100479.10
+Payment status: Paid
+Date: 2025-12-28
+-------------------------
+Bill ID: 9252
+Patient ID: 1248
+Amount: 1612.27
+Payment status: Unpaid
+Date: 2026-10-11
+-------------------------
+Bill ID: 9253
+Patient ID: 1158
+Amount: 10230.94
+Payment status: Unpaid
+Date: 2025-03-11
+-------------------------
+Bill ID: 9254
+Patient ID: 1133
+Amount: 135890.65
+Payment status: Paid
+Date: 2026-05-28
+-------------------------
+Bill ID: 9255
+Patient ID: 1127
+Amount: 22812.17
+Payment status: Unpaid
+Date: 2026-06-10
+-------------------------
+Bill ID: 9256
+Patient ID: 1054
+Amount: 140542.23
+Payment status: Paid
+Date: 2025-09-01
+-------------------------
+Bill ID: 9257
+Patient ID: 1228
+Amount: 4526.98
+Payment status: Paid
+Date: 2026-02-23
+-------------------------
+Bill ID: 9258
+Patient ID: 1193
+Amount: 74892.88
+Payment status: Paid
+Date: 2025-04-03
+-------------------------
+Bill ID: 9259
+Patient ID: 1160
+Amount: 1827.72
+Payment status: Paid
+Date: 2026-01-09
+-------------------------
+Bill ID: 9260
+Patient ID: 1098
+Amount: 16688.77
+Payment status: Paid
+Date: 2025-01-26
+-------------------------
+Bill ID: 9261
+Patient ID: 1076
+Amount: 10844.76
+Payment status: Unpaid
+Date: 2026-07-10
+-------------------------
+Bill ID: 9262
+Patient ID: 1019
+Amount: 2807.56
+Payment status: Paid
+Date: 2026-02-05
+-------------------------
+Bill ID: 9263
+Patient ID: 1191
+Amount: 10007.66
+Payment status: Paid
+Date: 2025-11-02
+-------------------------
+Bill ID: 9264
+Patient ID: 1234
+Amount: 46543.82
+Payment status: Unpaid
+Date: 2025-10-16
+-------------------------
+Bill ID: 9265
+Patient ID: 1211
+Amount: 12486.85
+Payment status: Unpaid
+Date: 2026-10-06
+-------------------------
+Bill ID: 9266
+Patient ID: 1059
+Amount: 3910.13
+Payment status: Unpaid
+Date: 2025-09-09
+-------------------------
+Bill ID: 9267
+Patient ID: 1194
+Amount: 58046.78
+Payment status: Unpaid
+Date: 2026-06-04
+-------------------------
+Bill ID: 9268
+Patient ID: 1110
+Amount: 16535.03
+Payment status: Unpaid
+Date: 2026-04-08
+-------------------------
+Bill ID: 9269
+Patient ID: 1224
+Amount: 16249.30
+Payment status: Paid
+Date: 2025-05-20
+-------------------------
+Bill ID: 9270
+Patient ID: 1087
+Amount: 89976.03
+Payment status: Unpaid
+Date: 2025-09-07
+-------------------------
+Bill ID: 9271
+Patient ID: 1084
+Amount: 78404.25
+Payment status: Paid
+Date: 2026-10-14
+-------------------------
+Bill ID: 9272
+Patient ID: 1085
+Amount: 604.58
+Payment status: Unpaid
+Date: 2026-09-22
+-------------------------
+Bill ID: 9273
+Patient ID: 1053
+Amount: 20075.07
+Payment status: Unpaid
+Date: 2026-03-09
+-------------------------
+Bill ID: 9274
+Patient ID: 1116
+Amount: 14660.85
+Payment status: Paid
+Date: 2025-12-04
+-------------------------
+Bill ID: 9275
+Patient ID: 1155
+Amount: 919.59
+Payment status: Unpaid
+Date: 2026-06-25
+-------------------------
+Bill ID: 9276
+Patient ID: 1060
+Amount: 9974.97
+Payment status: Paid
+Date: 2025-11-19
+-------------------------
+Bill ID: 9277
+Patient ID: 1084
+Amount: 36894.38
+Payment status: Paid
+Date: 2026-04-01
+-------------------------
+Bill ID: 9278
+Patient ID: 1018
+Amount: 29739.88
+Payment status: Paid
+Date: 2026-03-07
+-------------------------
+Bill ID: 9279
+Patient ID: 1210
+Amount: 4797.94
+Payment status: Paid
+Date: 2026-06-11
+-------------------------
+Bill ID: 9280
+Patient ID: 1176
+Amount: 1214.52
+Payment status: Paid
+Date: 2026-05-22
+-------------------------
+Bill ID: 9281
+Patient ID: 1155
+Amount: 1739.48
+Payment status: Unpaid
+Date: 2025-10-01
+-------------------------
+Bill ID: 9282
+Patient ID: 1011
+Amount: 27757.56
+Payment status: Paid
+Date: 2025-04-10
+-------------------------
+Bill ID: 9283
+Patient ID: 1203
+Amount: 84756.79
+Payment status: Unpaid
+Date: 2025-11-25
+-------------------------
+Bill ID: 9284
+Patient ID: 1231
+Amount: 25585.74
+Payment status: Paid
+Date: 2026-11-17
+-------------------------
+Bill ID: 9285
+Patient ID: 1025
+Amount: 3799.60
+Payment status: Unpaid
+Date: 2026-03-11
+-------------------------
+Bill ID: 9286
+Patient ID: 1161
+Amount: 3643.90
+Payment status: Paid
+Date: 2026-08-19
+-------------------------
+Bill ID: 9287
+Patient ID: 1233
+Amount: 113765.28
+Payment status: Unpaid
+Date: 2026-07-02
+-------------------------
+Bill ID: 9288
+Patient ID: 1027
+Amount: 24046.52
+Payment status: Paid
+Date: 2026-07-13
+-------------------------
+Bill ID: 9289
+Patient ID: 1012
+Amount: 13150.33
+Payment status: Paid
+Date: 2026-05-26
+-------------------------
+Bill ID: 9290
+Patient ID: 1191
+Amount: 20971.67
+Payment status: Paid
+Date: 2026-03-17
+-------------------------
+Bill ID: 9291
+Patient ID: 1035
+Amount: 4350.98
+Payment status: Unpaid
+Date: 2025-12-27
+-------------------------
+Bill ID: 9292
+Patient ID: 1063
+Amount: 3516.33
+Payment status: Paid
+Date: 2026-05-01
+-------------------------
+Bill ID: 9293
+Patient ID: 1156
+Amount: 1131.15
+Payment status: Unpaid
+Date: 2025-04-19
+-------------------------
+Bill ID: 9294
+Patient ID: 1196
+Amount: 1297.56
+Payment status: Paid
+Date: 2025-01-12
+-------------------------
+Bill ID: 9295
+Patient ID: 1229
+Amount: 3548.22
+Payment status: Unpaid
+Date: 2026-08-14
+-------------------------
+Bill ID: 9296
+Patient ID: 1184
+Amount: 130380.14
+Payment status: Paid
+Date: 2025-04-22
+-------------------------
+Bill ID: 9297
+Patient ID: 1097
+Amount: 2257.78
+Payment status: Paid
+Date: 2025-08-11
+-------------------------
+Bill ID: 9298
+Patient ID: 1008
+Amount: 4679.69
+Payment status: Paid
+Date: 2025-01-15
+-------------------------
+Bill ID: 9299
+Patient ID: 1025
+Amount: 2017.02
+Payment status: Unpaid
+Date: 2025-07-04
+-------------------------
+Bill ID: 9300
+Patient ID: 1161
+Amount: 6100.31
+Payment status: Paid
+Date: 2025-07-27
+-------------------------

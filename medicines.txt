@@ -1,0 +1,1200 @@
+Medicine ID: 3001
+Name: Paracetamol Tablet 250mg
+Quantity: 458
+Price: 22.52
+Expiry date: 2029-11-05
+-------------------------
+Medicine ID: 3002
+Name: Paracetamol Tablet 500mg
+Quantity: 35
+Price: 63.31
+Expiry date: 2028-02-02
+-------------------------
+Medicine ID: 3003
+Name: Paracetamol Syrup 100ml
+Quantity: 245
+Price: 221.08
+Expiry date: 2028-03-07
+-------------------------
+Medicine ID: 3004
+Name: Paracetamol Injection 2ml
+Quantity: 64
+Price: 224.29
+Expiry date: 2028-12-22
+-------------------------
+Medicine ID: 3005
+Name: Ibuprofen Tablet 250mg
+Quantity: 531
+Price: 147.55
+Expiry date: 2027-12-01
+-------------------------
+Medicine ID: 3006
+Name: Ibuprofen Tablet 500mg
+Quantity: 195
+Price: 41.53
+Expiry date: 2028-08-18
+-------------------------
+Medicine ID: 3007
+Name: Ibuprofen Syrup 100ml
+Quantity: 417
+Price: 1714.08
+Expiry date: 2027-12-25
+-------------------------
+Medicine ID: 3008
+Name: Ibuprofen Injection 2ml
+Quantity: 199
+Price: 1610.26
+Expiry date: 2029-02-11
+-------------------------
+Medicine ID: 3009
+Name: Amoxicillin Tablet 250mg
+Quantity: 513
+Price: 14.79
+Expiry date: 2027-12-18
+-------------------------
+Medicine ID: 3010
+Name: Amoxicillin Tablet 500mg
+Quantity: 411
+Price: 79.10
+Expiry date: 2026-10-19
+-------------------------
+Medicine ID: 3011
+Name: Amoxicillin Syrup 100ml
+Quantity: 33
+Price: 627.56
+Expiry date: 2028-07-12
+-------------------------
+Medicine ID: 3012
+Name: Amoxicillin Injection 2ml
+Quantity: 262
+Price: 1860.51
+Expiry date: 2029-09-23
+-------------------------
+Medicine ID: 3013
+Name: Azithromycin Tablet 250mg
+Quantity: 3
+Price: 59.31
+Expiry date: 2028-11-19
+-------------------------
+Medicine ID: 3014
+Name: Azithromycin Tablet 500mg
+Quantity: 58
+Price: 39.52
+Expiry date: 2027-06-16
+-------------------------
+Medicine ID: 3015
+Name: Azithromycin Syrup 100ml
+Quantity: 356
+Price: 387.61
+Expiry date: 2029-11-17
+-------------------------
+Medicine ID: 3016
+Name: Azithromycin Injection 2ml
+Quantity: 553
+Price: 1991.94
+Expiry date: 2029-05-22
+-------------------------
+Medicine ID: 3017
+Name: Ciprofloxacin Tablet 250mg
+Quantity: 44
+Price: 38.21
+Expiry date: 2029-06-21
+-------------------------
+Medicine ID: 3018
+Name: Ciprofloxacin Tablet 500mg
+Quantity: 572
+Price: 12.84
+Expiry date: 2028-01-15
+-------------------------
+Medicine ID: 3019
+Name: Ciprofloxacin Syrup 100ml
+Quantity: 247
+Price: 1543.67
+Expiry date: 2027-10-03
+-------------------------
+Medicine ID: 3020
+Name: Ciprofloxacin Injection 2ml
+Quantity: 26
+Price: 217.67
+Expiry date: 2027-12-22
+-------------------------
+Medicine ID: 3021
+Name: Metformin Tablet 250mg
+Quantity: 164
+Price: 141.05
+Expiry date: 2029-11-25
+-------------------------
+Medicine ID: 3022
+Name: Metformin Tablet 500mg
+Quantity: 229
+Price: 39.26
+Expiry date: 2027-07-10
+-------------------------
+Medicine ID: 3023
+Name: Metformin Syrup 100ml
+Quantity: 188
+Price: 1820.88
+Expiry date: 2026-07-08
+-------------------------
+Medicine ID: 3024
+Name: Metformin Injection 2ml
+Quantity: 330
+Price: 756.26
+Expiry date: 2027-07-13
+-------------------------
+Medicine ID: 3025
+Name: Amlodipine Tablet 250mg
+Quantity: 512
+Price: 16.60
+Expiry date: 2028-12-07
+-------------------------
+Medicine ID: 3026
+Name: Amlodipine Tablet 500mg
+Quantity: 502
+Price: 69.00
+Expiry date: 2028-03-16
+-------------------------
+Medicine ID: 3027
+Name: Amlodipine Syrup 100ml
+Quantity: 179
+Price: 2059.83
+Expiry date: 2029-03-25
+-------------------------
+Medicine ID: 3028
+Name: Amlodipine Injection 2ml
+Quantity: 457
+Price: 2143.86
+Expiry date: 2027-01-21
+-------------------------
+Medicine ID: 3029
+Name: Losartan Tablet 250mg
+Quantity: 570
+Price: 27.16
+Expiry date: 2029-10-20
+-------------------------
+Medicine ID: 3030
+Name: Losartan Tablet 500mg
+Quantity: 333
+Price: 70.77
+Expiry date: 2027-10-12
+-------------------------
+Medicine ID: 3031
+Name: Losartan Syrup 100ml
+Quantity: 361
+Price: 393.44
+Expiry date: 2028-11-05
+-------------------------
+Medicine ID: 3032
+Name: Losartan Injection 2ml
+Quantity: 24
+Price: 91.32
+Expiry date: 2027-06-19
+-------------------------
+Medicine ID: 3033
+Name: Omeprazole Tablet 250mg
+Quantity: 434
+Price: 139.23
+Expiry date: 2029-03-15
+-------------------------
+Medicine ID: 3034
+Name: Omeprazole Tablet 500mg
+Quantity: 413
+Price: 75.98
+Expiry date: 2029-12-14
+-------------------------
+Medicine ID: 3035
+Name: Omeprazole Syrup 100ml
+Quantity: 0
+Price: 2481.63
+Expiry date: 2028-10-15
+-------------------------
+Medicine ID: 3036
+Name: Omeprazole Injection 2ml
+Quantity: 218
+Price: 1921.60
+Expiry date: 2029-11-03
+-------------------------
+Medicine ID: 3037
+Name: Cetirizine Tablet 250mg
+Quantity: 376
+Price: 78.89
+Expiry date: 2029-05-06
+-------------------------
+Medicine ID: 3038
+Name: Cetirizine Tablet 500mg
+Quantity: 79
+Price: 99.38
+Expiry date: 2029-02-06
+-------------------------
+Medicine ID: 3039
+Name: Cetirizine Syrup 100ml
+Quantity: 509
+Price: 144.20
+Expiry date: 2029-03-26
+-------------------------
+Medicine ID: 3040
+Name: Cetirizine Injection 2ml
+Quantity: 48
+Price: 1761.83
+Expiry date: 2028-12-03
+-------------------------
+Medicine ID: 3041
+Name: Loratadine Tablet 250mg
+Quantity: 170
+Price: 41.87
+Expiry date: 2027-10-16
+-------------------------
+Medicine ID: 3042
+Name: Loratadine Tablet 500mg
+Quantity: 185
+Price: 6.79
+Expiry date: 2029-11-23
+-------------------------
+Medicine ID: 3043
+Name: Loratadine Syrup 100ml
+Quantity: 413
+Price: 1030.31
+Expiry date: 2028-12-16
+-------------------------
+Medicine ID: 3044
+Name: Loratadine Injection 2ml
+Quantity: 3
+Price: 2197.46
+Expiry date: 2029-09-27
+-------------------------
+Medicine ID: 3045
+Name: Salbutamol Tablet 250mg
+Quantity: 329
+Price: 77.59
+Expiry date: 2028-04-18
+-------------------------
+Medicine ID: 3046
+Name: Salbutamol Tablet 500mg
+Quantity: 335
+Price: 111.42
+Expiry date: 2029-09-12
+-------------------------
+Medicine ID: 3047
+Name: Salbutamol Syrup 100ml
+Quantity: 111
+Price: 326.63
+Expiry date: 2029-10-23
+-------------------------
+Medicine ID: 3048
+Name: Salbutamol Injection 2ml
+Quantity: 166
+Price: 716.41
+Expiry date: 2029-06-05
+-------------------------
+Medicine ID: 3049
+Name: Montelukast Tablet 250mg
+Quantity: 335
+Price: 5.93
+Expiry date: 2029-04-11
+-------------------------
+Medicine ID: 3050
+Name: Montelukast Tablet 500mg
+Quantity: 0
+Price: 117.19
+Expiry date: 2028-06-28
+-------------------------
+Medicine ID: 3051
+Name: Montelukast Syrup 100ml
+Quantity: 461
+Price: 476.35
+Expiry date: 2028-04-07
+-------------------------
+Medicine ID: 3052
+Name: Montelukast Injection 2ml
+Quantity: 518
+Price: 504.04
+Expiry date: 2029-02-21
+-------------------------
+Medicine ID: 3053
+Name: Diclofenac Tablet 250mg
+Quantity: 237
+Price: 31.92
+Expiry date: 2028-05-14
+-------------------------
+Medicine ID: 3054
+Name: Diclofenac Tablet 500mg
+Quantity: 216
+Price: 42.61
+Expiry date: 2025-09-10
+-------------------------
+Medicine ID: 3055
+Name: Diclofenac Syrup 100ml
+Quantity: 131
+Price: 2178.80
+Expiry date: 2028-03-27
+-------------------------
+Medicine ID: 3056
+Name: Diclofenac Injection 2ml
+Quantity: 0
+Price: 735.30
+Expiry date: 2027-11-21
+-------------------------
+Medicine ID: 3057
+Name: Naproxen Tablet 250mg
+Quantity: 516
+Price: 102.56
+Expiry date: 2028-10-12
+-------------------------
+Medicine ID: 3058
+Name: Naproxen Tablet 500mg
+Quantity: 27
+Price: 101.47
+Expiry date: 2027-03-07
+-------------------------
+Medicine ID: 3059
+Name: Naproxen Syrup 100ml
+Quantity: 15
+Price: 1991.96
+Expiry date: 2027-02-15
+-------------------------
+Medicine ID: 3060
+Name: Naproxen Injection 2ml
+Quantity: 292
+Price: 2334.39
+Expiry date: 2028-08-01
+-------------------------
+Medicine ID: 3061
+Name: Ceftriaxone Tablet 250mg
+Quantity: 364
+Price: 58.76
+Expiry date: 2028-01-10
+-------------------------
+Medicine ID: 3062
+Name: Ceftriaxone Tablet 500mg
+Quantity: 389
+Price: 101.44
+Expiry date: 2027-12-15
+-------------------------
+Medicine ID: 3063
+Name: Ceftriaxone Syrup 100ml
+Quantity: 358
+Price: 2027.30
+Expiry date: 2027-03-03
+-------------------------
+Medicine ID: 3064
+Name: Ceftriaxone Injection 2ml
+Quantity: 162
+Price: 122.66
+Expiry date: 2026-09-26
+-------------------------
+Medicine ID: 3065
+Name: Levothyroxine Tablet 250mg
+Quantity: 274
+Price: 58.42
+Expiry date: 2028-08-12
+-------------------------
+Medicine ID: 3066
+Name: Levothyroxine Tablet 500mg
+Quantity: 547
+Price: 64.90
+Expiry date: 2029-01-03
+-------------------------
+Medicine ID: 3067
+Name: Levothyroxine Syrup 100ml
+Quantity: 349
+Price: 100.58
+Expiry date: 2028-12-10
+-------------------------
+Medicine ID: 3068
+Name: Levothyroxine Injection 2ml
+Quantity: 353
+Price: 1714.15
+Expiry date: 2027-02-19
+-------------------------
+Medicine ID: 3069
+Name: Sertraline Tablet 250mg
+Quantity: 103
+Price: 55.51
+Expiry date: 2028-06-21
+-------------------------
+Medicine ID: 3070
+Name: Sertraline Tablet 500mg
+Quantity: 122
+Price: 111.47
+Expiry date: 2029-11-13
+-------------------------
+Medicine ID: 3071
+Name: Sertraline Syrup 100ml
+Quantity: 552
+Price: 2198.01
+Expiry date: 2027-08-04
+-------------------------
+Medicine ID: 3072
+Name: Sertraline Injection 2ml
+Quantity: 150
+Price: 1274.94
+Expiry date: 2029-03-06
+-------------------------
+Medicine ID: 3073
+Name: Atorvastatin Tablet 250mg
+Quantity: 581
+Price: 148.15
+Expiry date: 2029-07-13
+-------------------------
+Medicine ID: 3074
+Name: Atorvastatin Tablet 500mg
+Quantity: 138
+Price: 74.91
+Expiry date: 2029-09-22
+-------------------------
+Medicine ID: 3075
+Name: Atorvastatin Syrup 100ml
+Quantity: 111
+Price: 317.35
+Expiry date: 2027-09-26
+-------------------------
+Medicine ID: 3076
+Name: Atorvastatin Injection 2ml
+Quantity: 354
+Price: 2262.46
+Expiry date: 2027-02-02
+-------------------------
+Medicine ID: 3077
+Name: Aspirin Tablet 250mg
+Quantity: 507
+Price: 142.97
+Expiry date: 2027-09-02
+-------------------------
+Medicine ID: 3078
+Name: Aspirin Tablet 500mg
+Quantity: 567
+Price: 96.86
+Expiry date: 2029-01-10
+-------------------------
+Medicine ID: 3079
+Name: Aspirin Syrup 100ml
+Quantity: 249
+Price: 2333.54
+Expiry date: 2029-06-03
+-------------------------
+Medicine ID: 3080
+Name: Aspirin Injection 2ml
+Quantity: 7
+Price: 979.91
+Expiry date: 2028-10-28
+-------------------------
+Medicine ID: 3081
+Name: Clopidogrel Tablet 250mg
+Quantity: 595
+Price: 145.11
+Expiry date: 2029-03-26
+-------------------------
+Medicine ID: 3082
+Name: Clopidogrel Tablet 500mg
+Quantity: 138
+Price: 47.19
+Expiry date: 2027-09-15
+-------------------------
+Medicine ID: 3083
+Name: Clopidogrel Syrup 100ml
+Quantity: 212
+Price: 1876.87
+Expiry date: 2028-01-13
+-------------------------
+Medicine ID: 3084
+Name: Clopidogrel Injection 2ml
+Quantity: 340
+Price: 2387.93
+Expiry date: 2028-02-13
+-------------------------
+Medicine ID: 3085
+Name: Pantoprazole Tablet 250mg
+Quantity: 568
+Price: 32.53
+Expiry date: 2027-01-02
+-------------------------
+Medicine ID: 3086
+Name: Pantoprazole Tablet 500mg
+Quantity: 393
+Price: 120.64
+Expiry date: 2028-04-14
+-------------------------
+Medicine ID: 3087
+Name: Pantoprazole Syrup 100ml
+Quantity: 247
+Price: 320.07
+Expiry date: 2027-05-18
+-------------------------
+Medicine ID: 3088
+Name: Pantoprazole Injection 2ml
+Quantity: 168
+Price: 2051.40
+Expiry date: 2026-09-17
+-------------------------
+Medicine ID: 3089
+Name: Ranitidine Tablet 250mg
+Quantity: 486
+Price: 26.38
+Expiry date: 2027-09-01
+-------------------------
+Medicine ID: 3090
+Name: Ranitidine Tablet 500mg
+Quantity: 55
+Price: 91.84
+Expiry date: 2029-04-09
+-------------------------
+Medicine ID: 3091
+Name: Ranitidine Syrup 100ml
+Quantity: 509
+Price: 1599.83
+Expiry date: 2029-02-06
+-------------------------
+Medicine ID: 3092
+Name: Ranitidine Injection 2ml
+Quantity: 405
+Price: 203.50
+Expiry date: 2027-11-19
+-------------------------
+Medicine ID: 3093
+Name: Domperidone Tablet 250mg
+Quantity: 235
+Price: 127.97
+Expiry date: 2027-06-17
+-------------------------
+Medicine ID: 3094
+Name: Domperidone Tablet 500mg
+Quantity: 73
+Price: 138.86
+Expiry date: 2027-09-07
+-------------------------
+Medicine ID: 3095
+Name: Domperidone Syrup 100ml
+Quantity: 421
+Price: 789.81
+Expiry date: 2029-08-10
+-------------------------
+Medicine ID: 3096
+Name: Domperidone Injection 2ml
+Quantity: 42
+Price: 1396.98
+Expiry date: 2029-10-11
+-------------------------
+Medicine ID: 3097
+Name: Metronidazole Tablet 250mg
+Quantity: 376
+Price: 114.87
+Expiry date: 2029-01-23
+-------------------------
+Medicine ID: 3098
+Name: Metronidazole Tablet 500mg
+Quantity: 309
+Price: 105.97
+Expiry date: 2028-08-09
+-------------------------
+Medicine ID: 3099
+Name: Metronidazole Syrup 100ml
+Quantity: 119
+Price: 379.40
+Expiry date: 2029-08-09
+-------------------------
+Medicine ID: 3100
+Name: Metronidazole Injection 2ml
+Quantity: 75
+Price: 2133.54
+Expiry date: 2028-10-07
+-------------------------
+Medicine ID: 3101
+Name: Doxycycline Tablet 250mg
+Quantity: 160
+Price: 69.07
+Expiry date: 2028-05-21
+-------------------------
+Medicine ID: 3102
+Name: Doxycycline Tablet 500mg
+Quantity: 243
+Price: 121.63
+Expiry date: 2029-09-23
+-------------------------
+Medicine ID: 3103
+Name: Doxycycline Syrup 100ml
+Quantity: 15
+Price: 308.75
+Expiry date: 2028-12-23
+-------------------------
+Medicine ID: 3104
+Name: Doxycycline Injection 2ml
+Quantity: 457
+Price: 1717.85
+Expiry date: 2029-08-12
+-------------------------
+Medicine ID: 3105
+Name: Cefixime Tablet 250mg
+Quantity: 12
+Price: 31.05
+Expiry date: 2027-03-02
+-------------------------
+Medicine ID: 3106
+Name: Cefixime Tablet 500mg
+Quantity: 464
+Price: 145.61
+Expiry date: 2026-03-12
+-------------------------
+Medicine ID: 3107
+Name: Cefixime Syrup 100ml
+Quantity: 141
+Price: 647.69
+Expiry date: 2028-03-22
+-------------------------
+Medicine ID: 3108
+Name: Cefixime Injection 2ml
+Quantity: 196
+Price: 1652.82
+Expiry date: 2029-02-05
+-------------------------
+Medicine ID: 3109
+Name: Prednisolone Tablet 250mg
+Quantity: 111
+Price: 117.77
+Expiry date: 2029-02-09
+-------------------------
+Medicine ID: 3110
+Name: Prednisolone Tablet 500mg
+Quantity: 475
+Price: 58.26
+Expiry date: 2028-12-22
+-------------------------
+Medicine ID: 3111
+Name: Prednisolone Syrup 100ml
+Quantity: 541
+Price: 608.84
+Expiry date: 2027-04-01
+-------------------------
+Medicine ID: 3112
+Name: Prednisolone Injection 2ml
+Quantity: 116
+Price: 1998.20
+Expiry date: 2028-09-27
+-------------------------
+Medicine ID: 3113
+Name: Hydrocortisone Tablet 250mg
+Quantity: 464
+Price: 48.26
+Expiry date: 2028-06-20
+-------------------------
+Medicine ID: 3114
+Name: Hydrocortisone Tablet 500mg
+Quantity: 15
+Price: 31.81
+Expiry date: 2027-12-26
+-------------------------
+Medicine ID: 3115
+Name: Hydrocortisone Syrup 100ml
+Quantity: 569
+Price: 1971.68
+Expiry date: 2027-01-21
+-------------------------
+Medicine ID: 3116
+Name: Hydrocortisone Injection 2ml
+Quantity: 571
+Price: 1801.55
+Expiry date: 2027-03-10
+-------------------------
+Medicine ID: 3117
+Name: Ambroxol Tablet 250mg
+Quantity: 232
+Price: 145.02
+Expiry date: 2027-05-16
+-------------------------
+Medicine ID: 3118
+Name: Ambroxol Tablet 500mg
+Quantity: 204
+Price: 5.77
+Expiry date: 2027-07-18
+-------------------------
+Medicine ID: 3119
+Name: Ambroxol Syrup 100ml
+Quantity: 151
+Price: 1463.20
+Expiry date: 2027-12-14
+-------------------------
+Medicine ID: 3120
+Name: Ambroxol Injection 2ml
+Quantity: 55
+Price: 266.45
+Expiry date: 2027-04-06
+-------------------------
+Medicine ID: 3121
+Name: Glimepiride Tablet 250mg
+Quantity: 577
+Price: 29.88
+Expiry date: 2027-11-26
+-------------------------
+Medicine ID: 3122
+Name: Glimepiride Tablet 500mg
+Quantity: 7
+Price: 11.69
+Expiry date: 2029-01-02
+-------------------------
+Medicine ID: 3123
+Name: Glimepiride Syrup 100ml
+Quantity: 566
+Price: 1145.61
+Expiry date: 2029-10-03
+-------------------------
+Medicine ID: 3124
+Name: Glimepiride Injection 2ml
+Quantity: 380
+Price: 1539.06
+Expiry date: 2029-02-12
+-------------------------
+Medicine ID: 3125
+Name: Insulin Tablet 250mg
+Quantity: 0
+Price: 39.38
+Expiry date: 2029-02-05
+-------------------------
+Medicine ID: 3126
+Name: Insulin Tablet 500mg
+Quantity: 240
+Price: 143.83
+Expiry date: 2027-11-27
+-------------------------
+Medicine ID: 3127
+Name: Insulin Syrup 100ml
+Quantity: 304
+Price: 373.52
+Expiry date: 2027-08-26
+-------------------------
+Medicine ID: 3128
+Name: Insulin Injection 2ml
+Quantity: 286
+Price: 991.55
+Expiry date: 2027-03-21
+-------------------------
+Medicine ID: 3129
+Name: Furosemide Tablet 250mg
+Quantity: 280
+Price: 103.10
+Expiry date: 2028-03-18
+-------------------------
+Medicine ID: 3130
+Name: Furosemide Tablet 500mg
+Quantity: 92
+Price: 96.29
+Expiry date: 2027-06-07
+-------------------------
+Medicine ID: 3131
+Name: Furosemide Syrup 100ml
+Quantity: 217
+Price: 1803.25
+Expiry date: 2028-12-05
+-------------------------
+Medicine ID: 3132
+Name: Furosemide Injection 2ml
+Quantity: 187
+Price: 1084.03
+Expiry date: 2028-12-20
+-------------------------
+Medicine ID: 3133
+Name: Bisoprolol Tablet 250mg
+Quantity: 46
+Price: 144.78
+Expiry date: 2029-05-23
+-------------------------
+Medicine ID: 3134
+Name: Bisoprolol Tablet 500mg
+Quantity: 132
+Price: 104.18
+Expiry date: 2027-10-25
+-------------------------
+Medicine ID: 3135
+Name: Bisoprolol Syrup 100ml
+Quantity: 391
+Price: 2278.56
+Expiry date: 2028-01-02
+-------------------------
+Medicine ID: 3136
+Name: Bisoprolol Injection 2ml
+Quantity: 251
+Price: 727.70
+Expiry date: 2027-06-10
+-------------------------
+Medicine ID: 3137
+Name: Enalapril Tablet 250mg
+Quantity: 407
+Price: 143.01
+Expiry date: 2029-12-23
+-------------------------
+Medicine ID: 3138
+Name: Enalapril Tablet 500mg
+Quantity: 333
+Price: 90.38
+Expiry date: 2027-05-15
+-------------------------
+Medicine ID: 3139
+Name: Enalapril Syrup 100ml
+Quantity: 308
+Price: 1405.76
+Expiry date: 2027-04-14
+-------------------------
+Medicine ID: 3140
+Name: Enalapril Injection 2ml
+Quantity: 7
+Price: 2369.49
+Expiry date: 2029-09-23
+-------------------------
+Medicine ID: 3141
+Name: Warfarin Tablet 250mg
+Quantity: 564
+Price: 84.99
+Expiry date: 2028-01-18
+-------------------------
+Medicine ID: 3142
+Name: Warfarin Tablet 500mg
+Quantity: 150
+Price: 42.56
+Expiry date: 2028-03-21
+-------------------------
+Medicine ID: 3143
+Name: Warfarin Syrup 100ml
+Quantity: 149
+Price: 408.12
+Expiry date: 2029-03-03
+-------------------------
+Medicine ID: 3144
+Name: Warfarin Injection 2ml
+Quantity: 7
+Price: 1786.31
+Expiry date: 2027-10-22
+-------------------------
+Medicine ID: 3145
+Name: Folic Acid Tablet 250mg
+Quantity: 488
+Price: 31.55
+Expiry date: 2028-11-08
+-------------------------
+Medicine ID: 3146
+Name: Folic Acid Tablet 500mg
+Quantity: 313
+Price: 44.99
+Expiry date: 2029-06-06
+-------------------------
+Medicine ID: 3147
+Name: Folic Acid Syrup 100ml
+Quantity: 254
+Price: 804.66
+Expiry date: 2029-11-13
+-------------------------
+Medicine ID: 3148
+Name: Folic Acid Injection 2ml
+Quantity: 340
+Price: 2122.40
+Expiry date: 2029-11-19
+-------------------------
+Medicine ID: 3149
+Name: Ferrous Sulfate Tablet 250mg
+Quantity: 115
+Price: 28.94
+Expiry date: 2027-03-23
+-------------------------
+Medicine ID: 3150
+Name: Ferrous Sulfate Tablet 500mg
+Quantity: 524
+Price: 122.21
+Expiry date: 2026-07-17
+-------------------------
+Medicine ID: 3151
+Name: Ferrous Sulfate Syrup 100ml
+Quantity: 540
+Price: 2335.16
+Expiry date: 2026-11-10
+-------------------------
+Medicine ID: 3152
+Name: Ferrous Sulfate Injection 2ml
+Quantity: 565
+Price: 1762.83
+Expiry date: 2028-07-06
+-------------------------
+Medicine ID: 3153
+Name: Vitamin D3 Tablet 250mg
+Quantity: 27
+Price: 108.55
+Expiry date: 2028-11-16
+-------------------------
+Medicine ID: 3154
+Name: Vitamin D3 Tablet 500mg
+Quantity: 560
+Price: 104.19
+Expiry date: 2029-04-12
+-------------------------
+Medicine ID: 3155
+Name: Vitamin D3 Syrup 100ml
+Quantity: 556
+Price: 2265.27
+Expiry date: 2026-02-06
+-------------------------
+Medicine ID: 3156
+Name: Vitamin D3 Injection 2ml
+Quantity: 546
+Price: 922.03
+Expiry date: 2028-02-12
+-------------------------
+Medicine ID: 3157
+Name: Calcium Tablet 250mg
+Quantity: 402
+Price: 145.61
+Expiry date: 2026-03-02
+-------------------------
+Medicine ID: 3158
+Name: Calcium Tablet 500mg
+Quantity: 572
+Price: 128.36
+Expiry date: 2029-01-24
+-------------------------
+Medicine ID: 3159
+Name: Calcium Syrup 100ml
+Quantity: 320
+Price: 705.99
+Expiry date: 2027-11-18
+-------------------------
+Medicine ID: 3160
+Name: Calcium Injection 2ml
+Quantity: 242
+Price: 2312.26
+Expiry date: 2026-05-16
+-------------------------
+Medicine ID: 3161
+Name: Tramadol Tablet 250mg
+Quantity: 56
+Price: 140.64
+Expiry date: 2029-12-03
+-------------------------
+Medicine ID: 3162
+Name: Tramadol Tablet 500mg
+Quantity: 384
+Price: 5.85
+Expiry date: 2029-08-01
+-------------------------
+Medicine ID: 3163
+Name: Tramadol Syrup 100ml
+Quantity: 25
+Price: 913.32
+Expiry date: 2027-11-26
+-------------------------
+Medicine ID: 3164
+Name: Tramadol Injection 2ml
+Quantity: 123
+Price: 1111.16
+Expiry date: 2028-03-20
+-------------------------
+Medicine ID: 3165
+Name: Ketorolac Tablet 250mg
+Quantity: 177
+Price: 64.55
+Expiry date: 2028-08-10
+-------------------------
+Medicine ID: 3166
+Name: Ketorolac Tablet 500mg
+Quantity: 276
+Price: 37.78
+Expiry date: 2027-01-08
+-------------------------
+Medicine ID: 3167
+Name: Ketorolac Syrup 100ml
+Quantity: 206
+Price: 1368.88
+Expiry date: 2027-11-27
+-------------------------
+Medicine ID: 3168
+Name: Ketorolac Injection 2ml
+Quantity: 469
+Price: 454.88
+Expiry date: 2028-05-02
+-------------------------
+Medicine ID: 3169
+Name: Ondansetron Tablet 250mg
+Quantity: 3
+Price: 21.05
+Expiry date: 2028-04-25
+-------------------------
+Medicine ID: 3170
+Name: Ondansetron Tablet 500mg
+Quantity: 359
+Price: 135.64
+Expiry date: 2027-05-25
+-------------------------
+Medicine ID: 3171
+Name: Ondansetron Syrup 100ml
+Quantity: 292
+Price: 349.85
+Expiry date: 2027-08-08
+-------------------------
+Medicine ID: 3172
+Name: Ondansetron Injection 2ml
+Quantity: 150
+Price: 852.73
+Expiry date: 2028-07-04
+-------------------------
+Medicine ID: 3173
+Name: Loperamide Tablet 250mg
+Quantity: 418
+Price: 24.06
+Expiry date: 2029-09-07
+-------------------------
+Medicine ID: 3174
+Name: Loperamide Tablet 500mg
+Quantity: 3
+Price: 54.90
+Expiry date: 2029-05-28
+-------------------------
+Medicine ID: 3175
+Name: Loperamide Syrup 100ml
+Quantity: 370
+Price: 1108.38
+Expiry date: 2026-06-15
+-------------------------
+Medicine ID: 3176
+Name: Loperamide Injection 2ml
+Quantity: 316
+Price: 748.63
+Expiry date: 2027-01-09
+-------------------------
+Medicine ID: 3177
+Name: Lactulose Tablet 250mg
+Quantity: 176
+Price: 110.74
+Expiry date: 2028-04-20
+-------------------------
+Medicine ID: 3178
+Name: Lactulose Tablet 500mg
+Quantity: 289
+Price: 149.17
+Expiry date: 2027-11-08
+-------------------------
+Medicine ID: 3179
+Name: Lactulose Syrup 100ml
+Quantity: 505
+Price: 1783.76
+Expiry date: 2029-07-01
+-------------------------
+Medicine ID: 3180
+Name: Lactulose Injection 2ml
+Quantity: 205
+Price: 520.35
+Expiry date: 2029-02-18
+-------------------------
+Medicine ID: 3181
+Name: Fluconazole Tablet 250mg
+Quantity: 254
+Price: 22.47
+Expiry date: 2028-12-01
+-------------------------
+Medicine ID: 3182
+Name: Fluconazole Tablet 500mg
+Quantity: 169
+Price: 66.81
+Expiry date: 2027-11-01
+-------------------------
+Medicine ID: 3183
+Name: Fluconazole Syrup 100ml
+Quantity: 409
+Price: 1053.81
+Expiry date: 2027-04-10
+-------------------------
+Medicine ID: 3184
+Name: Fluconazole Injection 2ml
+Quantity: 247
+Price: 880.27
+Expiry date: 2028-12-05
+-------------------------
+Medicine ID: 3185
+Name: Acyclovir Tablet 250mg
+Quantity: 72
+Price: 49.12
+Expiry date: 2028-07-19
+-------------------------
+Medicine ID: 3186
+Name: Acyclovir Tablet 500mg
+Quantity: 448
+Price: 40.81
+Expiry date: 2027-11-08
+-------------------------
+Medicine ID: 3187
+Name: Acyclovir Syrup 100ml
+Quantity: 0
+Price: 1671.45
+Expiry date: 2027-07-19
+-------------------------
+Medicine ID: 3188
+Name: Acyclovir Injection 2ml
+Quantity: 123
+Price: 1111.41
+Expiry date: 2027-11-13
+-------------------------
+Medicine ID: 3189
+Name: Gentamicin Tablet 250mg
+Quantity: 331
+Price: 21.17
+Expiry date: 2028-06-28
+-------------------------
+Medicine ID: 3190
+Name: Gentamicin Tablet 500mg
+Quantity: 153
+Price: 53.03
+Expiry date: 2029-01-28
+-------------------------
+Medicine ID: 3191
+Name: Gentamicin Syrup 100ml
+Quantity: 561
+Price: 1535.50
+Expiry date: 2028-02-07
+-------------------------
+Medicine ID: 3192
+Name: Gentamicin Injection 2ml
+Quantity: 413
+Price: 272.84
+Expiry date: 2027-11-03
+-------------------------
+Medicine ID: 3193
+Name: Ceftazidime Tablet 250mg
+Quantity: 143
+Price: 10.95
+Expiry date: 2028-12-01
+-------------------------
+Medicine ID: 3194
+Name: Ceftazidime Tablet 500mg
+Quantity: 215
+Price: 32.97
+Expiry date: 2029-09-10
+-------------------------
+Medicine ID: 3195
+Name: Ceftazidime Syrup 100ml
+Quantity: 15
+Price: 1570.39
+Expiry date: 2027-04-18
+-------------------------
+Medicine ID: 3196
+Name: Ceftazidime Injection 2ml
+Quantity: 226
+Price: 1361.88
+Expiry date: 2028-06-10
+-------------------------
+Medicine ID: 3197
+Name: Tamsulosin Tablet 250mg
+Quantity: 583
+Price: 108.18
+Expiry date: 2027-05-19
+-------------------------
+Medicine ID: 3198
+Name: Tamsulosin Tablet 500mg
+Quantity: 593
+Price: 146.39
+Expiry date: 2029-04-22
+-------------------------
+Medicine ID: 3199
+Name: Tamsulosin Syrup 100ml
+Quantity: 140
+Price: 2282.47
+Expiry date: 2028-05-12
+-------------------------
+Medicine ID: 3200
+Name: Tamsulosin Injection 2ml
+Quantity: 535
+Price: 1989.76
+Expiry date: 2026-01-19
+-------------------------

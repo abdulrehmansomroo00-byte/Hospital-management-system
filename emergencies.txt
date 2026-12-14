@@ -1,0 +1,1200 @@
+Emergency ID: 7001
+Patient ID: 1170
+Severity: Low
+Condition: Mild fever
+Status: Open
+-------------------------
+Emergency ID: 7002
+Patient ID: 1093
+Severity: Medium
+Condition: Deep cut needing stitches
+Status: Resolved
+-------------------------
+Emergency ID: 7003
+Patient ID: 1167
+Severity: Critical
+Condition: Massive blood loss
+Status: Resolved
+-------------------------
+Emergency ID: 7004
+Patient ID: 1182
+Severity: High
+Condition: Chest pain
+Status: Resolved
+-------------------------
+Emergency ID: 7005
+Patient ID: 1153
+Severity: Low
+Condition: Food poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7006
+Patient ID: 1248
+Severity: Critical
+Condition: Massive blood loss
+Status: Open
+-------------------------
+Emergency ID: 7007
+Patient ID: 1011
+Severity: Medium
+Condition: High fever
+Status: Resolved
+-------------------------
+Emergency ID: 7008
+Patient ID: 1126
+Severity: Low
+Condition: Small cut
+Status: Resolved
+-------------------------
+Emergency ID: 7009
+Patient ID: 1176
+Severity: Low
+Condition: Mild fever
+Status: Open
+-------------------------
+Emergency ID: 7010
+Patient ID: 1129
+Severity: High
+Condition: Severe burns
+Status: Resolved
+-------------------------
+Emergency ID: 7011
+Patient ID: 1225
+Severity: Low
+Condition: Small cut
+Status: Resolved
+-------------------------
+Emergency ID: 7012
+Patient ID: 1008
+Severity: Low
+Condition: Food poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7013
+Patient ID: 1088
+Severity: Low
+Condition: Small cut
+Status: Open
+-------------------------
+Emergency ID: 7014
+Patient ID: 1098
+Severity: Medium
+Condition: Allergic reaction
+Status: Open
+-------------------------
+Emergency ID: 7015
+Patient ID: 1161
+Severity: Low
+Condition: Insect bite
+Status: Resolved
+-------------------------
+Emergency ID: 7016
+Patient ID: 1040
+Severity: High
+Condition: Difficulty breathing
+Status: Open
+-------------------------
+Emergency ID: 7017
+Patient ID: 1085
+Severity: Low
+Condition: Small cut
+Status: Resolved
+-------------------------
+Emergency ID: 7018
+Patient ID: 1036
+Severity: Medium
+Condition: Allergic reaction
+Status: Open
+-------------------------
+Emergency ID: 7019
+Patient ID: 1221
+Severity: Medium
+Condition: High fever
+Status: Resolved
+-------------------------
+Emergency ID: 7020
+Patient ID: 1135
+Severity: High
+Condition: Road accident fractures
+Status: Resolved
+-------------------------
+Emergency ID: 7021
+Patient ID: 1198
+Severity: Medium
+Condition: High fever
+Status: Resolved
+-------------------------
+Emergency ID: 7022
+Patient ID: 1041
+Severity: Medium
+Condition: Severe abdominal pain
+Status: Resolved
+-------------------------
+Emergency ID: 7023
+Patient ID: 1185
+Severity: Critical
+Condition: Cardiac arrest
+Status: Resolved
+-------------------------
+Emergency ID: 7024
+Patient ID: 1038
+Severity: High
+Condition: Poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7025
+Patient ID: 1250
+Severity: Critical
+Condition: Massive blood loss
+Status: Resolved
+-------------------------
+Emergency ID: 7026
+Patient ID: 1191
+Severity: Low
+Condition: Insect bite
+Status: Resolved
+-------------------------
+Emergency ID: 7027
+Patient ID: 1200
+Severity: Low
+Condition: Sprained ankle
+Status: Resolved
+-------------------------
+Emergency ID: 7028
+Patient ID: 1196
+Severity: Critical
+Condition: Respiratory failure
+Status: Open
+-------------------------
+Emergency ID: 7029
+Patient ID: 1157
+Severity: Medium
+Condition: High fever
+Status: Resolved
+-------------------------
+Emergency ID: 7030
+Patient ID: 1007
+Severity: Medium
+Condition: Severe abdominal pain
+Status: Open
+-------------------------
+Emergency ID: 7031
+Patient ID: 1035
+Severity: Critical
+Condition: Respiratory failure
+Status: Resolved
+-------------------------
+Emergency ID: 7032
+Patient ID: 1167
+Severity: Low
+Condition: Mild fever
+Status: Resolved
+-------------------------
+Emergency ID: 7033
+Patient ID: 1122
+Severity: High
+Condition: Road accident fractures
+Status: Resolved
+-------------------------
+Emergency ID: 7034
+Patient ID: 1105
+Severity: High
+Condition: Chest pain
+Status: Open
+-------------------------
+Emergency ID: 7035
+Patient ID: 1057
+Severity: Low
+Condition: Insect bite
+Status: Resolved
+-------------------------
+Emergency ID: 7036
+Patient ID: 1053
+Severity: Medium
+Condition: Deep cut needing stitches
+Status: Open
+-------------------------
+Emergency ID: 7037
+Patient ID: 1113
+Severity: High
+Condition: Internal bleeding
+Status: Resolved
+-------------------------
+Emergency ID: 7038
+Patient ID: 1118
+Severity: Medium
+Condition: High fever
+Status: Resolved
+-------------------------
+Emergency ID: 7039
+Patient ID: 1156
+Severity: Medium
+Condition: Broken bone
+Status: Resolved
+-------------------------
+Emergency ID: 7040
+Patient ID: 1101
+Severity: Low
+Condition: Food poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7041
+Patient ID: 1138
+Severity: Low
+Condition: Food poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7042
+Patient ID: 1010
+Severity: Medium
+Condition: Allergic reaction
+Status: Resolved
+-------------------------
+Emergency ID: 7043
+Patient ID: 1225
+Severity: Critical
+Condition: Cardiac arrest
+Status: Resolved
+-------------------------
+Emergency ID: 7044
+Patient ID: 1138
+Severity: Low
+Condition: Small cut
+Status: Open
+-------------------------
+Emergency ID: 7045
+Patient ID: 1100
+Severity: Low
+Condition: Food poisoning
+Status: Open
+-------------------------
+Emergency ID: 7046
+Patient ID: 1049
+Severity: Low
+Condition: Mild fever
+Status: Resolved
+-------------------------
+Emergency ID: 7047
+Patient ID: 1199
+Severity: Medium
+Condition: Severe abdominal pain
+Status: Resolved
+-------------------------
+Emergency ID: 7048
+Patient ID: 1157
+Severity: Medium
+Condition: Deep cut needing stitches
+Status: Resolved
+-------------------------
+Emergency ID: 7049
+Patient ID: 1119
+Severity: Medium
+Condition: Broken bone
+Status: Resolved
+-------------------------
+Emergency ID: 7050
+Patient ID: 1029
+Severity: Medium
+Condition: High fever
+Status: Resolved
+-------------------------
+Emergency ID: 7051
+Patient ID: 1179
+Severity: Low
+Condition: Food poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7052
+Patient ID: 1116
+Severity: High
+Condition: Chest pain
+Status: Resolved
+-------------------------
+Emergency ID: 7053
+Patient ID: 1183
+Severity: High
+Condition: Road accident fractures
+Status: Resolved
+-------------------------
+Emergency ID: 7054
+Patient ID: 1083
+Severity: Low
+Condition: Insect bite
+Status: Open
+-------------------------
+Emergency ID: 7055
+Patient ID: 1042
+Severity: Medium
+Condition: Broken bone
+Status: Resolved
+-------------------------
+Emergency ID: 7056
+Patient ID: 1181
+Severity: Low
+Condition: Small cut
+Status: Open
+-------------------------
+Emergency ID: 7057
+Patient ID: 1182
+Severity: Medium
+Condition: Dehydration
+Status: Open
+-------------------------
+Emergency ID: 7058
+Patient ID: 1157
+Severity: Low
+Condition: Sprained ankle
+Status: Resolved
+-------------------------
+Emergency ID: 7059
+Patient ID: 1197
+Severity: Medium
+Condition: High fever
+Status: Resolved
+-------------------------
+Emergency ID: 7060
+Patient ID: 1169
+Severity: Low
+Condition: Sprained ankle
+Status: Resolved
+-------------------------
+Emergency ID: 7061
+Patient ID: 1197
+Severity: High
+Condition: Poisoning
+Status: Open
+-------------------------
+Emergency ID: 7062
+Patient ID: 1187
+Severity: Critical
+Condition: Massive blood loss
+Status: Resolved
+-------------------------
+Emergency ID: 7063
+Patient ID: 1231
+Severity: High
+Condition: Road accident fractures
+Status: Open
+-------------------------
+Emergency ID: 7064
+Patient ID: 1196
+Severity: Low
+Condition: Mild fever
+Status: Open
+-------------------------
+Emergency ID: 7065
+Patient ID: 1128
+Severity: Critical
+Condition: Respiratory failure
+Status: Resolved
+-------------------------
+Emergency ID: 7066
+Patient ID: 1127
+Severity: Low
+Condition: Sprained ankle
+Status: Resolved
+-------------------------
+Emergency ID: 7067
+Patient ID: 1117
+Severity: High
+Condition: Difficulty breathing
+Status: Resolved
+-------------------------
+Emergency ID: 7068
+Patient ID: 1002
+Severity: Medium
+Condition: High fever
+Status: Resolved
+-------------------------
+Emergency ID: 7069
+Patient ID: 1161
+Severity: Low
+Condition: Food poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7070
+Patient ID: 1048
+Severity: Low
+Condition: Sprained ankle
+Status: Open
+-------------------------
+Emergency ID: 7071
+Patient ID: 1038
+Severity: Critical
+Condition: Cardiac arrest
+Status: Resolved
+-------------------------
+Emergency ID: 7072
+Patient ID: 1077
+Severity: Medium
+Condition: Severe abdominal pain
+Status: Resolved
+-------------------------
+Emergency ID: 7073
+Patient ID: 1107
+Severity: Low
+Condition: Sprained ankle
+Status: Open
+-------------------------
+Emergency ID: 7074
+Patient ID: 1170
+Severity: High
+Condition: Poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7075
+Patient ID: 1144
+Severity: Medium
+Condition: High fever
+Status: Resolved
+-------------------------
+Emergency ID: 7076
+Patient ID: 1093
+Severity: Low
+Condition: Minor burn
+Status: Resolved
+-------------------------
+Emergency ID: 7077
+Patient ID: 1095
+Severity: Critical
+Condition: Massive blood loss
+Status: Resolved
+-------------------------
+Emergency ID: 7078
+Patient ID: 1216
+Severity: Low
+Condition: Food poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7079
+Patient ID: 1032
+Severity: Critical
+Condition: Septic shock
+Status: Resolved
+-------------------------
+Emergency ID: 7080
+Patient ID: 1106
+Severity: Low
+Condition: Food poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7081
+Patient ID: 1015
+Severity: High
+Condition: Chest pain
+Status: Open
+-------------------------
+Emergency ID: 7082
+Patient ID: 1136
+Severity: Medium
+Condition: Deep cut needing stitches
+Status: Resolved
+-------------------------
+Emergency ID: 7083
+Patient ID: 1240
+Severity: Medium
+Condition: Broken bone
+Status: Resolved
+-------------------------
+Emergency ID: 7084
+Patient ID: 1082
+Severity: High
+Condition: Severe burns
+Status: Resolved
+-------------------------
+Emergency ID: 7085
+Patient ID: 1091
+Severity: Medium
+Condition: High fever
+Status: Resolved
+-------------------------
+Emergency ID: 7086
+Patient ID: 1187
+Severity: Medium
+Condition: Broken bone
+Status: Resolved
+-------------------------
+Emergency ID: 7087
+Patient ID: 1227
+Severity: Medium
+Condition: Allergic reaction
+Status: Resolved
+-------------------------
+Emergency ID: 7088
+Patient ID: 1050
+Severity: High
+Condition: Chest pain
+Status: Resolved
+-------------------------
+Emergency ID: 7089
+Patient ID: 1204
+Severity: Critical
+Condition: Cardiac arrest
+Status: Resolved
+-------------------------
+Emergency ID: 7090
+Patient ID: 1158
+Severity: Low
+Condition: Small cut
+Status: Open
+-------------------------
+Emergency ID: 7091
+Patient ID: 1144
+Severity: Medium
+Condition: Broken bone
+Status: Resolved
+-------------------------
+Emergency ID: 7092
+Patient ID: 1177
+Severity: High
+Condition: Severe burns
+Status: Resolved
+-------------------------
+Emergency ID: 7093
+Patient ID: 1077
+Severity: High
+Condition: Internal bleeding
+Status: Open
+-------------------------
+Emergency ID: 7094
+Patient ID: 1030
+Severity: Medium
+Condition: Broken bone
+Status: Resolved
+-------------------------
+Emergency ID: 7095
+Patient ID: 1146
+Severity: High
+Condition: Internal bleeding
+Status: Resolved
+-------------------------
+Emergency ID: 7096
+Patient ID: 1050
+Severity: Low
+Condition: Mild fever
+Status: Resolved
+-------------------------
+Emergency ID: 7097
+Patient ID: 1123
+Severity: Low
+Condition: Small cut
+Status: Resolved
+-------------------------
+Emergency ID: 7098
+Patient ID: 1124
+Severity: Low
+Condition: Sprained ankle
+Status: Resolved
+-------------------------
+Emergency ID: 7099
+Patient ID: 1138
+Severity: Medium
+Condition: Severe abdominal pain
+Status: Resolved
+-------------------------
+Emergency ID: 7100
+Patient ID: 1238
+Severity: Medium
+Condition: Broken bone
+Status: Resolved
+-------------------------
+Emergency ID: 7101
+Patient ID: 1145
+Severity: Critical
+Condition: Septic shock
+Status: Resolved
+-------------------------
+Emergency ID: 7102
+Patient ID: 1005
+Severity: Medium
+Condition: High fever
+Status: Resolved
+-------------------------
+Emergency ID: 7103
+Patient ID: 1235
+Severity: Medium
+Condition: Severe abdominal pain
+Status: Resolved
+-------------------------
+Emergency ID: 7104
+Patient ID: 1216
+Severity: Critical
+Condition: Cardiac arrest
+Status: Open
+-------------------------
+Emergency ID: 7105
+Patient ID: 1137
+Severity: High
+Condition: Road accident fractures
+Status: Resolved
+-------------------------
+Emergency ID: 7106
+Patient ID: 1153
+Severity: Medium
+Condition: Deep cut needing stitches
+Status: Resolved
+-------------------------
+Emergency ID: 7107
+Patient ID: 1181
+Severity: Low
+Condition: Mild fever
+Status: Resolved
+-------------------------
+Emergency ID: 7108
+Patient ID: 1023
+Severity: Medium
+Condition: Dehydration
+Status: Resolved
+-------------------------
+Emergency ID: 7109
+Patient ID: 1213
+Severity: Low
+Condition: Mild fever
+Status: Resolved
+-------------------------
+Emergency ID: 7110
+Patient ID: 1029
+Severity: High
+Condition: Severe burns
+Status: Resolved
+-------------------------
+Emergency ID: 7111
+Patient ID: 1234
+Severity: Low
+Condition: Minor burn
+Status: Resolved
+-------------------------
+Emergency ID: 7112
+Patient ID: 1124
+Severity: Medium
+Condition: Allergic reaction
+Status: Open
+-------------------------
+Emergency ID: 7113
+Patient ID: 1124
+Severity: High
+Condition: Poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7114
+Patient ID: 1084
+Severity: Low
+Condition: Sprained ankle
+Status: Resolved
+-------------------------
+Emergency ID: 7115
+Patient ID: 1241
+Severity: Low
+Condition: Food poisoning
+Status: Open
+-------------------------
+Emergency ID: 7116
+Patient ID: 1186
+Severity: Medium
+Condition: Deep cut needing stitches
+Status: Open
+-------------------------
+Emergency ID: 7117
+Patient ID: 1134
+Severity: Medium
+Condition: Deep cut needing stitches
+Status: Resolved
+-------------------------
+Emergency ID: 7118
+Patient ID: 1176
+Severity: Critical
+Condition: Respiratory failure
+Status: Resolved
+-------------------------
+Emergency ID: 7119
+Patient ID: 1228
+Severity: Low
+Condition: Minor burn
+Status: Resolved
+-------------------------
+Emergency ID: 7120
+Patient ID: 1191
+Severity: Critical
+Condition: Stroke
+Status: Resolved
+-------------------------
+Emergency ID: 7121
+Patient ID: 1164
+Severity: Critical
+Condition: Severe head trauma
+Status: Resolved
+-------------------------
+Emergency ID: 7122
+Patient ID: 1071
+Severity: High
+Condition: Internal bleeding
+Status: Open
+-------------------------
+Emergency ID: 7123
+Patient ID: 1031
+Severity: High
+Condition: Severe burns
+Status: Resolved
+-------------------------
+Emergency ID: 7124
+Patient ID: 1004
+Severity: High
+Condition: Internal bleeding
+Status: Resolved
+-------------------------
+Emergency ID: 7125
+Patient ID: 1139
+Severity: Medium
+Condition: Severe abdominal pain
+Status: Open
+-------------------------
+Emergency ID: 7126
+Patient ID: 1242
+Severity: Medium
+Condition: Broken bone
+Status: Resolved
+-------------------------
+Emergency ID: 7127
+Patient ID: 1044
+Severity: Low
+Condition: Minor burn
+Status: Resolved
+-------------------------
+Emergency ID: 7128
+Patient ID: 1139
+Severity: High
+Condition: Difficulty breathing
+Status: Resolved
+-------------------------
+Emergency ID: 7129
+Patient ID: 1232
+Severity: Critical
+Condition: Septic shock
+Status: Open
+-------------------------
+Emergency ID: 7130
+Patient ID: 1023
+Severity: Critical
+Condition: Massive blood loss
+Status: Resolved
+-------------------------
+Emergency ID: 7131
+Patient ID: 1229
+Severity: Medium
+Condition: Allergic reaction
+Status: Resolved
+-------------------------
+Emergency ID: 7132
+Patient ID: 1115
+Severity: Medium
+Condition: Allergic reaction
+Status: Resolved
+-------------------------
+Emergency ID: 7133
+Patient ID: 1051
+Severity: High
+Condition: Poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7134
+Patient ID: 1021
+Severity: Low
+Condition: Small cut
+Status: Resolved
+-------------------------
+Emergency ID: 7135
+Patient ID: 1206
+Severity: Medium
+Condition: Broken bone
+Status: Open
+-------------------------
+Emergency ID: 7136
+Patient ID: 1176
+Severity: Medium
+Condition: Broken bone
+Status: Resolved
+-------------------------
+Emergency ID: 7137
+Patient ID: 1060
+Severity: Medium
+Condition: High fever
+Status: Resolved
+-------------------------
+Emergency ID: 7138
+Patient ID: 1067
+Severity: High
+Condition: Severe burns
+Status: Resolved
+-------------------------
+Emergency ID: 7139
+Patient ID: 1171
+Severity: Medium
+Condition: Severe abdominal pain
+Status: Resolved
+-------------------------
+Emergency ID: 7140
+Patient ID: 1117
+Severity: Low
+Condition: Small cut
+Status: Resolved
+-------------------------
+Emergency ID: 7141
+Patient ID: 1090
+Severity: Critical
+Condition: Massive blood loss
+Status: Resolved
+-------------------------
+Emergency ID: 7142
+Patient ID: 1197
+Severity: Medium
+Condition: Severe abdominal pain
+Status: Open
+-------------------------
+Emergency ID: 7143
+Patient ID: 1027
+Severity: Medium
+Condition: Dehydration
+Status: Open
+-------------------------
+Emergency ID: 7144
+Patient ID: 1084
+Severity: Low
+Condition: Food poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7145
+Patient ID: 1137
+Severity: Medium
+Condition: Dehydration
+Status: Resolved
+-------------------------
+Emergency ID: 7146
+Patient ID: 1159
+Severity: Medium
+Condition: High fever
+Status: Resolved
+-------------------------
+Emergency ID: 7147
+Patient ID: 1099
+Severity: Medium
+Condition: Deep cut needing stitches
+Status: Resolved
+-------------------------
+Emergency ID: 7148
+Patient ID: 1152
+Severity: High
+Condition: Difficulty breathing
+Status: Resolved
+-------------------------
+Emergency ID: 7149
+Patient ID: 1202
+Severity: Low
+Condition: Mild fever
+Status: Resolved
+-------------------------
+Emergency ID: 7150
+Patient ID: 1170
+Severity: Medium
+Condition: Broken bone
+Status: Open
+-------------------------
+Emergency ID: 7151
+Patient ID: 1147
+Severity: Critical
+Condition: Massive blood loss
+Status: Resolved
+-------------------------
+Emergency ID: 7152
+Patient ID: 1084
+Severity: Critical
+Condition: Respiratory failure
+Status: Resolved
+-------------------------
+Emergency ID: 7153
+Patient ID: 1079
+Severity: Critical
+Condition: Massive blood loss
+Status: Resolved
+-------------------------
+Emergency ID: 7154
+Patient ID: 1209
+Severity: Critical
+Condition: Respiratory failure
+Status: Open
+-------------------------
+Emergency ID: 7155
+Patient ID: 1127
+Severity: Low
+Condition: Insect bite
+Status: Resolved
+-------------------------
+Emergency ID: 7156
+Patient ID: 1210
+Severity: Medium
+Condition: High fever
+Status: Open
+-------------------------
+Emergency ID: 7157
+Patient ID: 1163
+Severity: Low
+Condition: Minor burn
+Status: Resolved
+-------------------------
+Emergency ID: 7158
+Patient ID: 1116
+Severity: Low
+Condition: Food poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7159
+Patient ID: 1115
+Severity: High
+Condition: Road accident fractures
+Status: Resolved
+-------------------------
+Emergency ID: 7160
+Patient ID: 1077
+Severity: High
+Condition: Internal bleeding
+Status: Resolved
+-------------------------
+Emergency ID: 7161
+Patient ID: 1236
+Severity: Low
+Condition: Small cut
+Status: Resolved
+-------------------------
+Emergency ID: 7162
+Patient ID: 1023
+Severity: Medium
+Condition: Allergic reaction
+Status: Resolved
+-------------------------
+Emergency ID: 7163
+Patient ID: 1104
+Severity: Critical
+Condition: Severe head trauma
+Status: Resolved
+-------------------------
+Emergency ID: 7164
+Patient ID: 1231
+Severity: Low
+Condition: Food poisoning
+Status: Open
+-------------------------
+Emergency ID: 7165
+Patient ID: 1144
+Severity: Low
+Condition: Mild fever
+Status: Open
+-------------------------
+Emergency ID: 7166
+Patient ID: 1008
+Severity: Critical
+Condition: Severe head trauma
+Status: Resolved
+-------------------------
+Emergency ID: 7167
+Patient ID: 1161
+Severity: Medium
+Condition: Severe abdominal pain
+Status: Resolved
+-------------------------
+Emergency ID: 7168
+Patient ID: 1112
+Severity: Medium
+Condition: Allergic reaction
+Status: Resolved
+-------------------------
+Emergency ID: 7169
+Patient ID: 1036
+Severity: High
+Condition: Road accident fractures
+Status: Open
+-------------------------
+Emergency ID: 7170
+Patient ID: 1093
+Severity: Medium
+Condition: Dehydration
+Status: Resolved
+-------------------------
+Emergency ID: 7171
+Patient ID: 1172
+Severity: High
+Condition: Road accident fractures
+Status: Resolved
+-------------------------
+Emergency ID: 7172
+Patient ID: 1005
+Severity: High
+Condition: Road accident fractures
+Status: Open
+-------------------------
+Emergency ID: 7173
+Patient ID: 1112
+Severity: Low
+Condition: Sprained ankle
+Status: Resolved
+-------------------------
+Emergency ID: 7174
+Patient ID: 1107
+Severity: Critical
+Condition: Massive blood loss
+Status: Resolved
+-------------------------
+Emergency ID: 7175
+Patient ID: 1239
+Severity: Low
+Condition: Small cut
+Status: Resolved
+-------------------------
+Emergency ID: 7176
+Patient ID: 1109
+Severity: Medium
+Condition: Allergic reaction
+Status: Resolved
+-------------------------
+Emergency ID: 7177
+Patient ID: 1058
+Severity: Low
+Condition: Sprained ankle
+Status: Resolved
+-------------------------
+Emergency ID: 7178
+Patient ID: 1128
+Severity: Medium
+Condition: Broken bone
+Status: Open
+-------------------------
+Emergency ID: 7179
+Patient ID: 1106
+Severity: High
+Condition: Internal bleeding
+Status: Resolved
+-------------------------
+Emergency ID: 7180
+Patient ID: 1010
+Severity: Medium
+Condition: Allergic reaction
+Status: Open
+-------------------------
+Emergency ID: 7181
+Patient ID: 1149
+Severity: Medium
+Condition: Dehydration
+Status: Resolved
+-------------------------
+Emergency ID: 7182
+Patient ID: 1187
+Severity: Low
+Condition: Insect bite
+Status: Open
+-------------------------
+Emergency ID: 7183
+Patient ID: 1193
+Severity: Medium
+Condition: Severe abdominal pain
+Status: Resolved
+-------------------------
+Emergency ID: 7184
+Patient ID: 1228
+Severity: Medium
+Condition: Allergic reaction
+Status: Open
+-------------------------
+Emergency ID: 7185
+Patient ID: 1190
+Severity: Critical
+Condition: Septic shock
+Status: Resolved
+-------------------------
+Emergency ID: 7186
+Patient ID: 1163
+Severity: Low
+Condition: Food poisoning
+Status: Open
+-------------------------
+Emergency ID: 7187
+Patient ID: 1014
+Severity: Low
+Condition: Mild fever
+Status: Resolved
+-------------------------
+Emergency ID: 7188
+Patient ID: 1117
+Severity: Medium
+Condition: Allergic reaction
+Status: Open
+-------------------------
+Emergency ID: 7189
+Patient ID: 1085
+Severity: Low
+Condition: Small cut
+Status: Resolved
+-------------------------
+Emergency ID: 7190
+Patient ID: 1076
+Severity: High
+Condition: Severe burns
+Status: Resolved
+-------------------------
+Emergency ID: 7191
+Patient ID: 1153
+Severity: High
+Condition: Poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7192
+Patient ID: 1067
+Severity: High
+Condition: Chest pain
+Status: Resolved
+-------------------------
+Emergency ID: 7193
+Patient ID: 1147
+Severity: Medium
+Condition: Deep cut needing stitches
+Status: Resolved
+-------------------------
+Emergency ID: 7194
+Patient ID: 1189
+Severity: Medium
+Condition: Allergic reaction
+Status: Resolved
+-------------------------
+Emergency ID: 7195
+Patient ID: 1033
+Severity: Critical
+Condition: Respiratory failure
+Status: Resolved
+-------------------------
+Emergency ID: 7196
+Patient ID: 1065
+Severity: Critical
+Condition: Severe head trauma
+Status: Resolved
+-------------------------
+Emergency ID: 7197
+Patient ID: 1066
+Severity: Medium
+Condition: Deep cut needing stitches
+Status: Resolved
+-------------------------
+Emergency ID: 7198
+Patient ID: 1233
+Severity: Low
+Condition: Food poisoning
+Status: Resolved
+-------------------------
+Emergency ID: 7199
+Patient ID: 1095
+Severity: Low
+Condition: Sprained ankle
+Status: Resolved
+-------------------------
+Emergency ID: 7200
+Patient ID: 1125
+Severity: High
+Condition: Road accident fractures
+Status: Resolved
+-------------------------
