@@ -66,6 +66,130 @@ bool toDouble(const string& s, double& value){
     return (ss >> value) && !(ss >> c);
 }
 
+struct Patient {
+    int id = 0;
+    int age = 0;
+    string name;
+    string gender;
+    string contact;
+    string bloodGroup;
+    string disease;
+
+    void input() {
+        id = readInt("Patient ID: ");
+        name = readText("Name: ");
+        age = readInt("Age: ");
+        gender = readText("Gender: ");
+        contact = readText("Contact: ");
+        bloodGroup = readText("Blood group: ");
+        disease = readText("Disease: ");
+    }
+
+    void display() const {
+        cout << "Patient ID: " << id << "\n";
+        cout << "Name: " << name << "\n";
+        cout << "Age: " << age << "\n";
+        cout << "Gender: " << gender << "\n";
+        cout << "Contact: " << contact << "\n";
+        cout << "Blood group: " << bloodGroup << "\n";
+        cout << "Disease: " << disease << "\n";
+    }
+
+    void toFile(ofstream& out) const {
+        cout << "Patient ID: " << id << "\n";
+        cout << "Name: " << name << "\n";
+        cout << "Age: " << age << "\n";
+        cout << "Gender: " << gender << "\n";
+        cout << "Contact: " << contact << "\n";
+        cout << "Blood group: " << bloodGroup << "\n";
+        cout << "Disease: " << disease << "\n";
+        cout << "-------------------------\n";
+    }
+};
+struct Doctor{
+    int id = 0, experience = 0;
+    string name, specialization, department, contact;
+    void input(){
+        id = readInt("Doctor ID: ");
+        name = readText("Name: ");
+        specialization = readText("Specialization: ");
+        department = readText("Department: ");
+        contact = readText("Contact: ");
+        experience = readInt("Years of experience: ");
+    }
+
+    void display() const{
+        cout << "Doctor ID: " << id
+             << "\nName: " << name
+             << "\nSpecialization: " << specialization
+             << "\nDepartment: " << department
+             << "\nContact: " << contact
+             << "\nExperience: " << experience << " years\n";
+    }
+
+    string toFile() const{
+        stringstream s;
+        s << id << '|' << name << '|'
+          << specialization << '|' << department
+          << '|' << contact << '|' << experience;
+        return s.str();
+    }
+};
+
+struct Appointment{
+    int id = 0, patientID = 0, doctorID = 0;
+    string date, time, status;
+    void input(){
+        id = readInt("Appointment ID: ");
+        patientID = readInt("Patient ID: ");
+        doctorID = readInt("Doctor ID: ");
+        date = readText("Date (YYYY-MM-DD): ");
+        time = readText("Time: ");
+        status = readText("Status (Scheduled/Completed/Cancelled): ");
+    }
+
+    void display() const{
+        cout << "Appointment ID: " << id
+             << "\nPatient ID: " << patientID
+             << "\nDoctor ID: " << doctorID
+             << "\nDate: " << date
+             << "\nTime: " << time
+             << "\nStatus: " << status << "\n";
+    }
+
+    string toFile() const{
+        stringstream s;
+        s << id << '|' << patientID << '|' << doctorID << '|' << date << '|' << time << '|' << status;
+        return s.str();
+    }
+};
+
+struct Emergency{
+    int id = 0, patientID = 0;
+    string severity, condition, status;
+    void input(){
+        id = readInt("Emergency ID: ");
+        patientID = readInt("Patient ID: ");
+        severity = readText("Severity (Critical/High/Medium/Low): ");
+        condition = readText("Condition: ");
+        status = readText("Status: ");
+    }
+
+    void display() const{
+        cout << "Emergency ID: " << id
+             << "\nPatient ID: " << patientID
+             << "\nSeverity: " << severity
+             << "\nCondition: " << condition
+             << "\nStatus: " << status << "\n";
+    }
+
+    string toFile() const{
+        stringstream s;
+        s << id << '|' << patientID << '|' << severity << '|' << condition << '|' << status;
+        return s.str();
+    }
+};
+
 
 void func() {
     cout << "\n========== HOSPITAL MANAGEMENT SYSTEM ==========\n";
