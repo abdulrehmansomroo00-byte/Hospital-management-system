@@ -3,6 +3,7 @@
 // Compile:  g++ -std=c++11 hms.cpp -o hms
 // Run:      ./hms        (on Windows: hms.exe)
 #include "RecordMenu.h"
+#include "Reports.h"
 
 void printMainMenu()
 {
@@ -47,6 +48,8 @@ int main()
             case 5: recordMenu(hospital, hospital.medicalRecords, MEDICAL_RECORDS_FILE, "MEDICAL RECORDS"); break;
             case 6: recordMenu(hospital, hospital.bills, BILLS_FILE, "BILLS"); break;
             case 7: recordMenu(hospital, hospital.medicines, MEDICINES_FILE, "MEDICINES"); break;
+            case 8: patientReport(hospital); break;
+            case 9: hospitalStatistics(hospital); break;
             case 16: hospital.saveAll(); break;
             case 17:
                 cout << "Goodbye. Your changes were saved when you made them.\n";
