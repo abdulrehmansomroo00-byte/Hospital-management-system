@@ -1,195 +1,106 @@
-#include <iostream>
-#include <sstream>
-#include <vector>
+#include "Input.h"
 
-using namespace std;
-
-string readText(const string& prompt){
-    string value;
-    cout << prompt;
-    getline(cin, value);
-    return value;
-}
-
-int readInt(const string& prompt){
-    while (true){
-        string s = readText(prompt);
-        stringstream ss(s);
-        int value;
-        char extra;
-        if (ss >> value && !(ss >> extra))
-            return value;
-        cout << "Invalid number. Try again.\n";
-    }
-}
-
-double readDouble(const string& prompt){
-    while (true){
-        string s = readText(prompt);
-        stringstream ss(s);
-        double value;
-        char extra;
-
-        if (ss >> value && !(ss >> extra)){
-            return value;
-        }
-
-        cout << "Invalid amount. Try again.\n";
-    }
-}
-
-vector<string> splitLine(const string& line){
-    vector<string> parts;
-    string part;
-    stringstream ss(line);
-
-    while (getline(ss, part, '|')){
-        parts.push_back(part);
-    }
-
-    if (!line.empty() && line[line.size() - 1] == '|'){
-        parts.push_back("");
-    }
-
-    return parts;
-}
-
-bool toInt(const string& s, int& value){
-    stringstream ss(s);
-    char c;
-    return (ss >> value) && !(ss >> c);
-}
-
-bool toDouble(const string& s, double& value){
-    stringstream ss(s);
-    char c;
-    return (ss >> value) && !(ss >> c);
-}
-
-struct Patient {
+struct Patient
+{
     int id = 0;
-    int age = 0;
     string name;
-    string gender;
-    string contact;
-    string bloodGroup;
-    string disease;
+    int age = NOT_SET;
+    string gender, contact, bloodGroup, disease;
 
-    void input() {
-        id = readInt("Patient ID: ");
-        name = readText("Name: ");
-        age = readInt("Age: ");
-        gender = readText("Gender: ");
-        contact = readText("Contact: ");
-        bloodGroup = readText("Blood group: ");
-        disease = readText("Disease: ");
+    void input()
+    {
+        name = readText("Name", name);
+        age = readInt("Age", 0, 120, age);
+        gender = readOption("Gender", {"Male", "Female", "Other"}, gender);
+        contact = readText("Contact", contact);
+        bloodGroup = readOption("Blood group", {"A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-"}, bloodGroup);
+        disease = readText("Disease", disease);
     }
 
-    void display() const {
-        cout << "Patient ID: " << id << "\n";
-        cout << "Name: " << name << "\n";
-        cout << "Age: " << age << "\n";
-        cout << "Gender: " << gender << "\n";
-        cout << "Contact: " << contact << "\n";
-        cout << "Blood group: " << bloodGroup << "\n";
-        cout << "Disease: " << disease << "\n";
-    }
-
-    void toFile(ofstream& out) const {
-        cout << "Patient ID: " << id << "\n";
-        cout << "Name: " << name << "\n";
-        cout << "Age: " << age << "\n";
-        cout << "Gender: " << gender << "\n";
-        cout << "Contact: " << contact << "\n";
-        cout << "Blood group: " << bloodGroup << "\n";
-        cout << "Disease: " << disease << "\n";
-        cout << "-------------------------\n";
+    string toText() const
+    {
+        return "Patient ID: " + to_string(id) +
+               "\nName: " + name +
+               "\nAge: " + to_string(age) +
+               "\nGender: " + gender +
+               "\nContact: " + contact +
+               "\nBlood group: " + bloodGroup +
+               "\nDisease: " + disease + "\n";
     }
 };
-struct Doctor{
-    int id = 0, experience = 0;
+
+struct Doctor
+{
+    int id = 0;
     string name, specialization, department, contact;
-    void input(){
-        id = readInt("Doctor ID: ");
-        name = readText("Name: ");
-        specialization = readText("Specialization: ");
-        department = readText("Department: ");
-        contact = readText("Contact: ");
-        experience = readInt("Years of experience: ");
+    int experienceYears = NOT_SET;
+
+    void input()
+    {
+        name = readText("Name", name);
+        specialization = readText("Specialization", specialization);
+        department = readText("Department", department);
+        contact = readText("Contact", contact);
+        experienceYears = readInt("Years of experience", 0, 80, experienceYears);
     }
 
-    void display() const{
-        cout << "Doctor ID: " << id
-             << "\nName: " << name
-             << "\nSpecialization: " << specialization
-             << "\nDepartment: " << department
-             << "\nContact: " << contact
-             << "\nExperience: " << experience << " years\n";
-    }
-
-    string toFile() const{
-        stringstream s;
-        s << id << '|' << name << '|'
-          << specialization << '|' << department
-          << '|' << contact << '|' << experience;
-        return s.str();
+    string toText() const
+    {
+        return "Doctor ID: " + to_string(id) +
+               "\nName: " + name +
+               "\nSpecialization: " + specialization +
+               "\nDepartment: " + department +
+               "\nContact: " + contact +
+               "\nExperience: " + to_string(experienceYears) + " years\n";
     }
 };
 
-struct Appointment{
-    int id = 0, patientID = 0, doctorID = 0;
+struct Appointment
+{
+    int id = 0;
+    int patientID = NOT_SET, doctorID = NOT_SET;
     string date, time, status;
-    void input(){
-        id = readInt("Appointment ID: ");
-        patientID = readInt("Patient ID: ");
-        doctorID = readInt("Doctor ID: ");
-        date = readText("Date (YYYY-MM-DD): ");
-        time = readText("Time: ");
-        status = readText("Status (Scheduled/Completed/Cancelled): ");
+
+    void input()
+    {
+        date = readDate("Date", date);
+        time = readTime("Time", time);
+        status = readOption("Status", {"Scheduled", "Completed", "Cancelled"}, status);
     }
 
-    void display() const{
-        cout << "Appointment ID: " << id
-             << "\nPatient ID: " << patientID
-             << "\nDoctor ID: " << doctorID
-             << "\nDate: " << date
-             << "\nTime: " << time
-             << "\nStatus: " << status << "\n";
-    }
-
-    string toFile() const{
-        stringstream s;
-        s << id << '|' << patientID << '|' << doctorID << '|' << date << '|' << time << '|' << status;
-        return s.str();
+    string toText() const
+    {
+        return "Appointment ID: " + to_string(id) +
+               "\nPatient ID: " + to_string(patientID) +
+               "\nDoctor ID: " + to_string(doctorID) +
+               "\nDate: " + date +
+               "\nTime: " + time +
+               "\nStatus: " + status + "\n";
     }
 };
 
-struct Emergency{
-    int id = 0, patientID = 0;
+struct Emergency
+{
+    int id = 0;
+    int patientID = NOT_SET;
     string severity, condition, status;
-    void input(){
-        id = readInt("Emergency ID: ");
-        patientID = readInt("Patient ID: ");
-        severity = readText("Severity (Critical/High/Medium/Low): ");
-        condition = readText("Condition: ");
-        status = readText("Status: ");
+
+    void input()
+    {
+        severity = readOption("Severity", {"Critical", "High", "Medium", "Low"}, severity);
+        condition = readText("Condition", condition);
+        status = readOption("Status", {"Open", "Resolved"}, status);
     }
 
-    void display() const{
-        cout << "Emergency ID: " << id
-             << "\nPatient ID: " << patientID
-             << "\nSeverity: " << severity
-             << "\nCondition: " << condition
-             << "\nStatus: " << status << "\n";
-    }
-
-    string toFile() const{
-        stringstream s;
-        s << id << '|' << patientID << '|' << severity << '|' << condition << '|' << status;
-        return s.str();
+    string toText() const
+    {
+        return "Emergency ID: " + to_string(id) +
+               "\nPatient ID: " + to_string(patientID) +
+               "\nSeverity: " + severity +
+               "\nCondition: " + condition +
+               "\nStatus: " + status + "\n";
     }
 };
-
 
 void func() {
     cout << "\n========== HOSPITAL MANAGEMENT SYSTEM ==========\n";
@@ -207,7 +118,7 @@ void func() {
             cout << "11. Save All Data\n";
             cout << "12. Exit\n";
 
-            int choice = readInt("Choose an option: ");
+            int choice = readInt("Choose an option", 1, 12);
 
             switch (choice)
             {
@@ -262,8 +173,6 @@ void func() {
 
                     return;
 
-                default:
-                    cout << "Invalid option.\n";
             }
         
     
