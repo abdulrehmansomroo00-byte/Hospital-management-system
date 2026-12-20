@@ -53,6 +53,7 @@ int main()
             case 8: patientReport(hospital); break;
             case 9: hospitalStatistics(hospital); break;
             case 10: findMyDoctor(hospital); break;
+            case 11: handleEmergency(hospital); break;
             case 15: mapMenu(hospital.map); break;
             case 16: hospital.saveAll(); break;
             case 17:
