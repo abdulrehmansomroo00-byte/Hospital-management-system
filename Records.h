@@ -84,11 +84,11 @@ struct Doctor
     string name, specialization, department, contact;
     int experienceYears = NOT_SET;
 
+    // The department is chosen from the hospital map (see RecordMenu.h).
     void input()
     {
         name = readText("Name", name);
         specialization = readText("Specialization", specialization);
-        department = readText("Department", department);
         contact = readText("Contact", contact);
         experienceYears = readInt("Years of experience", 0, 80, experienceYears);
     }

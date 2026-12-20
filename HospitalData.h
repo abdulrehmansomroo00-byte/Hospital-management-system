@@ -54,3 +54,31 @@ struct HospitalData
         cout << "All data saved.\n";
     }
 };
+
+// Asks for a patient ID. Returns false if there is no such patient.
+bool askPatientID(HospitalData& hospital, int& patientID)
+{
+    patientID = readInt("Patient ID", 1, BIGGEST_NUMBER, patientID);
+    Patient* patient = hospital.patients.search(patientID);
+    if (!patient)
+    {
+        cout << "No patient has this ID.\n";
+        return false;
+    }
+    cout << "Patient: " << patient->name << "\n";
+    return true;
+}
+
+// Asks for a doctor ID. Returns false if there is no such doctor.
+bool askDoctorID(HospitalData& hospital, int& doctorID)
+{
+    doctorID = readInt("Doctor ID", 1, BIGGEST_NUMBER, doctorID);
+    Doctor* doctor = hospital.doctors.search(doctorID);
+    if (!doctor)
+    {
+        cout << "No doctor has this ID.\n";
+        return false;
+    }
+    cout << "Doctor: " << doctor->name << " (" << doctor->specialization << ")\n";
+    return true;
+}

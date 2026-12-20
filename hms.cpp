@@ -2,7 +2,7 @@
 //
 // Compile:  g++ -std=c++11 hms.cpp -o hms
 // Run:      ./hms        (on Windows: hms.exe)
-#include "HospitalData.h"
+#include "RecordMenu.h"
 
 void printMainMenu()
 {
@@ -40,6 +40,13 @@ int main()
         printMainMenu();
         switch (readInt("Choose", 1, 17))
         {
+            case 1: recordMenu(hospital, hospital.patients, PATIENTS_FILE, "PATIENTS"); break;
+            case 2: recordMenu(hospital, hospital.doctors, DOCTORS_FILE, "DOCTORS"); break;
+            case 3: recordMenu(hospital, hospital.appointments, APPOINTMENTS_FILE, "APPOINTMENTS"); break;
+            case 4: recordMenu(hospital, hospital.emergencies, EMERGENCIES_FILE, "EMERGENCIES"); break;
+            case 5: recordMenu(hospital, hospital.medicalRecords, MEDICAL_RECORDS_FILE, "MEDICAL RECORDS"); break;
+            case 6: recordMenu(hospital, hospital.bills, BILLS_FILE, "BILLS"); break;
+            case 7: recordMenu(hospital, hospital.medicines, MEDICINES_FILE, "MEDICINES"); break;
             case 16: hospital.saveAll(); break;
             case 17:
                 cout << "Goodbye. Your changes were saved when you made them.\n";
