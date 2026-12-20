@@ -3,6 +3,7 @@
 // Compile:  g++ -std=c++11 hms.cpp -o hms
 // Run:      ./hms        (on Windows: hms.exe)
 #include "RecordMenu.h"
+#include "Services.h"
 #include "Reports.h"
 #include "MapMenu.h"
 
@@ -51,6 +52,7 @@ int main()
             case 7: recordMenu(hospital, hospital.medicines, MEDICINES_FILE, "MEDICINES"); break;
             case 8: patientReport(hospital); break;
             case 9: hospitalStatistics(hospital); break;
+            case 10: findMyDoctor(hospital); break;
             case 15: mapMenu(hospital.map); break;
             case 16: hospital.saveAll(); break;
             case 17:
