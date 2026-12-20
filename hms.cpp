@@ -1,5 +1,6 @@
 #include "Records.h"
 #include "AVLTree.h"
+#include "Graph.h"
 
 void func() {
     cout << "\n========== HOSPITAL MANAGEMENT SYSTEM ==========\n";
