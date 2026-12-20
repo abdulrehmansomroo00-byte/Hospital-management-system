@@ -3,6 +3,7 @@
 #include "HospitalData.h"
 
 const string ENTRANCE = "Entrance";
+const int LOW_STOCK_LIMIT = 20;
 
 // Patient -> scheduled appointments -> doctor -> department -> route.
 void findMyDoctor(HospitalData& hospital)
@@ -162,4 +163,23 @@ void payBill(HospitalData& hospital)
     bill->paymentStatus = "Paid";
     saveTree(hospital.bills, BILLS_FILE);
     cout << "Bill " << id << " is now Paid.\n";
+}
+
+void medicineAlerts(HospitalData& hospital)
+{
+    string today = todayDate();
+
+    cout << "\n===== EXPIRED MEDICINES =====\n";
+    for (const Medicine& medicine : hospital.medicines.inorder())
+    {
+        if (medicine.expiryDate < today)
+            cout << medicine.id << " | " << medicine.name << " | expired " << medicine.expiryDate << "\n";
+    }
+
+    cout << "\n===== LOW STOCK (less than " << LOW_STOCK_LIMIT << ") =====\n";
+    for (const Medicine& medicine : hospital.medicines.inorder())
+    {
+        if (medicine.quantity < LOW_STOCK_LIMIT)
+            cout << medicine.id << " | " << medicine.name << " | " << medicine.quantity << " left\n";
+    }
 }

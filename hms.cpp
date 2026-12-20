@@ -56,13 +56,12 @@ int main()
             case 11: handleEmergency(hospital); break;
             case 12: giveMedicine(hospital); break;
             case 13: payBill(hospital); break;
+            case 14: medicineAlerts(hospital); break;
             case 15: mapMenu(hospital.map); break;
             case 16: hospital.saveAll(); break;
             case 17:
                 cout << "Goodbye. Your changes were saved when you made them.\n";
                 return 0;
-            default:
-                cout << "This option is not ready yet.\n";
         }
     }
 }
