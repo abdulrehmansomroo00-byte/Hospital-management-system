@@ -81,3 +81,85 @@ void handleEmergency(HospitalData& hospital)
         cout << "Emergency marked as Resolved.\n";
     }
 }
+
+// Giving medicine lowers the stock and makes a new unpaid bill.
+void giveMedicine(HospitalData& hospital)
+{
+    int patientID = NOT_SET;
+    if (!askPatientID(hospital, patientID))
+        return;
+
+    Medicine* medicine = hospital.medicines.search(readInt("Medicine ID", 1, BIGGEST_NUMBER));
+    if (!medicine)
+    {
+        cout << "No medicine has this ID.\n";
+        return;
+    }
+
+    cout << medicine->toText();
+    if (medicine->expiryDate < todayDate())
+    {
+        cout << "This medicine has expired. It cannot be given.\n";
+        return;
+    }
+    if (medicine->quantity == 0)
+    {
+        cout << "This medicine is out of stock.\n";
+        return;
+    }
+
+    int quantity = readInt("Quantity to give (0 to go back)", 0, medicine->quantity);
+    if (quantity == 0)
+        return;
+
+    Bill bill;
+    bill.id = hospital.bills.nextID();
+    bill.patientID = patientID;
+    bill.amount = quantity * medicine->price;
+    bill.paymentStatus = "Unpaid";
+    bill.date = todayDate();
+
+    medicine->quantity -= quantity;
+    hospital.bills.insert(bill);
+    saveTree(hospital.medicines, MEDICINES_FILE);
+    saveTree(hospital.bills, BILLS_FILE);
+    cout << "Medicine given. Bill " << bill.id << " of " << moneyText(bill.amount) << " was created.\n";
+}
+
+// Prints the unpaid bills of a patient and returns their total.
+double showUnpaidBills(HospitalData& hospital, int patientID)
+{
+    double total = 0;
+    for (const Bill& bill : hospital.bills.inorder())
+    {
+        if (bill.patientID == patientID && bill.paymentStatus == "Unpaid")
+        {
+            cout << "Bill " << bill.id << " | " << bill.date << " | " << moneyText(bill.amount) << "\n";
+            total += bill.amount;
+        }
+    }
+    cout << "Total unpaid: " << moneyText(total) << "\n";
+    return total;
+}
+
+void payBill(HospitalData& hospital)
+{
+    int patientID = NOT_SET;
+    if (!askPatientID(hospital, patientID) || showUnpaidBills(hospital, patientID) == 0)
+        return;
+
+    int id = readInt("Bill ID to pay (0 to go back)", 0, BIGGEST_NUMBER);
+    if (id == 0)
+        return;
+
+    Bill* bill = hospital.bills.search(id);
+    if (!bill || bill->patientID != patientID || bill->paymentStatus != "Unpaid")
+    {
+        cout << "This is not an unpaid bill of this patient.\n";
+        return;
+    }
+
+    bill->paymentStatus = "Paid";
+    saveTree(hospital.bills, BILLS_FILE);
+    cout << "Bill " << id << " is now Paid.\n";
+}
