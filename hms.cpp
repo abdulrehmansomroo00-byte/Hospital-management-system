@@ -4,6 +4,7 @@
 // Run:      ./hms        (on Windows: hms.exe)
 #include "RecordMenu.h"
 #include "Reports.h"
+#include "MapMenu.h"
 
 void printMainMenu()
 {
@@ -50,6 +51,7 @@ int main()
             case 7: recordMenu(hospital, hospital.medicines, MEDICINES_FILE, "MEDICINES"); break;
             case 8: patientReport(hospital); break;
             case 9: hospitalStatistics(hospital); break;
+            case 15: mapMenu(hospital.map); break;
             case 16: hospital.saveAll(); break;
             case 17:
                 cout << "Goodbye. Your changes were saved when you made them.\n";
